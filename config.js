@@ -8,6 +8,7 @@ window.BAC_SECTIONS = {
   "1bac": {
     items: [],
     files: [
+      { path: "files/1bac/Education islamique/12 - sourat yussuf full [1-111].m4a", size: 11152550 },
       { path: "files/1bac/Education islamique/12 - sourat yussuf part 1 [1-21].m4a", size: 1853197 },
       { path: "files/1bac/Education islamique/12 - sourat yussuf part 2 [22-42].m4a", size: 2567156 },
       { path: "files/1bac/Education islamique/12 - sourat yussuf part 3 [43-57].m4a", size: 1532278 },
