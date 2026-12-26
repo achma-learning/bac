@@ -16,6 +16,8 @@ Static website with two sections:
 
 The site reads the file list live, so files added to the item later appear without another change here. Audio files get a player.
 
+Small files can also be stored here, under `files/<section>/<folder>/`, and listed in `config.js` under `files`.
+
 ## Preview
 
 ```bash

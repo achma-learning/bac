@@ -33,6 +33,18 @@ async function loadItem(id) {
     });
 }
 
+// A file stored in this repository: files/<section>/<folder>/<name>
+function localFile({ path, size: bytes }) {
+  const parts = path.split("/");
+  const name = parts.pop();
+  return {
+    name,
+    folder: parts.slice(2).join(" / "),
+    size: size(bytes),
+    url: path.split("/").map(encodeURIComponent).join("/"),
+  };
+}
+
 function load(id) {
   if (!cache.has(id)) {
     const p = loadItem(id);
@@ -87,8 +99,8 @@ async function show() {
     if (a.dataset.section === section) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   }
-  const items = window.BAC_SECTIONS?.[section]?.items ?? [];
-  if (!items.length) {
+  const { items = [], files = [] } = window.BAC_SECTIONS?.[section] ?? {};
+  if (!items.length && !files.length) {
     $("status").textContent = "Les fichiers de cette section arrivent bientôt.";
     return;
   }
@@ -96,7 +108,10 @@ async function show() {
   const results = await Promise.allSettled(items.map(load));
   if (section !== current) return; // the visitor switched section meanwhile
   const failed = items.filter((_, i) => results[i].status === "rejected");
-  shown = results.flatMap((r) => (r.status === "fulfilled" ? r.value : []));
+  shown = [
+    ...files.map(localFile),
+    ...results.flatMap((r) => (r.status === "fulfilled" ? r.value : [])),
+  ];
   const cmp = new Intl.Collator("fr", { numeric: true }).compare;
   shown.sort((a, b) => cmp(a.folder, b.folder) || cmp(a.name, b.name));
   $("search-box").hidden = !shown.length;
