@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bac : 1bac et 2bac-sm</title>
+<meta name="description" content="Cours, exercices et audios pour la 1re et la 2e année du baccalauréat.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Bac</h1>
+  <nav aria-label="Sections">
+    <a href="#1bac" data-section="1bac"><strong>1bac</strong><span>1re année</span></a>
+    <a href="#2bac-sm" data-section="2bac-sm"><strong>2bac-sm</strong><span>2e année, sciences maths</span></a>
+  </nav>
+</header>
+<main>
+  <h2 id="title"></h2>
+  <label id="search-box" hidden>Rechercher un fichier
+    <input id="search" type="search" autocomplete="off">
+  </label>
+  <p id="status" role="status"></p>
+  <div id="files"></div>
+</main>
+<noscript>Ce site a besoin de JavaScript pour afficher les fichiers.</noscript>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
