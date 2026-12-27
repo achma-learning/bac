@@ -98,9 +98,10 @@ const plain = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 
 function describe(f) {
   const place = BAC_ORGANIZE.organize(f);
+  place.school = f.school || BAC_ORGANIZE.school(f);
   if (place.kind === "note" && place.module) place.kind = "cours";
   const kind = KINDS.find(([k]) => k === place.kind)[1];
-  const words = [f.name, f.folder, kind, place.module, place.title, f.text, SESSIONS[place.session]];
+  const words = [f.name, f.folder, kind, place.module, place.title, place.school, f.text, SESSIONS[place.session]];
   return { ...f, ...place, words: plain(words.filter(Boolean).join(" ")) };
 }
 
@@ -157,19 +158,41 @@ function moduleBlock(module, files, open) {
   return box;
 }
 
+const byRank = (names) => (a, b) => names.indexOf(a) - names.indexOf(b);
+const unique = (list, key) => [...new Set(list.map((f) => f[key]))];
+
+// Headings for lessons, exams and so on, each with its modules.
+function kindBlocks(list, tag, open) {
+  return KINDS.flatMap(([kind, heading]) => {
+    const files = list.filter((f) => f.kind === kind);
+    if (!files.length) return [];
+    const title = el(tag, { textContent: heading });
+    if (kind === "note") return [title, el("ul", {}, ...files.map(row))];
+    const modules = unique(files, "module").sort(byRank(BAC_ORGANIZE.MODULES));
+    return [title, ...modules.map((m) => moduleBlock(m, files.filter((f) => f.module === m), open || modules.length === 1))];
+  });
+}
+
+function schoolBlocks(list, open) {
+  return unique(list, "school").sort(byRank(BAC_ORGANIZE.SCHOOLS)).map((s) => {
+    const files = list.filter((f) => f.school === s);
+    return el("details", { className: "school", open }, el("summary", { textContent: `${s} (${files.length})` }),
+      el("div", {}, ...kindBlocks(files, "h4", open)));
+  });
+}
+
+function count(list) {
+  const notes = list.filter((f) => f.text).length;
+  const say = (n, word) => (n ? [`${n} ${word}${n > 1 ? "s" : ""}`] : []);
+  return [...say(list.length - notes, "fichier"), ...say(notes, "note")].join(" et ");
+}
+
 function draw() {
   const q = $("search").value.trim();
   const list = shown.filter(matcher(q));
-  const rank = (m) => BAC_ORGANIZE.MODULES.indexOf(m);
-  $("files").replaceChildren(...KINDS.flatMap(([kind, heading]) => {
-    const files = list.filter((f) => f.kind === kind);
-    if (!files.length) return [];
-    if (kind === "note") return [el("h3", { textContent: heading }), el("ul", {}, ...files.map(row))];
-    const modules = [...new Set(files.map((f) => f.module))].sort((a, b) => rank(a) - rank(b));
-    return [el("h3", { textContent: heading }), ...modules.map((m) =>
-      moduleBlock(m, files.filter((f) => f.module === m), Boolean(q) || modules.length === 1))];
-  }));
-  return list.length;
+  const bySchool = Boolean(window.BAC_SECTIONS?.[current]?.bySchool);
+  $("files").replaceChildren(...(bySchool ? schoolBlocks : (l, o) => kindBlocks(l, "h3", o))(list, Boolean(q)));
+  return list;
 }
 
 async function show() {
@@ -198,7 +221,7 @@ async function show() {
   const failed = [...items, ...zips.map((z) => z.folder)].filter((_, i) => results[i].status === "rejected");
   shown = [
     ...files.map(localFile),
-    ...notes.map(({ title, text }) => ({ name: `${title}.txt`, folder: "", text })),
+    ...notes.map(({ title, text, school }) => ({ name: `${title}.txt`, folder: "", text, school })),
     ...results.flatMap((r) => (r.status === "fulfilled" ? r.value : [])),
   ].map(describe);
   const cmp = new Intl.Collator("fr", { numeric: true }).compare;
@@ -207,12 +230,11 @@ async function show() {
   draw();
   $("status").textContent = failed.length
     ? `Impossible de charger : ${failed.join(", ")}. Réessayez plus tard.`
-    : `${shown.length} fichier${shown.length > 1 ? "s" : ""}`;
+    : count(shown);
 }
 
 $("search").addEventListener("input", () => {
-  const n = draw();
-  $("status").textContent = n ? `${n} fichier${n > 1 ? "s" : ""}` : "Aucun fichier ne correspond.";
+  $("status").textContent = count(draw()) || "Aucun fichier ne correspond.";
 });
 addEventListener("hashchange", show);
 show();

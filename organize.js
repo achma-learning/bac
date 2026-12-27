@@ -1,6 +1,6 @@
 "use strict";
 // Decides where each file goes: kind (cours, examen, cadre, note), module, title,
-// and for exams the year and session. Unknown files are guessed from their name and folder.
+// and for exams the year and session. school() gives the school of a concours file. Unknown files are guessed from their name and folder.
 (() => {
   const PC = "Physique-Chimie", EI = "Éducation islamique", ALL = "Tous les modules", OTHER = "Autres";
   const MODULES = ["Maths", PC, "SVT", "Anglais", "Français", "Arabe", "Histoire-Géographie", "Philosophie", EI, ALL, "Autres filières", OTHER];
@@ -86,6 +86,41 @@
   const guess = (text) => (GUESS.find(([re]) => re.test(text)) || [])[1];
   const bare = (name) => name.replace(/\.[a-z0-9]{2,4}$/i, "");
 
+  // Schools, in page order. The first pattern found in the file name, then in its folder, wins.
+  const SCHOOLS = [
+    ["Ensam", /\bensam\b/i],
+    ["Ensa", /\bensa\b/i],
+    ["Médecine", /m[ée]decine(?! dentaire)/i],
+    ["Médecine dentaire", /dentaire|\bfmd\b/i],
+    ["Pharmacie", /pharmacie/i],
+    ["Architecture (ENA)", /architecture|\bena\b/i],
+    ["ISCAE", /\biscae\b/i],
+    ["Agronomie (APESA)", /\bapesa\b/i],
+    ["Agriculture de Meknès (ENAM)", /\benam\b/i],
+    ["ISPITS", /\bispits\b/i],
+    ["ISSS", /\bisss\b/i],
+    ["IFCS", /\bifcs\b/i],
+    ["ISIC", /\bisic\b/i],
+    ["ISEM", /\bisem\b/i],
+    ["ISPM", /\bispm\b/i],
+    ["ISITT", /\bisitt\b/i],
+    ["ISMAC", /\bismac\b/i],
+    ["INAS", /\binas\b/i],
+    ["ISTP", /\bistp\b/i],
+  ];
+  const SEVERAL = "Plusieurs écoles";
+  // Books written for several schools, whatever folder they are in.
+  const SHARED = /^(astuces-concours|rochdi formule)/i;
+  function school({ name, folder }) {
+    if (SHARED.test(name)) return SEVERAL;
+    const text = [name, folder].map((t) => t.replace(/[_-]/g, " "));
+    for (const t of text) {
+      const found = SCHOOLS.find(([, re]) => re.test(t));
+      if (found) return found[0];
+    }
+    return SEVERAL;
+  }
+
   function details(text) {
     const v = /\bv(\d)\b/i.exec(text);
     const extra = [/\bar\b/i.test(text) && "arabe", v && `version ${v[1]}`, /bad quality/i.test(text) && "qualité moyenne"].filter(Boolean);
@@ -120,5 +155,5 @@
       : /examen|nationa|concours|rattrapage|sujet/i.test(where) ? "examen" : "cours";
     return { kind, module: guess(name) || guess(folder) || (kind === "note" ? "" : OTHER), title: bare(name), order: 1000 };
   }
-  globalThis.BAC_ORGANIZE = { organize, MODULES };
+  globalThis.BAC_ORGANIZE = { organize, school, MODULES, SCHOOLS: [...SCHOOLS.map(([s]) => s), SEVERAL] };
 })();

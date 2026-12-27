@@ -7,6 +7,9 @@ h1 { margin:0 0 16px; font-size:1.75rem; }
 h2 { margin:32px 0 12px; font-size:1.4rem; }
 summary { padding:12px 0; font-weight:600; cursor:pointer; }
 h3 { margin:32px 0 4px; font-size:1.2rem; }
+h4 { margin:12px 0 0; font-size:1rem; color:var(--mute); }
+.school > summary { font-size:1.15rem; }
+.school > div { padding:0 0 16px 14px; }
 details { border-bottom:1px solid var(--line); }
 details > ul, details > table { margin-bottom:16px; }
 table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); }

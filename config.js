@@ -6,6 +6,7 @@
 // "files" lists files stored in this repository, as files/<section>/<folder>/<name>.
 // "zips" lists folders of a zip hosted on Internet Archive. Its index in data/ is made
 // by tools/build_catalog.py. "skip" hides files already stored in this repository.
+// "bySchool" groups a section by school first.
 // "notes" adds short texts under "Conseils et liens"; web addresses in them become links.
 window.BAC_SECTIONS = {
   "1bac": {
@@ -30,13 +31,22 @@ window.BAC_SECTIONS = {
     hint: "N = session normale, R = session de rattrapage.",
   },
   "concours": {
+    bySchool: true,
     items: [],
     zips: [{ catalog: "data/supports-lycee-maroc-2023.json", folder: "Supports lycée/Concours" }],
     notes: [
-      {
-        title: "PrepBac : sommaire des concours",
-        text: "Médecine, médecine dentaire, pharmacie, architecture, APESA, ENAM, ISCAE, ISPITS et autres : https://prepbaccom.wordpress.com/concours/",
-      },
+      { school: "Plusieurs écoles", title: "PrepBac : sommaire des concours", text: "https://prepbaccom.wordpress.com/concours/" },
+      // One PrepBac page per school: [school, page number]
+      ...[
+        ["Médecine", 2], ["Architecture (ENA)", 3], ["Médecine dentaire", 4], ["Pharmacie", 5],
+        ["Agronomie (APESA)", 6], ["Agriculture de Meknès (ENAM)", 7], ["ISCAE", 8], ["ISIC", 9],
+        ["ISSS", 10], ["INAS", 11], ["ISITT", 12], ["ISPITS", 13], ["ISEM", 14], ["ISPM", 15],
+        ["ISMAC", 16], ["IFCS", 17], ["ISTP", 18],
+      ].map(([school, page]) => ({
+        school,
+        title: "Anciens concours sur PrepBac",
+        text: `https://prepbaccom.wordpress.com/concours/${page}/`,
+      })),
     ],
   },
 };

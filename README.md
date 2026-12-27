@@ -4,7 +4,7 @@ Static website with three sections:
 
 - **1bac** (1re année du bac)
 - **2bac-sm** (2e année du bac, sciences maths)
-- **concours** (Ensam, médecine)
+- **concours** (sorted by school)
 
 ## Add data
 
@@ -28,6 +28,8 @@ python3 tools/build_catalog.py my-item my-file.zip > data/my-item.json
 ## How files are sorted
 
 `organize.js` puts each file under lessons, exams or cadres de référence, then by module. Exams named like `(PC) 2022 N c.pdf` (N or R, `c` for a correction) go into the year table on their own. Other files are guessed from their name and folder; add a line to `KNOWN` to choose the module and title.
+
+In **concours**, files are grouped by school first. The school is found in the file name or folder, so `Concours/Medecine/...` goes under Médecine.
 
 ## Preview
 
