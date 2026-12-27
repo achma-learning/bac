@@ -1,9 +1,10 @@
 # bac
 
-Static website with two sections:
+Static website with three sections:
 
 - **1bac** (1re année du bac)
 - **2bac-sm** (2e année du bac, sciences maths)
+- **concours** (Ensam, médecine)
 
 ## Add data
 
@@ -17,6 +18,12 @@ Static website with two sections:
 The site reads the file list live, so files added to the item later appear without another change here. Audio files get a player.
 
 Small files can also be stored here, under `files/<section>/<folder>/`, and listed in `config.js` under `files`.
+
+If the item holds a zip, build an index of it from a local copy, then list its folders in `config.js` under `zips`:
+
+```bash
+python3 tools/build_catalog.py my-item my-file.zip > data/my-item.json
+```
 
 ## Preview
 

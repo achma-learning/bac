@@ -1,0 +1,973 @@
+{
+ "base": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/",
+ "files": [
+  {
+   "path": "Supports lycée/Concours/Ensam/concours d'accès à l'ENSAM.pdf",
+   "size": 44029992
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2005 - epreuve maths.pdf",
+   "size": 1192166
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2005 - epreuve PC.pdf",
+   "size": 1769655
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2006 - maths.pdf",
+   "size": 1265011
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2006 - pc.pdf",
+   "size": 2092854
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2007 - maths.pdf",
+   "size": 1033297
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2007 - pc.pdf",
+   "size": 2064048
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2008 - maths.pdf",
+   "size": 1272323
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2008 - pc.pdf",
+   "size": 1848543
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2009 - maths.pdf",
+   "size": 920416
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2009 - pc.pdf",
+   "size": 1752847
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2010 - maths.pdf",
+   "size": 2498103
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2010 - pc.pdf",
+   "size": 2230499
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2011 - maths.pdf",
+   "size": 949601
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2011 - pc.pdf",
+   "size": 1855799
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2012 - maths.pdf",
+   "size": 811311
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2012 - pc.pdf",
+   "size": 3080103
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ensam 2012,2014 - pc.pdf",
+   "size": 5855810
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2013 - maths.pdf",
+   "size": 971803
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2013 - pc.pdf",
+   "size": 2544411
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2014 - maths.pdf",
+   "size": 1810763
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2014 - pc.pdf",
+   "size": 2602119
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2015 - maths.pdf",
+   "size": 1212057
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2015 - pc.pdf",
+   "size": 3703654
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2016 - maths.pdf",
+   "size": 1173213
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2016 - pc.pdf",
+   "size": 1972402
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2017 - maths.pdf",
+   "size": 849129
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2017 - pc (ar).pdf",
+   "size": 1117477
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2018 - maths.pdf",
+   "size": 659261
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2018 - pc v2.pdf",
+   "size": 717360
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2018 - pc.pdf",
+   "size": 2367039
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2019 - maths.pdf",
+   "size": 1061974
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2019 - pc.pdf",
+   "size": 1529857
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2021 - maths.pdf",
+   "size": 2186722
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2021 - pc.pdf",
+   "size": 3347006
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2022 - maths.pdf",
+   "size": 4275381
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2022 - pc.pdf",
+   "size": 1650693
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2023 - maths.pdf",
+   "size": 316317
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/epreuve/ENSAM 2023 - pc.pdf",
+   "size": 581451
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/livre-des-concours-d_acces-a-l_ENSAM.pdf",
+   "size": 38570153
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/livres_concours_ensam.pdf",
+   "size": 43654136
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/some link.txt",
+   "size": 772,
+   "text": "playlists\r\nhttps://www.youtube.com/playlist?list=PLCDqFDWoArxrIMzZji19YWBBFclnyCT6U\r\nhttps://www.youtube.com/playlist&list=PLPMCOIL54o6Xr3REvMbh8vH0_ZcB4ALc6\r\nhttps://www.youtube.com/playlist&list=PLmsA2lqU91ymChjLW_P-wUjLP4UnVAWZZ\r\n\r\n\tothers\r\nhttps://www.pdfmath.com/ensam/\r\nhttps://groupe-reussite.fr/ressources/annales-concours-maroc-ensam/\r\nhttps://www.alloschool.com/course/concours-d-acces-ensam-ecoles-nationales-superieures-d-arts-et-metiers\r\nhttps://moutamadris.ma/exemple-concours-ensam/\r\nhttps://chtoukaphysique.com/epreuves-2/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%88%D9%84%D9%88%D8%AC-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7/\r\nhttps://beinbac.com/concours-bac/"
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/technique/astuces-concours-ver.pdf",
+   "size": 7248881
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/technique/derivees-usuelles.pdf",
+   "size": 36002
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/technique/developpements-limites.pdf",
+   "size": 28195
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/technique/equivalents-usuels.pdf",
+   "size": 21860
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/technique/Livre_Astuces_Concours_2023.pdf",
+   "size": 62444140
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/technique/primitives-usuelles.pdf",
+   "size": 33057
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/technique/rochdi formule.pdf",
+   "size": 678562
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/technique/techniques_ensam.pdf",
+   "size": 322825
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/technique/trigonometrie-circulaire.pdf",
+   "size": 50472
+  },
+  {
+   "path": "Supports lycée/Concours/Ensam/technique/valeurs-numeriques-usuelles.pdf",
+   "size": 32210
+  },
+  {
+   "path": "Supports lycée/Concours/Medecine.txt",
+   "size": 138,
+   "text": "By CHRAIBI Rim: https://linktr.ee/rimchraibi\r\nPlaylist Validaremos (Concours de médecine): https://www.youtube.com/c/ValidaremosStudies"
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC  FRANCAIS TT Op 2021.pdf",
+   "size": 353504
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC ARABE Op SC ET TECH 2021.pdf",
+   "size": 339513
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC HG ORIGINEL ARABE 2021.pdf",
+   "size": 454128
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC HG SC EXP SM ECO ORIGINEL CHARIA 2021.pdf",
+   "size": 435978
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC INSTRUCTION ISLAMIQUE TT Op 2021.pdf",
+   "size": 473128
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC LOGHA CHARIA 2021.pdf",
+   "size": 218247
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC MATH ARTS APPLIQUES.pdf",
+   "size": 150755
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC MATH LETTRE SC HUMAINS ET ARABE ORIGINAL 2021.pdf",
+   "size": 173232
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC PRO LANGUE ET CULTURE ARABE 2021.pdf",
+   "size": 357358
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC PRO MATH ART CULINAIRE ET RESTAURATION 2021.pdf",
+   "size": 153790
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/Cadre ref 1er bac2021/CDR ACTUALISE EXAM REG 1ERE ANNEE BAC PRO MATH STYLISME 2021.pdf",
+   "size": 167575
+  },
+  {
+   "path": "Supports lycée/Support 1BAC Sc/سورة يوسف (12) - مصحف الحدر لمراجعة الحفاظ بصوت القارئ الشيخ د.أحمد ديبان.mp3",
+   "size": 7099892
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Advice.txt",
+   "size": 181,
+   "text": "S'abonner Newsletter (mal9itha, mais archive hahowa): https://baclibre.ma/postss/\r\n\r\nChaine original (conseil): https://www.youtube.com/@BaclibreMa_DocJamal\r\nvoire chaine: with Idir"
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/ENGLISH National.pdf",
+   "size": 68738508
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2008 N c.pdf",
+   "size": 119043
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2008 N.pdf",
+   "size": 1804584
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2008 R c.pdf",
+   "size": 120101
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2008 R.pdf",
+   "size": 48558
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2009 N c.pdf",
+   "size": 536744
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2009 N.pdf",
+   "size": 192574
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2009 R c.pdf",
+   "size": 543748
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2009 R.pdf",
+   "size": 678772
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2010 N c.pdf",
+   "size": 159462
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2010 N.pdf",
+   "size": 289892
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2010 R c.pdf",
+   "size": 174149
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2010 R.pdf",
+   "size": 299475
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2011 N c.pdf",
+   "size": 173517
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2011 N.pdf",
+   "size": 424164
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2011 R c.pdf",
+   "size": 158687
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2011 R.pdf",
+   "size": 403488
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2012 N c.pdf",
+   "size": 163585
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2012 N.pdf",
+   "size": 474472
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2012 R c.pdf",
+   "size": 165533
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2012 R.pdf",
+   "size": 435995
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2013 N c.pdf",
+   "size": 260559
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2013 N.pdf",
+   "size": 536750
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2013 R c.pdf",
+   "size": 343673
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2013 R.pdf",
+   "size": 1074413
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2014 N c.pdf",
+   "size": 381235
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2014 N.pdf",
+   "size": 554107
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2014 R c.pdf",
+   "size": 418598
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2014 R.pdf",
+   "size": 1395226
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2015 N c.pdf",
+   "size": 437363
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2015 N.pdf",
+   "size": 900915
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2015 R c.pdf",
+   "size": 494159
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2015 R.pdf",
+   "size": 1061078
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2016 N c.pdf",
+   "size": 290222
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2016 N.pdf",
+   "size": 748910
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2016 R c.pdf",
+   "size": 109278
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2016 R.pdf",
+   "size": 802851
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2017 N c.pdf",
+   "size": 642963
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2017 N.pdf",
+   "size": 1151929
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2017 R c.pdf",
+   "size": 637085
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2017 R.pdf",
+   "size": 1113466
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2018 N c.pdf",
+   "size": 495366
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2018 N.pdf",
+   "size": 1084180
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2018 R c.pdf",
+   "size": 491058
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2018 R.pdf",
+   "size": 1124257
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2019 N c.pdf",
+   "size": 445280
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2019 N.pdf",
+   "size": 480205
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2019 R c.pdf",
+   "size": 426443
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2019 R.pdf",
+   "size": 537290
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2020 N c.pdf",
+   "size": 484231
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2020 N.pdf",
+   "size": 1004398
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2020 R c.pdf",
+   "size": 440607
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2020 R.pdf",
+   "size": 1733574
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2021 N c.pdf",
+   "size": 99693
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2021 N.pdf",
+   "size": 244020
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2021 R c.pdf",
+   "size": 99064
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/separated/(ANG) 2021 R.pdf",
+   "size": 1450613
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Anglais/_www.qissmi.com_-bridge_final_2020.pdf",
+   "size": 10577940
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/entrainemnt exercice.txt",
+   "size": 85,
+   "text": "Physique: Al Moussaid en Physique Chimie - 2bac\r\nMath: Maxi Math (tome 1 et 2) - 2bac"
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/+++By Pr Badr Eddine EL FATIHI/Dérivation et fonctions.pdf",
+   "size": 4136348
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/+++By Pr Badr Eddine EL FATIHI/Fonctions logarithmes.pdf",
+   "size": 4504681
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/+++By Pr Badr Eddine EL FATIHI/Intégration - professeur Badr Eddine Elfatihi.pdf",
+   "size": 3367882
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/+++By Pr Badr Eddine EL FATIHI/limites et continuité.pdf",
+   "size": 3116590
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/+++By Pr Badr Eddine EL FATIHI/Source.txt",
+   "size": 35,
+   "text": "http://professeurbadr.blogspot.com/"
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/+++By Pr Badr Eddine EL FATIHI/Suites numériques.pdf",
+   "size": 3153678
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/+++By Pr Badr Eddine EL FATIHI/Trigonométrie - Professeur Badr Eddine ELFATIHI.pdf",
+   "size": 664864
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/+++By Pr Badr Eddine EL FATIHI/كتاب الامتحانات الوطنية - الأستاذ بدر الدين الفاتحي.pdf",
+   "size": 8268337
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/Examens 2 Bac MATHS SM 2021 d’Excellence.pdf",
+   "size": 8268337
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/Nationaux/correctione exam maths 2015-2021.pdf",
+   "size": 3505906
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/Nationaux/math natio 2015-2020.pdf",
+   "size": 1137924
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/Nationaux/Maths nationnal 2008-2021.pdf",
+   "size": 1835383
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/Résumer/Résumer maths excellence.pdf",
+   "size": 1742837
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Maths/Résumer/Résumé Maths 2 BAC SM BIOF.pdf",
+   "size": 865609
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/+++Tout en un/الفلسفة علوم, الحجاجي.pdf",
+   "size": 52611026
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/+++Tout en un/نشرة صدى الحكمة للنشر والتوثيق الفلسفي؛ العدد الثالث (ماي 2021) .pdf",
+   "size": 13739927
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/Good support.txt",
+   "size": 388,
+   "text": "https://www.youtube.com/@user-ScolaireISPARTA/videos\r\nhttps://www.youtube.com/@janahofficiel/videos\r\nhttps://www.youtube.com/watch?v=lhPx30t1f0M , (voire les video anciens)\r\n\r\nvoire les ancien live (de corona) sur facebook (https://web.facebook.com/Groupescolaireisparta/videos) ou rassembler par des autres chaines si possible ; exemple: https://web.facebook.com/watch/?v=306022877047753"
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/Philo - Nationals [SM].pdf",
+   "size": 49428750
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/السياسة.pdf",
+   "size": 6655814
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/المعرفة.pdf",
+   "size": 7024027
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/المنهجية/السؤال philo.pdf",
+   "size": 1207471
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/المنهجية/القولة philo.pdf",
+   "size": 1211215
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/المنهجية/المنهجيات.pdf",
+   "size": 16890892
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/المنهجية/النص philo.pdf",
+   "size": 1141045
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/الوضع البشري.pdf",
+   "size": 6316659
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Philosophie/ملخصات الفلسفة-الثانية باكاوريا.pdf",
+   "size": 7256510
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2008 N correction en details ar.pdf",
+   "size": 423033
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2008 R correction en details ar.pdf",
+   "size": 243009
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2009 N correction en details ar.pdf",
+   "size": 392858
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2009 R correction en details ar.pdf",
+   "size": 248606
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2010 N correction en details ar.pdf",
+   "size": 188920
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2010 R correction en details ar.pdf",
+   "size": 254696
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2011 N correction en details ar.pdf",
+   "size": 220650
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2011 R correction en details ar.pdf",
+   "size": 551814
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2012 N correction en details ar.pdf",
+   "size": 460785
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2012 R correction en details ar.pdf",
+   "size": 674360
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2013 N correction en details ar.pdf",
+   "size": 482109
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2013 R correction en details ar.pdf",
+   "size": 654805
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2014 N correction en details ar.pdf",
+   "size": 468714
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2014 R correction en details ar.pdf",
+   "size": 667026
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2015 N correction en details ar.pdf",
+   "size": 738412
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2015 R correction en details ar.pdf",
+   "size": 1364946
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2016 N correction en details ar.pdf",
+   "size": 166100
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2016 R correction en details.pdf",
+   "size": 290904
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2017 N correction en details (v2).pdf",
+   "size": 973679
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2017 N correction en details.pdf",
+   "size": 185352
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2017 R correction en details.pdf",
+   "size": 261487
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2018 N corrigée en détails (v2).pdf",
+   "size": 383075
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2018 N corrigée en détails (v3).pdf",
+   "size": 614781
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2018 N corrigée en détails.pdf",
+   "size": 304394
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2018 R correction en details ar.pdf",
+   "size": 1318761
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2018 R correction en details.pdf",
+   "size": 2385425
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2019 N corrigée en détails.pdf",
+   "size": 3971765
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2019 R corrigée en détails (v2).pdf",
+   "size": 4234791
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2019 R corrigée en détails.pdf",
+   "size": 455718
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2020 N correction en details ar.pdf",
+   "size": 2358047
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2020 R correction en details.pdf",
+   "size": 929379
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2021 N correction en details ar.pdf",
+   "size": 1194259
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/pc correction/(PC) 2021 N correction en details.pdf",
+   "size": 122239
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/PC nationaux 2008-2021 (N+RT) resized.pdf",
+   "size": 83449697
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/Résumer/BLUE-OCEAN-STRATEGY-book-summary.pdf",
+   "size": 134112
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/Résumer/resumes-de-cours-physique-et-chimie-2eme-bac-2.pdf",
+   "size": 4431860
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/Résumer/Résumer PC - BABA EL HOUSSINE..pdf",
+   "size": 5485403
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2009 R c.pdf",
+   "size": 840666
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2010 N c.pdf",
+   "size": 254412
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2010 R c.pdf",
+   "size": 282156
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2011 N c.pdf",
+   "size": 237484
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2011 R c.pdf",
+   "size": 261646
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2012 N c.pdf",
+   "size": 212211
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2012 R c.pdf",
+   "size": 188910
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2013 N c.pdf",
+   "size": 532277
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2013 R c.pdf",
+   "size": 494169
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2014 N c.pdf",
+   "size": 543328
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2014 R c.pdf",
+   "size": 546635
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2015 N c (bad quality).pdf",
+   "size": 4181825
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2016 N c.pdf",
+   "size": 876858
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2016 R c.pdf",
+   "size": 866833
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2017 N c.pdf",
+   "size": 761113
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2017 R c.pdf",
+   "size": 797086
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2018 N c.pdf",
+   "size": 781277
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2018 R c.pdf",
+   "size": 748238
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2019 N c 2 in 1.pdf",
+   "size": 390507
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2019 R c 2 in 1.pdf",
+   "size": 273534
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2020 N c.pdf",
+   "size": 751596
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2020 R c.pdf",
+   "size": 788630
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2021 N c.pdf",
+   "size": 287415
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Physique/عناصر الاجابة/(Pc) 2021 R c.pdf",
+   "size": 299698
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Pour nationaux.txt",
+   "size": 74,
+   "text": "https://soutien-excel.com/\r\nhttps://www.alloschool.com/category/2nd-degree"
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Nationals svt (2016 - 2021).pdf",
+   "size": 84392784
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2016 N c.pdf",
+   "size": 657852
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2016 N.pdf",
+   "size": 724803
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2016 R c.pdf",
+   "size": 586769
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2016 R.pdf",
+   "size": 849272
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2017 N c.pdf",
+   "size": 725915
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2017 N.pdf",
+   "size": 888778
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2017 R c.pdf",
+   "size": 701348
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2017 R.pdf",
+   "size": 778249
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2018 N c.pdf",
+   "size": 990014
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2018 N.pdf",
+   "size": 1115046
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2018 R c.pdf",
+   "size": 812379
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2018 R.pdf",
+   "size": 714882
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2019 N c.pdf",
+   "size": 379380
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2019 N.pdf",
+   "size": 636833
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2019 R c.pdf",
+   "size": 542159
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2019 R.pdf",
+   "size": 821401
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2020 N c.pdf",
+   "size": 954239
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2020 N.pdf",
+   "size": 1082982
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2020 R c.pdf",
+   "size": 1004874
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2020 R.pdf",
+   "size": 982906
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2021 N c.pdf",
+   "size": 330861
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2021 N.pdf",
+   "size": 475048
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2021 R c.pdf",
+   "size": 363218
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Svt/Separated/(SVT) 2021 R.pdf",
+   "size": 2194421
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/Voire cadre referentiel - Important.txt",
+   "size": 15,
+   "text": "Voire cadre ref"
+  },
+  {
+   "path": "Supports lycée/Support 2BAC SM/سورة يس (36) - مصحف الحدر لمراجعة الحفاظ بصوت القارئ الشيخ د.أحمد ديبان.mp3",
+   "size": 2604476
+  }
+ ]
+}
