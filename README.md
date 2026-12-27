@@ -8,7 +8,7 @@ Static website with three sections:
 
 ## Add data
 
-1. Upload the files to an [Internet Archive](https://archive.org) item. Folders become headings on the page.
+1. Upload the files to an [Internet Archive](https://archive.org) item.
 2. Put the item's identifier in `config.js`, under the right section:
 
 ```js
@@ -24,6 +24,10 @@ If the item holds a zip, build an index of it from a local copy, then list its f
 ```bash
 python3 tools/build_catalog.py my-item my-file.zip > data/my-item.json
 ```
+
+## How files are sorted
+
+`organize.js` puts each file under lessons, exams or cadres de référence, then by module. Exams named like `(PC) 2022 N c.pdf` (N or R, `c` for a correction) go into the year table on their own. Other files are guessed from their name and folder; add a line to `KNOWN` to choose the module and title.
 
 ## Preview
 

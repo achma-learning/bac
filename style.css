@@ -6,7 +6,12 @@ body { margin:0 auto; max-width:860px; padding:24px 16px 64px; background:var(--
 h1 { margin:0 0 16px; font-size:1.75rem; }
 h2 { margin:32px 0 12px; font-size:1.4rem; }
 summary { padding:12px 0; font-weight:600; cursor:pointer; }
-#files > ul { margin:12px 0; }
+h3 { margin:32px 0 4px; font-size:1.2rem; }
+details { border-bottom:1px solid var(--line); }
+details > ul, details > table { margin-bottom:16px; }
+table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); }
+th, td { padding:10px 12px; border-top:1px solid var(--line); text-align:start; vertical-align:top; }
+td a { display:block; padding:3px 0; color:var(--accent); }
 #hint:empty { display:none; }
 .note { margin:4px 0 0; white-space:pre-line; overflow-wrap:anywhere; }
 .note a { color:var(--accent); }
