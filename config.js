@@ -2,7 +2,7 @@
 // The identifier is the last part of the item's address:
 //   https://archive.org/details/my-item  ->  "my-item"
 // A section can list several items. Files are read live from Internet Archive,
-// and folders inside an item become the headings on the page.
+// and organize.js sorts them into lessons and exams, by module.
 // "files" lists files stored in this repository, as files/<section>/<folder>/<name>.
 // "zips" lists folders of a zip hosted on Internet Archive. Its index in data/ is made
 // by tools/build_catalog.py. "skip" hides files already stored in this repository.
@@ -26,7 +26,7 @@ window.BAC_SECTIONS = {
     files: [
       { path: "files/2bac-sm/Education islamique/36 - sourat yassine full [1-83].mp3", size: 2604476 },
     ],
-    hint: "Dans les noms d'examens : N = session normale, R = rattrapage, c = corrigé.",
+    hint: "N = session normale, R = session de rattrapage.",
   },
   "concours": {
     items: [],

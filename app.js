@@ -86,36 +86,88 @@ function el(tag, props, ...children) {
   return node;
 }
 
+const KINDS = [
+  ["cours", "Supports de cours"],
+  ["examen", "Examens"],
+  ["cadre", "Cadres de référence"],
+  ["note", "Conseils et liens"],
+];
+const SESSIONS = { N: "Normale", R: "Rattrapage" };
+
+const plain = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+
+function describe(f) {
+  const place = BAC_ORGANIZE.organize(f);
+  if (place.kind === "note" && place.module) place.kind = "cours";
+  const kind = KINDS.find(([k]) => k === place.kind)[1];
+  const words = [f.name, f.folder, kind, place.module, place.title, f.text, SESSIONS[place.session]];
+  return { ...f, ...place, words: plain(words.filter(Boolean).join(" ")) };
+}
+
+// Every word must match. Single letters, such as N or R, must be a whole word.
+function matcher(query) {
+  const terms = plain(query).split(/\s+/).filter(Boolean);
+  return (f) => {
+    const whole = new Set(f.words.split(/[^\p{L}\p{N}]+/u));
+    return terms.every((t) => (t.length === 1 ? whole.has(t) : f.words.includes(t)));
+  };
+}
+
+const link = (f) => el("a", { href: f.url, target: "_blank", rel: "noopener", dir: "auto", title: `${f.name} (${f.size})`, textContent: f.title });
+
 // A text note, shown on the page with its web addresses as links.
 function note(f) {
   const parts = f.text.split(/(https?:\/\/\S+)/);
-  return el("li", {}, el("strong", { textContent: f.name.replace(/\.txt$/i, "") }),
+  return el("li", {}, el("strong", { textContent: f.title }),
     el("p", { className: "note" }, ...parts.map((p, i) => (i % 2
       ? el("a", { href: p, target: "_blank", rel: "noopener", textContent: p }) : p))));
 }
 
+function row(f) {
+  if (f.text) return note(f);
+  const li = el("li", {}, el("div", { className: "row" }, link(f), el("span", { className: "size", textContent: f.size })));
+  if (AUDIO.test(f.name)) {
+    const audio = el("audio", { controls: true, preload: "none", src: f.url });
+    audio.setAttribute("aria-label", f.title);
+    li.append(audio);
+  }
+  return li;
+}
+
+// Exams of one module: a line per year, a column per session.
+function examTable(files) {
+  const sessions = files.some((f) => f.session) ? ["N", "R"] : [""];
+  const years = [...new Set(files.map((f) => f.year))].sort((a, b) => b - a);
+  const head = el("tr", {}, ...["Année", ...sessions.map((s) => SESSIONS[s] || "Épreuve")]
+    .map((t) => el("th", { scope: "col", textContent: t })));
+  const lines = years.map((y) => el("tr", {}, el("th", { scope: "row", textContent: y }),
+    ...sessions.map((s) => {
+      const cell = files.filter((f) => f.year === y && f.session === s).sort((a, b) => a.order - b.order);
+      return el("td", {}, ...(cell.length ? cell.map(link) : ["–"]));
+    })));
+  return el("table", {}, el("thead", {}, head), el("tbody", {}, ...lines));
+}
+
+function moduleBlock(module, files, open) {
+  const loose = files.filter((f) => !f.year);
+  const dated = files.filter((f) => f.year);
+  const box = el("details", { open }, el("summary", { textContent: `${module} (${files.length})` }));
+  if (loose.length) box.append(el("ul", {}, ...loose.map(row)));
+  if (dated.length) box.append(examTable(dated));
+  return box;
+}
+
 function draw() {
-  const q = $("search").value.trim().toLocaleLowerCase();
-  const list = shown.filter((f) => `${f.folder} ${f.name}`.toLocaleLowerCase().includes(q));
-  list.sort((a, b) => Number(!!a.folder) - Number(!!b.folder)); // files outside any folder first
-  const groups = new Map();
-  for (const f of list) groups.set(f.folder, [...(groups.get(f.folder) || []), f]);
-  $("files").replaceChildren(...[...groups].map(([folder, files]) => {
-    const ul = el("ul", {}, ...files.map((f) => {
-      if (f.text) return note(f);
-      const li = el("li", {}, el("div", { className: "row" },
-        el("a", { href: f.url, target: "_blank", rel: "noopener", dir: "auto", textContent: f.name }),
-        el("span", { className: "size", textContent: f.size })));
-      if (AUDIO.test(f.name)) {
-        const audio = el("audio", { controls: true, preload: "none", src: f.url });
-        audio.setAttribute("aria-label", f.name);
-        li.append(audio);
-      }
-      return li;
-    }));
-    if (!folder) return ul;
-    return el("details", { open: Boolean(q) || groups.size <= 3 },
-      el("summary", {}, el("bdi", { textContent: folder }), ` (${files.length})`), ul);
+  const q = $("search").value.trim();
+  const list = shown.filter(matcher(q));
+  const rank = (m) => BAC_ORGANIZE.MODULES.indexOf(m);
+  $("files").replaceChildren(...KINDS.flatMap(([kind, heading]) => {
+    const files = list.filter((f) => f.kind === kind);
+    if (!files.length) return [];
+    if (kind === "note") return [el("h3", { textContent: heading }), el("ul", {}, ...files.map(row))];
+    const modules = [...new Set(files.map((f) => f.module))].sort((a, b) => rank(a) - rank(b));
+    return [el("h3", { textContent: heading }), ...modules.map((m) =>
+      moduleBlock(m, files.filter((f) => f.module === m), Boolean(q) || modules.length === 1))];
   }));
   return list.length;
 }
@@ -147,9 +199,9 @@ async function show() {
   shown = [
     ...files.map(localFile),
     ...results.flatMap((r) => (r.status === "fulfilled" ? r.value : [])),
-  ];
+  ].map(describe);
   const cmp = new Intl.Collator("fr", { numeric: true }).compare;
-  shown.sort((a, b) => cmp(a.folder, b.folder) || cmp(a.name, b.name));
+  shown.sort((a, b) => a.order - b.order || cmp(a.name, b.name));
   $("search-box").hidden = !shown.length;
   draw();
   $("status").textContent = failed.length
