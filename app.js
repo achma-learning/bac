@@ -186,9 +186,9 @@ async function show() {
     if (a.dataset.section === section) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   }
-  const { items = [], files = [], zips = [], hint = "" } = window.BAC_SECTIONS?.[section] ?? {};
+  const { items = [], files = [], zips = [], notes = [], hint = "" } = window.BAC_SECTIONS?.[section] ?? {};
   $("hint").textContent = hint;
-  if (!items.length && !files.length && !zips.length) {
+  if (!items.length && !files.length && !zips.length && !notes.length) {
     $("status").textContent = "Les fichiers de cette section arrivent bientôt.";
     return;
   }
@@ -198,6 +198,7 @@ async function show() {
   const failed = [...items, ...zips.map((z) => z.folder)].filter((_, i) => results[i].status === "rejected");
   shown = [
     ...files.map(localFile),
+    ...notes.map(({ title, text }) => ({ name: `${title}.txt`, folder: "", text })),
     ...results.flatMap((r) => (r.status === "fulfilled" ? r.value : [])),
   ].map(describe);
   const cmp = new Intl.Collator("fr", { numeric: true }).compare;

@@ -6,6 +6,7 @@
 // "files" lists files stored in this repository, as files/<section>/<folder>/<name>.
 // "zips" lists folders of a zip hosted on Internet Archive. Its index in data/ is made
 // by tools/build_catalog.py. "skip" hides files already stored in this repository.
+// "notes" adds short texts under "Conseils et liens"; web addresses in them become links.
 window.BAC_SECTIONS = {
   "1bac": {
     items: [],
@@ -31,5 +32,11 @@ window.BAC_SECTIONS = {
   "concours": {
     items: [],
     zips: [{ catalog: "data/supports-lycee-maroc-2023.json", folder: "Supports lycée/Concours" }],
+    notes: [
+      {
+        title: "PrepBac : sommaire des concours",
+        text: "Médecine, médecine dentaire, pharmacie, architecture, APESA, ENAM, ISCAE, ISPITS et autres : https://prepbaccom.wordpress.com/concours/",
+      },
+    ],
   },
 };
