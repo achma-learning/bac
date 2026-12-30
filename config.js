@@ -8,6 +8,19 @@
 // by tools/build_catalog.py. "skip" hides files already stored in this repository.
 // "bySchool" groups a section by school first.
 // "notes" adds short texts under "Conseils et liens"; web addresses in them become links.
+
+// Calculator links, shown in both bac sections.
+const CALCULATORS = [
+  {
+    title: "Calculatrice Casio fx-991ES PLUS : émulateur pour Windows",
+    text: "Très pratique pour les maths. Une vraie calculatrice reste conseillée, mais la version numérique est un bon complément.\nTéléchargement sur le site officiel de Casio (essai gratuit de 90 jours) :\nhttps://edu.casio.com/intl/software/emulators/product/es_plus/",
+  },
+  {
+    title: "Calculatrices gratuites en ligne",
+    text: "Sans installation, sur téléphone ou ordinateur.\nGeoGebra (scientifique) : https://www.geogebra.org/scientific\nNumWorks (graphique) : https://www.numworks.com/fr/emulateur/graphique/",
+  },
+];
+
 window.BAC_SECTIONS = {
   "1bac": {
     items: [],
@@ -21,6 +34,7 @@ window.BAC_SECTIONS = {
       { path: "files/1bac/Education islamique/12 - sourat yussuf part 5 [77-93].m4a", size: 1645740 },
       { path: "files/1bac/Education islamique/12 - sourat yussuf part 6 [94-111].m4a", size: 1786975 },
     ],
+    notes: CALCULATORS,
   },
   "2bac-sm": {
     items: [],
@@ -28,6 +42,7 @@ window.BAC_SECTIONS = {
     files: [
       { path: "files/2bac-sm/Education islamique/36 - sourat yassine full [1-83].mp3", size: 2604476 },
     ],
+    notes: CALCULATORS,
     hint: "N = session normale, R = session de rattrapage.",
   },
   "concours": {
