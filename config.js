@@ -37,7 +37,6 @@ window.BAC_SECTIONS = {
       { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Philosophie - toutes filières.pdf", size: 745045 },
       { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Anglais - toutes filières.pdf", size: 1213975 },
     ],
-    hint: "N = session normale, R = session de rattrapage.",
     notes: [
       { school: "Outils", title: "Emulateur Casio FX-991ES", text: "Téléchargement principal: https://github.com/kishyassin/casio-fx-991es-emulator/archive/refs/heads/main.zip\nBackup: https://archive.org/download/fx_ES_PLUS_Emulator_Subscription_for_fx_991ES_PLUS_C_2nd_edition_Ver.5.00_a/casio-fx-991es-emulator-main.zip\nkey = 00000000000000000000000000000000" },
     ],

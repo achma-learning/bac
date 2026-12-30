@@ -42,9 +42,9 @@
     [/^astuces-concours/i, "cours", "Maths", "Astuces pour les concours (Pr Atmani)"],
     [/^Livre_Astuces/i, "cours", "Maths", "Livre d'astuces pour les concours 2023"],
     // Exam collections
-    [/^Maths nationnal/i, "examen", "Maths", "Sujets 2008-2020 (N + R)"],
-    [/^math natio 2015/i, "examen", "Maths", "Sujets 2015-2020 (N + R)"],
-    [/^correctione exam maths/i, "examen", "Maths", "Corrigés des examens depuis 2015"],
+    [/^Maths nationnal/i, "examen", "Maths", "Sujets 2008-2020 (N + R), réécrits par Pr El Fatihi"],
+    [/^math natio 2015/i, "examen", "Maths", "Sujets 2015-2020 (N + R), réécrits par Pr El Fatihi"],
+    [/^correctione exam maths/i, "examen", "Maths", "Corrigés des examens depuis 2015 (Pr El Fatihi)"],
     [/^Examens 2 Bac MATHS/i, "examen", "Maths", "Livre d'examens : nationaux, blancs et corrigés (Pr El Fatihi)"],
     [/^كتاب الامتحانات/, "examen", "Maths", "Livre d'examens (Pr El Fatihi), deuxième exemplaire"],
     [/^PC nationaux/i, "examen", PC, "Tous les sujets 2008-2021 (N + R)"],
