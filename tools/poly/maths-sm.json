@@ -1,0 +1,1627 @@
+{
+ "slug": "maths-sm",
+ "name": "Mathématiques",
+ "short": "Maths",
+ "module": "Maths",
+ "label": "SM",
+ "section": "2bac-sm",
+ "filiere": "Sciences mathématiques A et B",
+ "option": "option française (BIOF)",
+ "file": "2bac-sm/Maths-SM-BIOF",
+ "source": "vmaths.fr (licence CC BY-NC-ND 4.0), AlloSchool, Kresco, MonBac et etaalime.com",
+ "years": [
+  2026,
+  2010
+ ],
+ "guide": {
+  "facts": [
+   [
+    "Durée",
+    "4 h"
+   ],
+   [
+    "Coefficient",
+    "9"
+   ],
+   [
+    "Note",
+    "sur 20"
+   ],
+   [
+    "Exercices",
+    "3 à 5, indépendants"
+   ]
+  ],
+  "weights": [
+   {
+    "domain": "Analyse",
+    "weight": 50,
+    "points": 10,
+    "time": "1 h 50",
+    "chapters": "Suites numériques ; limites et continuité ; dérivation et étude de fonctions ; calcul intégral"
+   },
+   {
+    "domain": "Complexes et structures",
+    "weight": 35,
+    "points": 7,
+    "time": "1 h 15",
+    "chapters": "Nombres complexes ; structures algébriques"
+   },
+   {
+    "domain": "Arithmétique et probabilités",
+    "weight": 15,
+    "points": 3,
+    "time": "35 min",
+    "chapters": "Arithmétique ; calcul des probabilités"
+   }
+  ],
+  "weights_note": "Temps conseillé : 11 min par point environ, ce qui laisse 20 min pour relire. Les couvertures de 25 sessions (2014 à 2026) donnent exactement 10, 7 et 3 points, sauf en 2020 et 2021.",
+  "skills": [
+   [
+    40,
+    "Application directe",
+    "une définition, un théorème, une formule"
+   ],
+   [
+    40,
+    "Situation habituelle",
+    "trouver soi-même quel résultat utiliser"
+   ],
+   [
+    20,
+    "Situation inhabituelle",
+    "combiner plusieurs résultats"
+   ]
+  ],
+  "findings": [
+   [
+    "Une suite récurrente à maîtriser",
+    "Les 6 normales de 2021 à 2026 étudient une suite définie à partir de f, avec |uₙ₊₁ − α| ≤ k|uₙ − α|, puis une récurrence et la convergence vers α."
+   ],
+   [
+    "Fermat chaque année",
+    "Le petit théorème de Fermat sert dans l’exercice d’arithmétique des 8 normales de 2019 à 2026."
+   ],
+   [
+    "Les probabilités sont revenues",
+    "De 2010 à 2019, les couvertures ne les annoncent qu’au rattrapage. Elles n’y figurent plus de 2020 à 2025, puis reviennent dans les deux sessions de 2026, avec l’arithmétique."
+   ],
+   [
+    "Une équation, puis de la géométrie",
+    "De 2019 à 2026, 14 sujets sur 16 commencent l’exercice de nombres complexes par une équation avec un paramètre."
+   ],
+   [
+    "Entraînez-vous sans calculatrice",
+    "Interdite de 2014 à 2025, autorisée (non programmable) à la normale 2026, de nouveau interdite au rattrapage 2026."
+   ],
+   [
+    "Un nouveau format en 2026",
+    "10 à 11 pages, avec un cadre et un barème pour chaque question. Le contenu et les points par domaine n’ont pas changé."
+   ]
+  ],
+  "tips": [
+   "Lisez tout le sujet, puis commencez par l’exercice que vous maîtrisez le mieux : l’ordre est libre.",
+   "Beaucoup de questions disent « Montrer que » : si vous bloquez, admettez le résultat et utilisez-le dans la suite.",
+   "La plupart des questions valent 0,25 ou 0,5 point : ne restez pas 15 minutes sur une seule.",
+   "N’utilisez pas la couleur rouge : les consignes l’interdisent."
+  ],
+  "cadre": {
+   "title": "Cadre de référence 2025",
+   "text": "Le programme officiel de cette épreuve, chapitre par chapitre.",
+   "url": "https://achma-learning.github.io/bac/cadre.html?maths-sm"
+  }
+ },
+ "domain_pages": [
+  [
+   "Analyse",
+   "Nombres complexes"
+  ],
+  [
+   "Structures algébriques",
+   "Arithmétique",
+   "Probabilités"
+  ]
+ ],
+ "sessions": [
+  {
+   "id": "2026N",
+   "src": "https://www.vmaths.fr/annales-de-concours/bac-maroc/pdf/2026/SM_bac_maroc_2026.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 10,
+     "page": 2,
+     "topic": "f(x) = x/(eˣ − e⁻ˣ), intégrales, suite uₙ₊₁ = f(uₙ)"
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 6,
+     "topic": "Équation du 2nd degré, rotation, points alignés"
+    },
+    {
+     "n": 3,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 8,
+     "topic": "5u − 9v = 1, Fermat modulo 19"
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": null,
+     "page": 9,
+     "topic": "Urne liée à la congruence, tirages répétés (partie II)"
+    },
+    {
+     "n": 4,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 10,
+     "topic": "Matrices M(x) d’ordre 3, corps commutatif"
+    }
+   ]
+  },
+  {
+   "id": "2026R",
+   "src": "https://www.vmaths.fr/annales-de-concours/bac-maroc/pdf/2026/SMratt_bac_maroc_2026.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 7.5,
+     "page": 2,
+     "topic": "f(x) = (ln x/(x − 1))², Rolle, suite xₙ"
+    },
+    {
+     "n": 2,
+     "domain": "Analyse",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Limite de n∫xⁿφ(x)dx"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Équation du 3e degré, points cocycliques"
+    },
+    {
+     "n": 4,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 7,
+     "topic": "5x − 6y = 2, numération en base b"
+    },
+    {
+     "n": 4,
+     "domain": "Probabilités",
+     "points": null,
+     "page": 9,
+     "topic": "Deux tirages avec remise, 10 répétitions (partie III)"
+    },
+    {
+     "n": 5,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 9,
+     "topic": "Matrices M(x) d’ordre 3, isomorphisme, corps"
+    }
+   ],
+   "pages": [
+    [
+     1,
+     null
+    ],
+    [
+     3,
+     "L"
+    ],
+    [
+     3,
+     "R"
+    ],
+    [
+     4,
+     "L"
+    ],
+    [
+     4,
+     "R"
+    ],
+    [
+     5,
+     "L"
+    ],
+    [
+     5,
+     "R"
+    ],
+    [
+     7,
+     "L"
+    ],
+    [
+     7,
+     "R"
+    ],
+    [
+     6,
+     null
+    ]
+   ]
+  },
+  {
+   "id": "2025N",
+   "src": "https://www.vmaths.fr/annales-de-concours/bac-maroc/pdf/2025/SM_bac_maroc_2025.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 10,
+     "page": 3,
+     "topic": "f(x) = eˣ/(e²ˣ + e), intégrales, suite"
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Équation paramétrée, perpendiculaires, cocycliques"
+    },
+    {
+     "n": 3,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 5,
+     "topic": "ax² ≡ 1 [p], Fermat"
+    },
+    {
+     "n": 4,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 6,
+     "topic": "M(x) = I + xA, groupe, corps commutatif"
+    }
+   ]
+  },
+  {
+   "id": "2025R",
+   "src": "https://drive.usercontent.google.com/download?id=1jSz85Riv0NNY7b0wfoQ_Opo0L9TBFaAq&export=download&confirm=t",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 7.75,
+     "page": 2,
+     "topic": "f(x) = x² ln x/(x² + 1), suite xₙ₊₁ = g(xₙ)"
+    },
+    {
+     "n": 2,
+     "domain": "Analyse",
+     "points": 2.25,
+     "page": 3,
+     "topic": "Somme de ln(k/n), encadrement par des intégrales"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Équation avec θ, rotation, points cocycliques"
+    },
+    {
+     "n": 4,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 4,
+     "topic": "y = (a/b)x − c/d dans ℤ, Bézout"
+    },
+    {
+     "n": 5,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Loi ∗ sur des entiers, sous-groupe, homomorphisme"
+    }
+   ]
+  },
+  {
+   "id": "2024N",
+   "src": "https://www.vmaths.fr/annales-de-concours/bac-maroc/pdf/2024/SM_bac_maroc_2024.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 7.5,
+     "page": 2,
+     "topic": "f(x) = ln x/(x² − 1), suite aₙ₊₁ = 1 + f(aₙ)"
+    },
+    {
+     "n": 2,
+     "domain": "Analyse",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Fonction intégrale, réciproque, sommes de Riemann"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "z² − 2iz + α = 0, alignement, triangle rectangle"
+    },
+    {
+     "n": 4,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Loi T sur ℂ × ℂ*, groupe non commutatif"
+    },
+    {
+     "n": 5,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 5,
+     "topic": "Fermat, équation modulo 221"
+    }
+   ]
+  },
+  {
+   "id": "2024R",
+   "src": "https://drive.usercontent.google.com/download?id=1_DrMI6N87_VVx2bhbKCjALtpuJliL9oC&export=download&confirm=t",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 6.5,
+     "page": 2,
+     "topic": "fₙ(x) = x − xⁿ ln x, suite αₙ"
+    },
+    {
+     "n": 2,
+     "domain": "Analyse",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Intégrales, encadrements, sommes de Riemann"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Équation paramétrée, points cocycliques"
+    },
+    {
+     "n": 4,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Loi ∗ sur ℂ, groupe non commutatif"
+    },
+    {
+     "n": 5,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 5,
+     "topic": "Euclide, congruences modulo 23"
+    }
+   ],
+   "key": {
+    "src": "https://drive.usercontent.google.com/download?id=1vC_MnCXJUCR0kb50tUl_wUp-ppNwHhrZ&export=download&confirm=t"
+   }
+  },
+  {
+   "id": "2023N",
+   "src": "https://www.vmaths.fr/annales-de-concours/bac-maroc/pdf/2023/SM_bac_maroc_2023.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 7.75,
+     "page": 2,
+     "topic": "Fonction avec ln(1 + x)/x et e⁻ˣ, suite"
+    },
+    {
+     "n": 2,
+     "domain": "Analyse",
+     "points": 2.25,
+     "page": 3,
+     "topic": "Longueur d’une courbe, sommes de Riemann"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Forme exponentielle, tan(π/12), suites"
+    },
+    {
+     "n": 4,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 4,
+     "topic": "x² ≡ 2 [p], Fermat, Moivre"
+    },
+    {
+     "n": 5,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Anneau de matrices, corps des x + y√3"
+    }
+   ],
+   "key": {
+    "src": "https://drive.usercontent.google.com/download?id=1ynBoDO-fkn4KCeiSPYprz69qPAjwNuTu&export=download&confirm=t"
+   }
+  },
+  {
+   "id": "2023R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2023-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 10,
+     "page": 2,
+     "topic": "fₙ(x) = √x (ln x)ⁿ, suites, volume de révolution"
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Système résolu dans ℂ, points d’un cercle"
+    },
+    {
+     "n": 3,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Matrices M(a, b, c), lois ∗ et T, corps"
+    },
+    {
+     "n": 4,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 5,
+     "topic": "Diviseurs premiers de 1 + p + … + pᵖ⁻¹, Fermat"
+    }
+   ],
+   "key": {
+    "src": "https://drive.usercontent.google.com/download?id=1EZOc3DJ0oQtIqqn2Bk0gEK8nUUodaeNI&export=download&confirm=t",
+    "legend": "Dans ce document d’origine, un carré □ remplace un symbole d’ensemble : ℕ, ℤ, ℝ ou ℂ selon la phrase."
+   }
+  },
+  {
+   "id": "2022N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2022-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 10,
+     "page": 2,
+     "topic": "f(x) = (x − ln(1 + x))/x², suite, intégrale"
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Équation avec j, triangle équilatéral"
+    },
+    {
+     "n": 3,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 4,
+     "topic": "(x + 1)ⁿ − xⁿ = ny, Fermat"
+    },
+    {
+     "n": 4,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Anneau M(a, b) sur ℤ, éléments inversibles"
+    }
+   ],
+   "key": {
+    "src": "https://drive.usercontent.google.com/download?id=1VevL2ZGndUs3o_QOxnN_VgW0HCCXM4cb&export=download&confirm=t",
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ; ³ = ≥ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; j = φ ; a = α."
+   }
+  },
+  {
+   "id": "2022R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2022-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 10,
+     "page": 2,
+     "topic": "f(x) = (e⁻ˣ − e⁻²ˣ)/x, sommes de Riemann"
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Équation avec m, rotations, nature d’un triangle"
+    },
+    {
+     "n": 3,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Matrices M(a) d’ordre 3, groupe commutatif"
+    },
+    {
+     "n": 4,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 5,
+     "topic": "x³⁸ ≡ 1 [137], Fermat"
+    }
+   ],
+   "key": {
+    "src": "https://drive.usercontent.google.com/download?id=1au9I7YoUDlMaUCNWVFm9O3s-DUJe-WLX&export=download&confirm=t",
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ; ³ = ≥ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; j = φ ; a = α."
+   }
+  },
+  {
+   "id": "2021N",
+   "src": "https://www.vmaths.fr/annales-de-concours/bac-maroc/pdf/2021/SM_bac_maroc_2021.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 12,
+     "page": 2,
+     "topic": "fₙ(x) = −2eˣ/(1 + eˣ) + nx, suites"
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 4,
+     "page": 3,
+     "topic": "Équation du 2nd degré, rotations, cocycliques"
+    },
+    {
+     "n": 3,
+     "domain": "Arithmétique",
+     "points": 4,
+     "page": 4,
+     "topic": "47x − 43y = 1, x⁴¹ ≡ 4 [43]"
+    }
+   ],
+   "key": {
+    "src": "https://drive.usercontent.google.com/download?id=1YdhE6DhiKCtq38GturUPwJVWz5oQN8J9&export=download&confirm=t"
+   }
+  },
+  {
+   "id": "2021R",
+   "src": "https://drive.usercontent.google.com/download?id=1Ss82A8A_eIAoRJRtDT3L1Y_V8sgo4sC2&export=download&confirm=t",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Analyse",
+     "points": 8,
+     "page": 2,
+     "topic": "f(x) = ln(1 − x), suite xₙ"
+    },
+    {
+     "n": 2,
+     "domain": "Analyse",
+     "points": 4,
+     "page": 3,
+     "topic": "Fonction intégrale F, suite et limite"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 4,
+     "page": 3,
+     "topic": "Équation avec m, parallélogramme"
+    },
+    {
+     "n": 4,
+     "domain": "Arithmétique",
+     "points": 4,
+     "page": 4,
+     "topic": "Diviseurs premiers de 1 + a + … + a⁶, Fermat"
+    }
+   ],
+   "key": {
+    "src": "https://drive.usercontent.google.com/download?id=1lucA7F3IbQeafDrJsauD58wzLHCiiag-&export=download&confirm=t"
+   }
+  },
+  {
+   "id": "2020N",
+   "src": "https://www.vmaths.fr/annales-de-concours/bac-maroc/pdf/2020/SM_bac_maroc_2020.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Arithmétique",
+     "points": 3.5,
+     "page": 1,
+     "topic": "7x³ − 13y = 5, Fermat modulo 13 (au choix)"
+    },
+    {
+     "n": 2,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": "Matrices triangulaires, groupe (au choix)"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 2,
+     "topic": "Équation du 3e degré, rotations"
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 13,
+     "page": 3,
+     "topic": "f(x) = x³ ln(1 + 1/x), suite, intégrales"
+    }
+   ],
+   "key": {
+    "src": "https://drive.usercontent.google.com/download?id=1LgBY_l2EvN0XtERi78pITdJHrFHail5j&export=download&confirm=t",
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ; ³ = ≥ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; j = φ ; a = α."
+   },
+   "choice": true
+  },
+  {
+   "id": "2020R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2020-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Arithmétique",
+     "points": 3.5,
+     "page": 1,
+     "topic": "Nombres premiers p et q, Fermat (au choix)"
+    },
+    {
+     "n": 2,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": "Matrices M(x, y, z), corps (au choix)"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Équation du 3e degré, rotations"
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 13,
+     "page": 3,
+     "topic": "f(x) = x ln(2 − x), suite αₙ, intégrales"
+    }
+   ],
+   "key": {
+    "src": "https://drive.usercontent.google.com/download?id=1XqyOhOz6cGcL5e2WxRz_MKMLGCn4AOSS&export=download&confirm=t",
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ; ³ = ≥ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; j = φ ; a = α."
+   },
+   "choice": true
+  },
+  {
+   "id": "2019N",
+   "src": "https://www.vmaths.fr/annales-de-concours/bac-maroc/pdf/2019/SM_bac_maroc_2019.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": "Loi ∗ sur ℂ, isomorphisme avec des matrices"
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Équation du 2nd degré, rotation, orthogonalité"
+    },
+    {
+     "n": 3,
+     "domain": "Arithmétique",
+     "points": 3,
+     "page": 4,
+     "topic": "Congruences modulo 2969, Bézout, Fermat"
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 10,
+     "page": 4,
+     "topic": "f(x) = 4x(e⁻ˣ + x/2 − 1), Rolle, TAF, suite"
+    }
+   ]
+  },
+  {
+   "id": "2019R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2019-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 2,
+     "topic": "Équation avec α, triangles équilatéraux, losange"
+    },
+    {
+     "n": 2,
+     "domain": "Probabilités",
+     "points": 3,
+     "page": 2,
+     "topic": "Urne de n boules, variable aléatoire"
+    },
+    {
+     "n": 3,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": "Loi ∗ sur V₂, isomorphisme, corps commutatif"
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 10,
+     "page": 3,
+     "topic": "f(x) = ln(1 + x)/(1 + x²), intégrales"
+    }
+   ]
+  },
+  {
+   "id": "2018N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2018-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Arithmétique",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 7.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 2.5,
+     "page": 5,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2018R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2018-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 10.0,
+     "page": 4,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2017N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2017-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Arithmétique",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 10.0,
+     "page": 3,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2017R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2017-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 4.5,
+     "page": 1,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 2.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 10.0,
+     "page": 3,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2016N",
+   "src": [
+    "https://monbac.ma/uploads/bac/sm/maths/2016/normale_sujet_pages/c15e6bc6b74c4f68ea7b.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2016/normale_sujet_pages/0b2330e1565b91d7e3fb.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2016/normale_sujet_pages/bbc9c7eafe6d8337da6a.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2016/normale_sujet_pages/2d4bb9f4051a0b102c7f.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2016/normale_sujet_pages/4b600f6c051a5267ff72.webp"
+   ],
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Arithmétique",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 7.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 3.0,
+     "page": 4,
+     "topic": ""
+    }
+   ],
+   "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ; ³ = ≥ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; j = φ ; a = α."
+  },
+  {
+   "id": "2016R",
+   "src": [
+    "https://monbac.ma/uploads/bac/sm/maths/2016/rattrapage_sujet_pages/f16bfb5512a71e6cc852.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2016/rattrapage_sujet_pages/4247815e47ef6e78bf5d.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2016/rattrapage_sujet_pages/72f4f3d30459f8a30fc6.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2016/rattrapage_sujet_pages/f2311d659505432aba83.webp"
+   ],
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 6.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 3.5,
+     "page": 4,
+     "topic": ""
+    }
+   ],
+   "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ; ³ = ≥ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; j = φ ; a = α."
+  },
+  {
+   "id": "2015N",
+   "src": [
+    "https://monbac.ma/uploads/bac/sm/maths/2015/normale_sujet_pages/3433a8fbcf0b2f73a2b0.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2015/normale_sujet_pages/732ac381d3e2a970f491.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2015/normale_sujet_pages/11005bedda5375b56848.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2015/normale_sujet_pages/80994b636d3c371dd5e7.webp"
+   ],
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Arithmétique",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Structures algébriques",
+     "points": 4.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 6.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 3.5,
+     "page": 4,
+     "topic": ""
+    }
+   ],
+   "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ; ³ = ≥ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; j = φ ; a = α."
+  },
+  {
+   "id": "2015R",
+   "src": [
+    "https://monbac.ma/uploads/bac/sm/maths/2015/rattrapage_sujet_pages/b004736348e2d390452b.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2015/rattrapage_sujet_pages/32f9c2c5261260f4b011.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2015/rattrapage_sujet_pages/54940c5c4e7c25548088.webp",
+    "https://monbac.ma/uploads/bac/sm/maths/2015/rattrapage_sujet_pages/ae28d21edae3d0f4a7e0.webp"
+   ],
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 4.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Arithmétique",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Probabilités",
+     "points": null,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 6.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 4.0,
+     "page": 4,
+     "topic": ""
+    }
+   ],
+   "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ; ³ = ≥ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; j = φ ; a = α."
+  },
+  {
+   "id": "2014N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2014-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Arithmétique",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 8.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 2.0,
+     "page": 4,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2013N",
+   "src": [
+    "https://www.alloschool.com/assets/documents/course-435/upload-45316/0001-big.jpg",
+    "https://www.alloschool.com/assets/documents/course-435/upload-45316/0002-big.jpg",
+    "https://www.alloschool.com/assets/documents/course-435/upload-45316/0003-big.jpg",
+    "https://www.alloschool.com/assets/documents/course-435/upload-45316/0004-big.jpg"
+   ],
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Arithmétique",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 10.0,
+     "page": 3,
+     "topic": ""
+    }
+   ],
+   "legend": "Dans ce document d’origine, un carré □ remplace un symbole d’ensemble : ℕ, ℤ, ℝ ou ℂ selon la phrase."
+  },
+  {
+   "id": "2013R",
+   "src": [
+    "https://www.alloschool.com/assets/documents/course-435/upload-45320/0001-big.jpg",
+    "https://www.alloschool.com/assets/documents/course-435/upload-45320/0002-big.jpg",
+    "https://www.alloschool.com/assets/documents/course-435/upload-45320/0003-big.jpg",
+    "https://www.alloschool.com/assets/documents/course-435/upload-45320/0004-big.jpg"
+   ],
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 8.25,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 1.75,
+     "page": 4,
+     "topic": ""
+    }
+   ],
+   "legend": "Dans ce document d’origine, un carré □ remplace un symbole d’ensemble : ℕ, ℤ, ℝ ou ℂ selon la phrase."
+  },
+  {
+   "id": "2012N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2012-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Arithmétique",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 5.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 4.5,
+     "page": 4,
+     "topic": ""
+    }
+   ],
+   "legend": "Dans ce document d’origine, un carré □ remplace un symbole d’ensemble : ℕ, ℤ, ℝ ou ℂ selon la phrase."
+  },
+  {
+   "id": "2012R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2012-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Arithmétique",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 7.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 2.5,
+     "page": 4,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2011N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2011-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 4.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Arithmétique",
+     "points": 2.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 6.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 3.5,
+     "page": 4,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2011R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2011-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Arithmétique",
+     "points": 2.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 4.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 6.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 4.0,
+     "page": 4,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2010N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2010-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Arithmétique",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 6.25,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 3.75,
+     "page": 4,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2010R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-sm-2010-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Structures algébriques",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 4.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Analyse",
+     "points": 10.0,
+     "page": 3,
+     "topic": ""
+    }
+   ]
+  }
+ ],
+ "online": {
+  "2010N": {
+   "sujet": "https://www.alloschool.com/element/57916",
+   "corrige": "https://www.alloschool.com/element/57918"
+  },
+  "2010R": {
+   "sujet": "https://www.alloschool.com/element/57920",
+   "corrige": "https://www.alloschool.com/element/57922"
+  },
+  "2011N": {
+   "sujet": "https://www.alloschool.com/element/57924",
+   "corrige": "https://www.alloschool.com/element/57926"
+  },
+  "2011R": {
+   "sujet": "https://www.alloschool.com/element/57928",
+   "corrige": "https://www.alloschool.com/element/57930"
+  },
+  "2012N": {
+   "sujet": "https://www.alloschool.com/element/57932",
+   "corrige": "https://www.alloschool.com/element/57934"
+  },
+  "2012R": {
+   "sujet": "https://www.alloschool.com/element/57936",
+   "corrige": "https://www.alloschool.com/element/57938"
+  },
+  "2013N": {
+   "sujet": "https://www.alloschool.com/element/57940",
+   "corrige": "https://www.alloschool.com/element/57942"
+  },
+  "2013R": {
+   "sujet": "https://www.alloschool.com/element/57944",
+   "corrige": "https://www.alloschool.com/element/57946"
+  },
+  "2014N": {
+   "sujet": "https://www.alloschool.com/element/57948"
+  },
+  "2015N": {
+   "sujet": "https://www.alloschool.com/element/57950",
+   "corrige": "https://www.alloschool.com/element/57952"
+  },
+  "2015R": {
+   "sujet": "https://www.alloschool.com/element/57954",
+   "corrige": "https://www.alloschool.com/element/57956"
+  },
+  "2016N": {
+   "sujet": "https://www.alloschool.com/element/57958",
+   "corrige": "https://www.alloschool.com/element/57960"
+  },
+  "2016R": {
+   "sujet": "https://www.alloschool.com/element/57965",
+   "corrige": "https://www.alloschool.com/element/57967"
+  },
+  "2017N": {
+   "sujet": "https://www.alloschool.com/element/57969",
+   "corrige": "https://www.alloschool.com/element/57971"
+  },
+  "2017R": {
+   "sujet": "https://www.alloschool.com/element/106218",
+   "corrige": "https://www.alloschool.com/element/106220"
+  },
+  "2018N": {
+   "sujet": "https://www.alloschool.com/element/65507",
+   "corrige": "https://www.alloschool.com/element/65509"
+  },
+  "2018R": {
+   "sujet": "https://www.alloschool.com/element/65511",
+   "corrige": "https://www.alloschool.com/element/106222"
+  },
+  "2019N": {
+   "sujet": "https://www.alloschool.com/element/68480",
+   "corrige": "https://www.alloschool.com/element/106424"
+  },
+  "2019R": {
+   "sujet": "https://www.alloschool.com/element/94395",
+   "corrige": "https://www.alloschool.com/element/109642"
+  },
+  "2020N": {
+   "sujet": "https://www.alloschool.com/element/109634",
+   "corrige": "https://www.alloschool.com/element/109636"
+  },
+  "2020R": {
+   "sujet": "https://www.alloschool.com/element/109638",
+   "corrige": "https://www.alloschool.com/element/109640"
+  },
+  "2021N": {
+   "sujet": "https://www.alloschool.com/element/127192",
+   "corrige": "https://www.alloschool.com/element/136836"
+  },
+  "2021R": {
+   "sujet": "https://www.alloschool.com/element/127194",
+   "corrige": "https://www.alloschool.com/element/136838"
+  },
+  "2022N": {
+   "sujet": "https://www.alloschool.com/element/136603",
+   "corrige": "https://www.alloschool.com/element/136840"
+  },
+  "2022R": {
+   "sujet": "https://www.alloschool.com/element/136605",
+   "corrige": "https://www.alloschool.com/element/136842"
+  },
+  "2023N": {
+   "sujet": "https://www.alloschool.com/element/142489",
+   "corrige": "https://www.alloschool.com/element/142491"
+  },
+  "2023R": {
+   "sujet": "https://www.alloschool.com/element/142493",
+   "corrige": "https://www.alloschool.com/element/142495"
+  },
+  "2024N": {
+   "sujet": "https://www.alloschool.com/element/145738",
+   "corrige": "https://www.alloschool.com/element/145736"
+  },
+  "2024R": {
+   "sujet": "https://www.alloschool.com/element/145740",
+   "corrige": "https://www.alloschool.com/element/145742"
+  },
+  "2025N": {
+   "sujet": "https://www.alloschool.com/element/145782",
+   "corrige": "https://monbac.ma/sciences-mathematiques/mathematiques/2025-session-normale/corrige"
+  },
+  "2025R": {
+   "sujet": "https://www.alloschool.com/element/145784",
+   "corrige": "https://monbac.ma/sciences-mathematiques/mathematiques/2025-session-rattrapage/corrige"
+  },
+  "2026N": {
+   "corrige": "https://monbac.ma/sciences-mathematiques/mathematiques/2026-session-normale/corrige"
+  },
+  "2026R": {
+   "corrige": "https://monbac.ma/sciences-mathematiques/mathematiques/2026-session-rattrapage/corrige"
+  }
+ }
+}

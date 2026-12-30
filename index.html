@@ -3,28 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bac : 1bac, 2bac-sm, 2bac-sp et concours</title>
-<meta name="description" content="Cours, exercices et audios pour la 1re et la 2e année du baccalauréat, et concours.">
+<title>Bac Maroc : examens, cadres de référence et cours</title>
+<meta name="description" content="Examens nationaux en PDF à imprimer, cadres de référence et cours pour le bac marocain, par filière et par matière, et concours.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>Bac</h1>
-  <nav aria-label="Sections">
-    <a href="#1bac" data-section="1bac"><strong>1bac</strong><span>1re année</span></a>
-    <a href="#2bac-sm" data-section="2bac-sm"><strong>2bac-sm</strong><span>2e année, sciences maths</span></a>
-    <a href="#2bac-sp" data-section="2bac-sp"><strong>2bac-sp</strong><span>2e année, sciences physiques</span></a>
-    <a href="#concours" data-section="concours"><strong>Concours</strong><span>Par école</span></a>
-  </nav>
+<header class="top">
+  <a class="brand" href="#">Bac<span>Maroc</span></a>
+  <nav id="nav" aria-label="Filières"></nav>
 </header>
 <main>
-  <h2 id="title"></h2>
-  <label id="search-box" hidden>Rechercher un fichier
-    <input id="search" type="search" autocomplete="off">
+  <nav id="crumbs" aria-label="Fil d'Ariane"></nav>
+  <h1 id="title" tabindex="-1"></h1>
+  <p id="lead"></p>
+  <label id="search-box" hidden><span class="sr">Rechercher</span>
+    <input id="search" type="search" autocomplete="off" placeholder="Rechercher : dérivation, 2024, philosophie…">
   </label>
   <p id="status" role="status"></p>
-  <p id="hint"></p>
-  <div id="files"></div>
+  <div id="view"></div>
 </main>
 <noscript>Ce site a besoin de JavaScript pour afficher les fichiers.</noscript>
 <script src="config.js"></script>
