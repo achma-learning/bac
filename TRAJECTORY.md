@@ -1,5 +1,5 @@
 # TRAJECTORY
-_Last synced: 2026-12-30 @ 1bac52d · built from: my requests (chat) + GitHub issues #1–#12_
+_Last synced: 2026-12-30 @ 6a503ca · built from: my requests (chat) + GitHub issues #1–#12_
 
 ## 🎯 Final Goal
 A site where every 2bac student finds the national exams of their stream in one PDF per subject, usable offline, with the official cadre de référence. The exams are read by OCR (French, Arabic, English) to build a study guide per subject. The goal isn't to finish the whole exam: it is to get the highest grade in a limited time of 4 h, 3 h or 2 h, depending on the subject.
@@ -13,16 +13,16 @@ A site where every 2bac student finds the national exams of their stream in one 
 ## ✅ To Do
 
 ### Now
-- [ ] **T022** — Physique-Chimie SM BIOF, two versions — "continue work", waiting for the merge · `(9039739, #10, #3, chat)`
-- [ ] **T023** — Home page: QR code, share button, better on laptop and phone, waiting for the merge · `(1bac52d, chat)`
+- [ ] **T003** — Sciences expérimentales BIOF: Maths, Physique-Chimie SP and SVT SP are built, waiting for the merge. Then the SVT stream (Physique-Chimie, SVT) · `(4e03daf, #10, chat)`
+- [ ] **T024** — 1bac Marrakech-Safi: 43 papers are on the site, waiting for the merge. Then one book per subject, with a guide in its language — "look for data for 1bac marrakech safi" · `(a2beb56, #10, chat)`
+- [ ] **T002** — Last 2bac SM book: Sciences de l'ingénieur (SM B). SVT, Philosophie and Anglais are built · `(3d59d99, 4e03daf, #10, #3, chat)`
 
 ### Next
-- [ ] **T002** — Exam books of the other 2bac SM subjects: SVT, Philosophie, Anglais, Sciences de l'ingénieur, each guide in the language of its exam — "first start with science mathematics BIOF" · `(#10, #3, chat)`
-- [ ] **T003** — Section and polys for sciences expérimentales BIOF (SP, then SVT) — "and then science experimental BIOF" · `(#10, chat)`
 - [ ] **T004** — OCR the exams in French, Arabic and English — base for the study guides · `(#11, chat)`
 - [ ] **T005** — High-yield guide per subject, like QE — "get highest grade in the exam limited time" · `(#12, chat)`
+- [ ] **T025** — Useful links and YouTube channels, more than the first one — "how about adding usefull links and youtube channel" · `(chat)`
+- [ ] **T026** — More entrance exams (Ensam and others) from the pages I sent · `(chat)`
 - [ ] **T006** — Find the missing papers and corrections — holes in the polys · `(#3, #10)`
-- [ ] **T024** — 1bac: regional exams of Marrakech-Safi, one book per subject, after 2bac is finished — "for 1bac try to gather marrakech safi data" · `(chat)`
 - [ ] **T007** — Update the 1bac cadres (the site has 2021) — students need the current programme · `(#4)`
 
 ### Later
@@ -30,6 +30,8 @@ A site where every 2bac student finds the national exams of their stream in one 
 - [ ] **T009** — Decide whether to keep the 2021 cadres of other 1bac streams — clutter for sciences students · start when: T007 is done · `(#4)`
 
 ## ✔️ Done (latest 10)
+- [x] **T022** — Physique-Chimie SM BIOF, two versions · `(9039739, #15, #10, chat)`
+- [x] **T023** — Home page: QR code, share button, better on laptop and phone · `(1bac52d, #15, chat)`
 - [x] **T021** — Corrections open in a new tab, so the current PDF stays open · `(5730143, #14, chat)`
 - [x] **T019** — Link Pr El Fatihi's solutions for Maths SM 2015–2020 · `(e1829a5, #13, chat)`
 - [x] **T020** — Rename "Polys" to "Examens nationaux / régionaux", grouped by year · `(e1829a5, #13, chat)`
@@ -38,8 +40,6 @@ A site where every 2bac student finds the national exams of their stream in one 
 - [x] **T011** — Guide de l'épreuve page with the QR code of the subject's cadre, in the poly — "relevant finding that student should know" · `(51e0118, chat)`
 - [x] **T012** — Cadres de référence for SM and SP, BIOF and Arabic · `(a5a4a86, #4, chat)`
 - [x] **T013** — Milestones and issues for the roadmap · `(#10, #11, #12, chat)`
-- [x] **T014** — Casio FX-991ES emulator link in 2bac SM · `(d3636b9)`
-- [x] **T015** — Concours grouped by school · `(6e1928d, #7)`
 
 ## ❌ Won't Do
 _Nothing rejected so far._
