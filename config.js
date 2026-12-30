@@ -8,6 +8,13 @@
 // by tools/build_catalog.py. "skip" hides files already stored in this repository.
 // "bySchool" groups a section by school first.
 // "notes" adds short texts under "Conseils et liens"; web addresses in them become links.
+
+// Link to the calculator project, shown in both bac sections.
+const CALCULATOR = {
+  title: "Calculatrice scientifique (type fx-991ES PLUS) et ses manuels",
+  text: "Très pratique pour les maths. Une vraie calculatrice reste conseillée, mais la version numérique est un bon complément.\nhttps://github.com/achma-learning/casio-fx-991es-emulator",
+};
+
 window.BAC_SECTIONS = {
   "1bac": {
     items: [],
@@ -21,6 +28,7 @@ window.BAC_SECTIONS = {
       { path: "files/1bac/Education islamique/12 - sourat yussuf part 5 [77-93].m4a", size: 1645740 },
       { path: "files/1bac/Education islamique/12 - sourat yussuf part 6 [94-111].m4a", size: 1786975 },
     ],
+    notes: [CALCULATOR],
   },
   "2bac-sm": {
     items: [],
@@ -28,6 +36,7 @@ window.BAC_SECTIONS = {
     files: [
       { path: "files/2bac-sm/Education islamique/36 - sourat yassine full [1-83].mp3", size: 2604476 },
     ],
+    notes: [CALCULATOR],
     hint: "N = session normale, R = session de rattrapage.",
   },
   "concours": {
