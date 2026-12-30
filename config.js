@@ -29,6 +29,9 @@ window.BAC_SECTIONS = {
       { path: "files/2bac-sm/Education islamique/36 - sourat yassine full [1-83].mp3", size: 2604476 },
     ],
     hint: "N = session normale, R = session de rattrapage.",
+    notes: [
+      { school: "Outils", title: "Emulateur Casio FX-991ES", text: "https://github.com/kishyassin/casio-fx-991es-emulator/archive/refs/heads/main.zip" },
+    ],
   },
   "concours": {
     bySchool: true,
