@@ -143,6 +143,12 @@
     m = /^ENSAM (\d{4}) - (?:epreuve )?(maths|pc)(.*)\.pdf$/i.exec(name);
     if (m) return { kind: "examen", module: guess(m[2]), year: Number(m[1]), session: "", title: `Sujet Ensam${details(m[3])}`, order: 0 };
 
+    // Regional exams of the first year, like "Régional 2025 N - Français - sujet.pdf"
+    m = /^Régional (\d{4}) ([NR]) - (.+) - (sujet|corrigé|corrigé non officiel)\.pdf$/i.exec(name);
+    if (m) {
+      const key = /corrigé/i.test(m[4]);
+      return { kind: "examen", module: m[3], year: Number(m[1]), session: m[2].toUpperCase(), title: /non officiel/i.test(m[4]) ? "Corrigé (non officiel)" : key ? "Éléments de réponse" : "Sujet", order: key ? 1 : 0 };
+    }
     // Cadres de référence, like "Cadre 2025 - Maths - SM - BIOF.pdf". BIOF comes first.
     m = /^Cadre (\d{4}) - (.+?) - (.+?)(?: - (BIOF|arabe))?\.pdf$/i.exec(name);
     if (m) {
