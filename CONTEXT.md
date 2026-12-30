@@ -1,5 +1,5 @@
 # Bac Maroc — AI Context File
-_Last synced: 2026-12-30 @ f015283_
+_Last synced: 2026-12-30 @ 2932be4_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** a free website where Moroccan high-school students find past exams, official programmes and lessons, sorted by stream and subject.
@@ -17,7 +17,7 @@ _Last synced: 2026-12-30 @ f015283_
 - **Required env vars:** none.
 
 ## 3. Tech Stack
-- **Website:** plain HTML, CSS and browser JavaScript. No framework, no dependencies, no package manager.
+- **Website:** plain HTML, CSS and browser JavaScript. No framework, no package manager. One library, copied into the repo: PDF.js 6.5 in `lib/pdfjs/`, used only by the reader page.
 - **Poly builder:** Python 3 with `pypdf`, `Pillow`, `reportlab`, `qrcode`; Node with Playwright (Chromium) to print HTML; the Inter font. No version is pinned. Last built with Python 3.13, Node 22, pypdf 6.21, reportlab 5.1.
 - **What kind of project:** static website plus an offline PDF generator.
 - **External services:** Internet Archive (hosts the zip `supports-lycee-maroc-2023`; the site links to files inside it). AlloSchool and MonBac are linked for teachers' corrigés.
@@ -29,7 +29,8 @@ _Last synced: 2026-12-30 @ f015283_
 - `app.js` — pages and cards. The address picks the page: `#`, `#2bac-sm`, `#2bac-sm/maths`, `#examens` (the PDFs of all exams, grouped by year; `#polys` still leads there).
 - `style.css` — one stylesheet, light and dark.
 - `cadre.html` — stable addresses for printed QR codes, such as `cadre.html?maths-sm`.
-- `corrige.html` — the same for teachers' solutions, such as `corrige.html?maths-sm-2019N`. It reads `data/solutions.json`.
+- `lire.html`, `lire.js`, `lire.css` — our PDF reader, `lire.html?poly/…pdf#page=12`. It exists so that a link in a PDF opens in a new tab and the PDF stays open.
+- `corrige.html` — the same as `cadre.html`, for teachers' solutions, such as `corrige.html?maths-sm-2019N`. It reads `data/solutions.json`.
 - `data/supports-lycee-maroc-2023.json` — index of the archive.org zip, made by `tools/build_catalog.py`.
 - `data/polys.json`, `data/solutions.json` — the poly cards and the solution links. Written by the builder; don't edit by hand.
 - `files/2bac/Cadres de référence 2025/` — official 2025 programmes, SM and SP, BIOF and Arabic.
@@ -37,7 +38,7 @@ _Last synced: 2026-12-30 @ f015283_
 - `tools/poly/build.py`, `poly.css`, `render.js` — turn that JSON into two PDFs.
 
 ## 5. Rules For Editing This Code
-- Keep the website dependency-free and build-free.
+- Keep the website build-free. Don't add libraries; PDF.js is the one exception. Don't edit files in `lib/`.
 - Text shown to students is in French. File names, code and docs are in English, except official titles.
 - Name files by the existing patterns, or `organize.js` will misplace them: `(PC) 2022 N c.pdf`, `Cadre 2025 - Maths - SM - BIOF.pdf`.
 - A new file in the repo also needs its line in `config.js`, with its real size.
@@ -53,12 +54,14 @@ _Last synced: 2026-12-30 @ f015283_
 - **Page lists such as `[[1,null],[3,"L"]…]`** in a session repair scans that hold two pages per sheet or are out of order (rattrapage 2026).
 - **vmaths.fr's "SMratt 2025" is really the normale.** Don't use it.
 - **Archive `Maths nationnal 2008-2021.pdf` is not official:** a teacher retyped and reworded the papers, and it stops at 2020.
+- **Links in a PDF open in the same tab in browsers' own readers**, and no PDF setting changes that. This is why "Ouvrir" goes to `lire.html`. A downloaded PDF still behaves as its reader decides.
+- **`lib/pdfjs/*.js` were renamed from `.mjs`**, so that any simple server sends them with the right type.
 - **`.nojekyll`** is empty on purpose; keep it.
 - **`skip` in `config.js`** hides zip files that are already stored in the repo.
 
 ## 7. Current State
-- **Last shipped (PR #9, live):** card-based site, 2bac-sp section, 2025 cadres for SM and SP, poly builder, and the Maths SM poly: 33 sessions from 2010 to 2026, with the official answer key for 24 of them.
-- **Working on now:** links to Pr El Fatihi's full solutions for Maths SM 2015–2020, and the page "Examens nationaux / régionaux" (it was "Polys").
+- **Last shipped (PR #13, live):** links to Pr El Fatihi's solutions for Maths SM 2015–2020, page "Examens nationaux / régionaux". Before it, PR #9: card-based site, 2025 cadres, Maths SM poly (33 sessions, 24 official keys).
+- **Working on now:** the PDF reader page (links open in a new tab), then the Physique-Chimie SM poly.
 - **Next up:** see `TRAJECTORY.md`.
 - **Other open work:** PR #8 (calculator link) edits `config.js` too and overlaps with a note already on `main`.
 
