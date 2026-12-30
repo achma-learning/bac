@@ -2,11 +2,12 @@
 """Build the exam polys of one subject, and the card that poly.html shows for it.
 
 Usage: build.py maths-sm.json CACHE_DIR
-Needs pypdf, Pillow, reportlab, qrcode, node with Playwright, and the Inter font.
+Needs pypdf, Pillow, qrcode, pdftoppm (Poppler), node with Playwright, and the Inter font.
 Each subject makes two PDFs: "Sujets" and "Sujets + corrigés". Exam pages and the official
 "éléments de réponse" keep their original look; this script only adds the header, footer and
 links around them. Corrigés written by teachers are not copied: a sheet links to them.
 """
+import hashlib
 import html
 import io
 import json
@@ -19,10 +20,8 @@ from pathlib import Path
 
 import qrcode
 import qrcode.image.svg
-from PIL import Image
+from PIL import Image, ImageOps
 from pypdf import PdfReader, PdfWriter, Transformation
-from reportlab.lib.utils import ImageReader
-from reportlab.pdfgen import canvas
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
@@ -59,11 +58,8 @@ def download(url, path):
 
 
 def image_page(image, quality=80):
-    jpg, out = io.BytesIO(), io.BytesIO()
-    image.save(jpg, "JPEG", quality=quality)
-    c = canvas.Canvas(out, pagesize=image.size)
-    c.drawImage(ImageReader(jpg), 0, 0, *image.size)
-    c.save()
+    out = io.BytesIO()
+    image.save(out, "PDF", quality=quality)
     return PdfReader(out).pages[0]
 
 
@@ -74,20 +70,44 @@ def half_page(page, side):
     return image_page(image.crop((0, 0, w // 2, h) if side == "L" else (w // 2, 0, w, h)), 88)
 
 
-def document(src, name, cache, plan=None):
-    """The pages of one document: a PDF address, or a list of image addresses."""
+def cached(url, cache, ext):
+    """A local copy, named after its address, so papers that share a file share the copy."""
+    path = cache / (hashlib.sha1(url.encode()).hexdigest()[:16] + ext)
+    download(url, path)
+    return path
+
+
+def scanned(path, number, dpi, side=None):
+    """A page of a heavy scan, as a light grey image; with side, one of the two exam pages on it."""
+    out = subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(number), "-l", str(number), "-gray", path], check=True, capture_output=True).stdout
+    image = Image.open(io.BytesIO(out))
+    if side:
+        w, h = image.size
+        image = image.crop((0, 0, w // 2, h) if side == "L" else (w // 2, 0, w, h))
+        image = image.crop(ImageOps.invert(image).point(lambda v: 255 * (v > 90)).getbbox())  # drop the white margins
+    return image_page(image, 58)
+
+
+def document(src, cache, plan=None, dpi=None, rewrite=False):
+    """The pages of one document: a PDF address, or a list of image addresses.
+
+    plan: the pages to take, as [number, half], where half is "L", "R" or null.
+    dpi: turns heavy scans into grey images of that resolution.
+    rewrite: repairs a PDF that pypdf cannot read, with the same look.
+    """
     if isinstance(src, list):
         pages = []
-        for i, url in enumerate(src, 1):
-            path = cache / f"{name}_{i}.jpg"
-            download(url, path)
-            pages.append(image_page(Image.open(path).convert("L"), 72))
+        for url in src:
+            pages.append(image_page(Image.open(cached(url, cache, ".jpg")).convert("L"), 72))
         return pages
-    path = cache / f"{name}.pdf"
-    download(src, path)
+    path = cached(src, cache, ".pdf")
+    if rewrite:
+        fixed = path.with_suffix(".fixed.pdf")
+        subprocess.run(["pdftocairo", "-pdf", path, fixed], check=True, stderr=subprocess.DEVNULL)
+        path = fixed
     reader = PdfReader(path)
     plan = plan or [[i + 1, None] for i in range(len(reader.pages))]
-    return [half_page(reader.pages[n - 1], side) if side else reader.pages[n - 1] for n, side in plan]
+    return [scanned(path, n, dpi, side) if dpi else half_page(reader.pages[n - 1], side) if side else reader.pages[n - 1] for n, side in plan]
 
 
 def place(page, scan, legend=""):
@@ -99,13 +119,14 @@ def place(page, scan, legend=""):
     x = left + (width - k * float(box.width)) / 2 - k * float(box.left)
     y = bottom + height - k * float(box.height) - k * float(box.bottom)
     page.merge_transformed_page(scan, Transformation().scale(k).translate(x, y))
+    page.compress_content_streams(level=9)
 
 
 class Poly:
     def __init__(self, data, scans, keys, with_answers):
         self.d, self.scans, self.keys, self.answers = data, scans, keys, with_answers
         self.sessions = data["sessions"]
-        self.solved = data.get("solutions", {}).get("pages", {})
+        self.solved = data.get("solutions", {}).get("sessions", {})
         self.pages, self.start, self.answer_page = [], {}, {}
         n = 3 + len(data["domain_pages"])  # after the sommaire, the guide and the exercises by domain
         for s in self.sessions:
@@ -152,8 +173,7 @@ class Poly:
             f'<tr><td class="y">{y}</td>' + "".join(f'<td class="c">{self.button(f"{y}{k}", w)}</td>' for k in "NR" for w in ("sujet", "corrige")) + "</tr>"
             for y in range(new, old - 1, -1))
         count = len(self.keys)
-        years = sorted(self.solved)
-        solved = f" De {years[0][:4]} à {years[-1][:4]}, les solutions détaillées sont celles du {esc(d['solutions']['author'])}." if years else ""
+        solved = " " + esc(d["solutions"]["about"]) if self.solved else ""
         inside = f"Après chaque sujet : les éléments de réponse officiels ({count} sessions) et, si une solution de professeur existe en ligne, une fiche avec son lien et son QR code.{solved}" if self.answers \
             else f"Cette version contient les sujets seuls, pour travailler dans les conditions de l’examen. Les corrigés s’ouvrent en ligne.{solved}"
         self.add("sommaire", f'''
@@ -166,22 +186,25 @@ class Poly:
 Sujets et éléments de réponse : Centre national des examens, documents d’origine. Copies : {esc(d["source"])}. Recueil d’étude gratuit, sans lien avec le ministère.</div>''', "cover")
 
     def guide(self):
+        """One page on earning the most points in the time given, not on finishing the exam."""
         g, d = self.d["guide"], self.d
-        facts = "".join(f"<div>{esc(k)}<b>{esc(v)}</b></div>" for k, v in g["facts"])
-        weights = "".join(f'<tr><td><b>{esc(w["domain"])}</b><br><span class="small">{esc(w["chapters"])}</span></td><td class="big">{w["weight"]} %</td><td class="big">{w["points"]}</td><td class="num"><b>{esc(w["time"])}</b></td></tr>' for w in g["weights"])
-        skills = "".join(f'<div><b>{p} % · {esc(t)}</b><br>{esc(x)}</div>' for p, t, x in g["skills"])
+        facts = " · ".join(f"{esc(k)} : <b>{esc(v)}</b>" for k, v in g["facts"])
+        weights = "".join(f'<tr><td class="big">{i}</td><td><b>{esc(w["domain"])}</b><br><span class="small">{esc(w["chapters"])}</span></td><td class="big num">{w["weight"]} %</td><td class="big num">{w["points"]}</td><td class="small">{esc(w["why"])}</td></tr>' for i, w in enumerate(g["weights"], 1))
+        passes = "".join(f"<div><b>{esc(t)}</b><i>{esc(when)}</i>{esc(x)}</div>" for t, when, x in g["passes"])
+        skills = "".join(f'<div><b>{p} · {esc(t)}</b><br>{esc(x)}</div>' for p, t, x in g["skills"])
         finds = "".join(f"<p><b>{esc(t)}</b>{esc(x)}</p>" for t, x in g["findings"])
         tips = "".join(f"<li>{esc(x)}</li>" for x in g["tips"])
         c = g["cadre"]
         self.add("guide", self.bar([("Sommaire", "#sommaire"), ("Par domaine", "#domaines")], "Guide de l’épreuve") + f'''
-<h1>Guide de l’épreuve</h1><p class="sub">{esc(d["name"])} · {esc(d["filiere"])}</p>
-<div class="facts">{facts}</div>
-<h2>Ce que l’épreuve contient</h2>
-<table><tr><th>Domaine et chapitres</th><th>Cadre officiel</th><th>Points sur 20</th><th class="num">Temps conseillé</th></tr>{weights}</table>
-<p class="small" style="margin:1.5mm 0 2.5mm">{esc(g["weights_note"])}</p>
-<div class="skills">{skills}</div>
-<h2>Ce que les sujets montrent</h2><div class="find">{finds}</div>
-<div class="bottom"><div><h2>Le jour de l’examen</h2><ul>{tips}</ul></div>
+<h1>Le plus de points possible</h1><p class="sub">{esc(d["name"])} · {esc(d["filiere"])} · <b>{esc(g["goal"])}</b></p>
+<p class="facts">{facts}</p>
+<h2>Trois passages sur le sujet</h2>
+<p class="rule">{g["rule"]}</p><div class="passes">{passes}</div>
+<h2>Où sont les points, et par où commencer</h2>
+<table class="where-points"><tr><th></th><th>Domaine et chapitres</th><th class="num">Cadre</th><th class="num">Points</th><th>Pourquoi à ce rang</th></tr>{weights}</table>
+<div class="skills">{skills}</div><p class="small target">{esc(g["target"])}</p>
+<h2>Ce qui revient dans les sujets</h2><div class="find">{finds}</div>
+<div class="bottom"><div><h2>Bloqué ? Prenez quand même des points</h2><ul>{tips}</ul></div>
 <a class="qr" href="{esc(c["url"])}"><b>{esc(c["title"])}</b>{qr(c["url"])}{esc(c["text"])}<br>Scannez ou cliquez.</a></div>''')
 
     def domains(self):
@@ -198,11 +221,12 @@ Sujets et éléments de réponse : Centre national des examens, documents d’or
                             rows += (f'<tr><td class="box"><i></i></td><td class="s">{label(s["id"])}</td><td class="g">Exercice {x["n"]}</td><td>{esc(x["topic"])}</td>'
                                      f'<td class="g num">{points(x["points"]) or "inclus"}</td><td class="p"><a class="btn" href="#p{page}"><span>p.</span><span>{page}</span></a></td></tr>')
                         else:
-                            older += f'<a class="btn" href="#p{page}"><span>{s["id"][:4]} {s["id"][4]} · ex. {x["n"]}</span><span>{page}</span></a>'
-                blocks.append(f'<h2 class="t">{esc(dom)}</h2><table class="themes">{rows}</table>' + (f'<div class="older"><b>2010 à 2018</b>{older}</div>' if older else ""))
+                            name = "" if self.d.get("one_exercise_per_domain") else f' · ex. {x["n"]}'
+                            older += f'<a class="btn" href="#p{page}"><span>{s["id"][:4]} {s["id"][4]}{name}</span><span>{page}</span></a>'
+                blocks.append(f'<h2 class="t">{esc(dom)}</h2><table class="themes">{rows}</table>' + (f'<div class="older"><b>{self.sessions[-1]["id"][:4]} à 2018</b>{older}</div>' if older else ""))
             last = k == len(self.d["domain_pages"]) - 1
             self.add("domaines" if k == 0 else f"domaines{k + 1}", self.bar([("Sommaire", "#sommaire"), ("Guide", "#guide")], "Exercices par domaine", f'{k + 1}/{len(self.d["domain_pages"])}') + "".join(blocks)
-                     + ('<p class="small" style="margin-top:3mm">Case à cocher : exercice travaillé. « Inclus » : partie d’un exercice d’arithmétique. N : normale, R : rattrapage. Le nombre de chaque bouton est la page.</p>' if last else ""))
+                     + (f'<p class="small" style="margin-top:3mm">Case à cocher : exercice travaillé. « Inclus » : points comptés avec {esc(self.d["included_in"])}. N : normale, R : rattrapage. Le nombre de chaque bouton est la page.</p>' if last else ""))
 
     def exam(self, s):
         sid, count = s["id"], len(self.scans[s["id"]])
@@ -230,8 +254,7 @@ Sujets et éléments de réponse : Centre national des examens, documents d’or
         other = self.d["online"].get(sid, {}).get("corrige")
         url = self.solution(sid) or other
         if self.solution(sid):
-            first, last = self.solved[sid]
-            title, credit = "Solution détaillée", f'{esc(self.d["solutions"]["author"])}<br>pages {first} à {last} de son recueil'
+            title, credit = "Solution détaillée", esc(self.solved[sid]["credit"]).replace("\n", "<br>")
         else:
             title, credit = "Corrigé en ligne", "MonBac.ma" if url and "monbac" in url else "AlloSchool"
         code = f'''<a class="qr" href="{esc(url)}"><b>{title}</b>{qr(url)}{credit}<br>Scannez ou cliquez.</a>''' if url else '<div class="qr"><b>Pas de corrigé trouvé</b><br>pour cette session.</div>'
@@ -292,10 +315,9 @@ def main():
     cache = Path(sys.argv[2]).resolve()
     cache.mkdir(parents=True, exist_ok=True)
     versions = []
+    scans = {s["id"]: document(s["src"], cache, s.get("pages"), s.get("dpi"), s.get("rewrite", False)) for s in data["sessions"]}
+    keys = {s["id"]: document(s["key"]["src"], cache, s["key"].get("pages"), s["key"].get("dpi")) for s in data["sessions"] if s.get("key")}
     for name, suffix, with_answers in (("Sujets", "Sujets", False), ("Sujets + corrigés", "Sujets-Corriges", True)):
-        name_of = lambda s, what: f'{data["slug"]}-{s["id"]}-{what}'
-        scans = {s["id"]: document(s["src"], name_of(s, "sujet"), cache, s.get("pages")) for s in data["sessions"]}
-        keys = {s["id"]: document(s["key"]["src"], name_of(s, "reponses"), cache) for s in data["sessions"] if s.get("key")}
         poly = Poly(data, scans, keys, with_answers)
         rel = f'poly/{data["file"]}_{suffix}.pdf'
         poly.build(ROOT / rel, cache)
@@ -308,12 +330,12 @@ def main():
             "sessions": len(ids), "from": int(min(ids)), "to": int(max(ids)), "cadre": data["guide"]["cadre"]["url"].rsplit("/", 1)[-1], "versions": versions}
     done = data.get("solutions")
     if done:
-        years = sorted(done["pages"])
-        card["solutions"] = {"author": done["author"], "url": done["url"], "from": int(years[0][:4]), "to": int(years[-1][:4])}
+        if done.get("card"):
+            card["solutions"] = done["card"]
         target = ROOT / "data/solutions.json"
         links = json.loads(target.read_text()) if target.exists() else {}
         links = {k: v for k, v in links.items() if not k.startswith(data["slug"] + "-")}
-        links.update({f'{data["slug"]}-{sid}': f'{done["url"]}#page={first}' for sid, (first, _) in done["pages"].items()})
+        links.update({f'{data["slug"]}-{sid}': s["url"] for sid, s in done["sessions"].items()})
         target.write_text(json.dumps(links, ensure_ascii=False, indent=1) + "\n")
     cards = [c for c in cards if c["slug"] != data["slug"]] + [card]
     index.write_text(json.dumps(cards, ensure_ascii=False, indent=1) + "\n")

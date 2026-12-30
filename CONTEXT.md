@@ -1,8 +1,9 @@
 # Bac Maroc — AI Context File
-_Last synced: 2026-12-30 @ 2932be4_
+_Last synced: 2026-12-30 @ 1bac52d_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** a free website where Moroccan high-school students find past exams, official programmes and lessons, sorted by stream and subject.
+- **Goal of the exam books:** the highest grade in the time given, not a finished exam. Guides say where the points are, what to do first and when to skip. They never plan time for every question.
 - **Why it exists:** these files are scattered over many sites, often mislabelled or unreadable. Here they are checked, sorted and, for exams, bundled into one PDF per subject that works offline.
 - **Who uses it:** the public. The site is at https://achma-learning.github.io/bac/, so a wrong year or a wrong stream misleads a real student.
 - **Vibe:** small personal project with no build step, growing toward "help students get the highest grade", not just "a list of files".
@@ -18,7 +19,7 @@ _Last synced: 2026-12-30 @ 2932be4_
 
 ## 3. Tech Stack
 - **Website:** plain HTML, CSS and browser JavaScript. No framework, no package manager. One library, copied into the repo: PDF.js 6.5 in `lib/pdfjs/`, used only by the reader page.
-- **Poly builder:** Python 3 with `pypdf`, `Pillow`, `reportlab`, `qrcode`; Node with Playwright (Chromium) to print HTML; the Inter font. No version is pinned. Last built with Python 3.13, Node 22, pypdf 6.21, reportlab 5.1.
+- **Poly builder:** Python 3 with `pypdf`, `Pillow`, `qrcode`; Poppler (`pdftoppm`, `pdftocairo`); Node with Playwright (Chromium) to print HTML; the Inter font. No version is pinned. Last built with Python 3.13, Node 22, pypdf 6.21.
 - **What kind of project:** static website plus an offline PDF generator.
 - **External services:** Internet Archive (hosts the zip `supports-lycee-maroc-2023`; the site links to files inside it). AlloSchool and MonBac are linked for teachers' corrigés.
 
@@ -27,19 +28,21 @@ _Last synced: 2026-12-30 @ 2932be4_
 - `config.js` — the content: which files, zips and notes belong to each section. Most content changes happen only here.
 - `organize.js` — decides where each file goes (kind, subject, title, year, session) from its **name**. Order in `KNOWN` is the order on the page.
 - `app.js` — pages and cards. The address picks the page: `#`, `#2bac-sm`, `#2bac-sm/maths`, `#examens` (the PDFs of all exams, grouped by year; `#polys` still leads there).
-- `style.css` — one stylesheet, light and dark.
+- `style.css` — one stylesheet, light and dark, with rules for phones and laptops at the end.
+- `qr.svg` — QR code of the site, on the home page. Make a new one if the site's address (`SITE` in `app.js`) changes.
 - `cadre.html` — stable addresses for printed QR codes, such as `cadre.html?maths-sm`.
 - `lire.html`, `lire.js`, `lire.css` — our PDF reader, `lire.html?poly/…pdf#page=12`. It exists so that a link in a PDF opens in a new tab and the PDF stays open.
 - `corrige.html` — the same as `cadre.html`, for teachers' solutions, such as `corrige.html?maths-sm-2019N`. It reads `data/solutions.json`.
 - `data/supports-lycee-maroc-2023.json` — index of the archive.org zip, made by `tools/build_catalog.py`.
 - `data/polys.json`, `data/solutions.json` — the poly cards and the solution links. Written by the builder; don't edit by hand.
 - `files/2bac/Cadres de référence 2025/` — official 2025 programmes, SM and SP, BIOF and Arabic.
-- `tools/poly/maths-sm.json` — everything specific to one subject: guide text, sessions, sources, page of each exercise, page of each solution.
+- `tools/poly/maths-sm.json`, `pc-sm.json` — everything specific to one subject: guide text, sessions, sources, page of each exercise, page of each solution.
 - `tools/poly/build.py`, `poly.css`, `render.js` — turn that JSON into two PDFs.
 
 ## 5. Rules For Editing This Code
 - Keep the website build-free. Don't add libraries; PDF.js is the one exception. Don't edit files in `lib/`.
-- Text shown to students is in French. File names, code and docs are in English, except official titles.
+- **Each exam guide is written in the language of its exam:** French for Maths, Physique-Chimie, SVT and Français; Arabic for Philosophie, Arabe, Histoire-Géographie and Éducation islamique; English for Anglais. `build.py` only knows French so far.
+- Other text shown to students is in French. File names, code and docs are in English, except official titles.
 - Name files by the existing patterns, or `organize.js` will misplace them: `(PC) 2022 N c.pdf`, `Cadre 2025 - Maths - SM - BIOF.pdf`.
 - A new file in the repo also needs its line in `config.js`, with its real size.
 - **Open every document before publishing it.** Check stream, year, session, page order and readable symbols. Web titles are often wrong.
@@ -51,17 +54,21 @@ _Last synced: 2026-12-30 @ 2932be4_
 - **Printed QR codes point to `cadre.html?<key>` and `corrige.html?<key>`.** Never rename these pages or their keys. If a file moves, change where the key leads.
 - **The poly has fixed page numbers.** Page counts are computed before rendering, and `render.js` stops the build if a page overflows. Fix the content or the CSS; don't remove the check.
 - **Symbols misprinted at the source:** several official files show `Î` for ∈ or `□` for ℝ. It is in the documents, not in our code. A `legend` on the session explains it. The wrong symbols differ from copy to copy, so look before reusing a legend.
+- **Look at every page of a new book, not only the first ones.** Two answer keys (2019) came out as fragments because their file stores a page in pieces; `dpi` with `L`/`R` cuts from the drawn page instead.
 - **Page lists such as `[[1,null],[3,"L"]…]`** in a session repair scans that hold two pages per sheet or are out of order (rattrapage 2026).
 - **vmaths.fr's "SMratt 2025" is really the normale.** Don't use it.
 - **Archive `Maths nationnal 2008-2021.pdf` is not official:** a teacher retyped and reworded the papers, and it stops at 2020.
 - **Links in a PDF open in the same tab in browsers' own readers**, and no PDF setting changes that. This is why "Ouvrir" goes to `lire.html`. A downloaded PDF still behaves as its reader decides.
 - **`lib/pdfjs/*.js` were renamed from `.mjs`**, so that any simple server sends them with the right type.
+- **`pypdf` cannot read every PDF:** `rewrite` on a session repairs the file first (2012 normale of Physique-Chimie). `dpi` turns heavy scans into light grey images.
+- **GitHub refuses files over 100 MB.** Keep each exam book well under it; phones have to open it too.
 - **`.nojekyll`** is empty on purpose; keep it.
 - **`skip` in `config.js`** hides zip files that are already stored in the repo.
 
 ## 7. Current State
-- **Last shipped (PR #13, live):** links to Pr El Fatihi's solutions for Maths SM 2015–2020, page "Examens nationaux / régionaux". Before it, PR #9: card-based site, 2025 cadres, Maths SM poly (33 sessions, 24 official keys).
-- **Working on now:** the PDF reader page (links open in a new tab), then the Physique-Chimie SM poly.
+- **Last shipped (PR #14, live):** PDF reader page, so corrections open in a new tab. Before it, PR #13: links to Pr El Fatihi's solutions for Maths SM 2015–2020, page "Examens nationaux / régionaux"; PR #9: card-based site, 2025 cadres, Maths SM poly (33 sessions, 24 official keys).
+- **Built, waiting for the merge:** Physique-Chimie SM book (38 papers from 2008 to 2026, 28 official keys), guides rewritten around earning the most points, QR code and share button on the home page.
+- **Order of work:** the other 2bac books first (SM: SVT, Philosophie, Anglais, Sciences de l'ingénieur; then SP and SVT streams), then the 1bac regional exams of Marrakech-Safi.
 - **Next up:** see `TRAJECTORY.md`.
 - **Other open work:** PR #8 (calculator link) edits `config.js` too and overlaps with a note already on `main`.
 

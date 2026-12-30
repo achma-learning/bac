@@ -16,6 +16,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
 ### Added
+- Physique-Chimie SM exam book, two versions: 38 papers from 2008 to 2026, 28 official answer keys. Every paper has a correction: the official key, a link with QR code to a full solution, or both. ✅ verified (9039739): 0 broken links, 34 QR codes decoded, every paper totals 20 points. `(9039739)`
+- Home page: QR code of the site and a "Partager" button (the phone's share menu, or a copied link). ✅ verified (1bac52d) `(1bac52d)`
+
+### Changed
+- The guide page of the exam books is about the most points in the time given, not about finishing: three passes, minutes per question, which domain first, how to get partial points. `(9039739)`
+- Wider layout with a menu that stays in view on laptops, larger buttons on phones. `(1bac52d)`
+- Exam books are lighter: Maths went from 29 to 23 MB and from 43 to 34 MB, because the page instructions were stored uncompressed. `(9039739)`
+
+### Fixed
+- The PDF reader asked for a missing image (`loading-icon.gif`, 404) — PDF.js expects it, but it was never added to `lib/pdfjs/`. `(1bac52d)`
+
+---
+
+## 2026-12-30 — corrections open in a new tab
+_Merged in PR #14 (`db9b178`). Entries moved here from `[Unreleased]`._
+
+### Added
 - PDF reader page `lire.html`, built on PDF.js 6.5 (`lib/pdfjs/`): loads only the pages being read, and a reload comes back to the same page. `(5730143)`
 
 ### Fixed

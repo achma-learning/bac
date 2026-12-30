@@ -16,3 +16,5 @@ header a { display:inline-grid; place-items:center; }
 #container { position:absolute; inset:var(--top, 53px) 0 0; overflow:auto; outline:none; }
 .pdfViewer .page { margin:8px auto; border:0; }
 :focus-visible { outline:3px solid var(--accent); outline-offset:1px; }
+/* PDF.js loading animation: its image is not in lib/pdfjs, and pages show on their own. */
+.pdfViewer .page.loadingIcon::after { background:none; }

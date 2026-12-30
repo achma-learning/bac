@@ -13,11 +13,11 @@ A free website for students of the 1re and 2e année du bac, mostly in sciences.
 What makes it different is the **exam book**: every national exam of a subject in one PDF that works offline. You get:
 
 - a clickable table of contents, and a button back to it on every page
-- a one-page guide: time, points per chapter, what keeps coming back
+- a one-page guide to earn the most points in the time given: what to do first, when to skip, what keeps coming back
 - the exercises sorted by chapter, with their page numbers
 - two versions: papers only, to train like on exam day, or papers with the official answers
 
-The first book is Maths for sciences maths (BIOF). The site itself is in French, with some files in Arabic and English.
+So far there are two books, for sciences maths (BIOF): Maths and Physique-Chimie. The site itself is in French, with some files in Arabic and English.
 
 ## Install & run
 
@@ -61,7 +61,7 @@ python3 tools/build_catalog.py my-item my-file.zip > data/my-item.json
 
 ## Build an exam book
 
-The text and sources of a subject are in `tools/poly/<subject>.json`. You need Python 3 with `pypdf`, `Pillow`, `reportlab` and `qrcode`, Node with Playwright, and the Inter font.
+The text and sources of a subject are in `tools/poly/<subject>.json`. You need Python 3 with `pypdf`, `Pillow` and `qrcode`, Poppler, Node with Playwright, and the Inter font.
 
 ```bash
 python3 tools/poly/build.py maths-sm.json /tmp/poly-cache
