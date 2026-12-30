@@ -1,0 +1,101 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This project does not use version numbers or tags (it is a website, live from `main`), so it does not follow Semantic Versioning: sections are dated instead.
+
+**How to read this:**
+- Newest first. Dates are commit dates. The whole history is here; search it (`Ctrl+F`) for an error message, a file name or a feature.
+- `(a3f291)` is a short SHA — `git show a3f291` to see the diff.
+- Entries explain symptom + cause, not just "fixed."
+- Last known-good commit: search for `✅`. The first hit from the top is the newest change that was checked and worked.
+
+---
+
+## [Unreleased]
+_On branch `claude/fervent-bohr-qghxrp` (PR #9), not on `main` yet._
+
+### Added
+- Section `2bac-sp` (sciences physiques): this stream had no place on the site. `(a5a4a86)`
+- 15 official 2025 cadres de référence in `files/2bac/`, SM and SP, BIOF then Arabic: 2bac had none. ✅ verified (a5a4a86): every link opens a PDF, every cover read. `(a5a4a86)`
+- Poly builder `tools/poly/`: makes one offline exam book per subject, with sommaire, exam guide and exercises by domain. `(51e0118)`
+- `cadre.html?<key>`: stable address for printed QR codes, so paper copies survive a new edition of the cadres. `(51e0118)`
+- Page `#polys` and poly cards, read from `data/polys.json`. `(51e0118)`
+
+### Changed
+- Architectural: the site is now stream → subject → files, as cards; it listed file types first, which buried the subject. ✅ verified (51e0118): all files reachable, search, back button, phone width. `(51e0118)`
+- Every page has its own address, such as `#2bac-sm/maths`, so a subject can be shared. Old addresses `#1bac`, `#2bac-sm`, `#concours` still work. `(51e0118)`
+- Exams are shown as one card per year instead of a table, which was cramped on phones. `(51e0118)`
+
+### Fixed
+- Maths files listed as plain "Sujets 2008-2020" were not the original papers — caused by a teacher's rewritten version being labelled from its file name. `(c35c591)`
+
+---
+
+## 2026-12-30 — calculator link
+
+### Added
+- Casio FX-991ES emulator link in 2bac-sm, under "Conseils et liens". `(d3636b9)`
+- Backup download on Internet Archive and the emulator's key (all zeros), in case the main link dies. `(22e0f71, 7746216, 0134bb0)`
+
+---
+
+## 2026-12-27 — concours by school
+
+### Added
+- One PrepBac link per school for past entrance exams. `(6e1928d)`
+
+### Changed
+- Concours are grouped by school first (Ensam, Médecine, Architecture…): files of different schools were mixed. The school is read from the file or folder name in `organize.js`. `(6e1928d)`
+
+---
+
+## 2026-12-27 — files sorted by subject
+
+### Added
+- Search by words that are not in the file name, such as the subject, the kind or the session. `(bd74a47)`
+- PrepBac concours link. `(bd74a47)`
+
+### Changed
+- Architectural: new `organize.js` gives each file a kind, a subject and a readable title from its name; the site showed raw file and folder names. `(bd74a47)`
+- National exams are shown by year and session (normale, rattrapage). `(bd74a47)`
+- Updated the DocJamal channel link in `data/supports-lycee-maroc-2023.json`. `(bd74a47)`
+
+---
+
+## 2026-12-27 — Internet Archive library
+
+### Added
+- Files of the archive.org zip `supports-lycee-maroc-2023` in 1bac and 2bac-sm, each opened without downloading the whole zip. `(db7d2ac)`
+- Section `concours`. `(db7d2ac)`
+- `tools/build_catalog.py`: indexes a zip hosted on Internet Archive, because the site cannot list a zip's content itself. `(db7d2ac)`
+- Sourat Yassine recitation in 2bac-sm. `(db7d2ac)`
+
+---
+
+## 2026-12-26 — first website
+
+### Added
+- Static site with sections `1bac` and `2bac-sm`, files listed live from Internet Archive items named in `config.js`. `(f8d0331)`
+- Audio player, and Sourat Yussuf in full and in six parts for 1bac. `(f8d0331)`
+
+---
+
+## 2026-12-26 — Initial commit
+- Project started: a repository with a one-line `README.md`, then its description. `(2b754b7, 01a4576)`
+
+---
+
+## Update Protocol (Verbatim)
+> **For the AI Assistant:** When asked to "Update CHANGELOG.md":
+> 1. Quick mode (default): find the most recent SHA cited in the existing file. Full rebuild (only if I ask, or there's no file): start from the first commit.
+> 2. Run `git log` and `git diff --stat` for everything since that SHA.
+> 3. Apply the WIP Decoder — derive intent from diffs when commit messages are vague.
+> 4. Group consecutive same-intent commits into single entries; split when intent changes.
+> 5. Skip noise (lockfiles, formatter passes, typos, no-op commits).
+> 6. Detect version bumps in manifests — if found, move the `[Unreleased]` entries into a `## [vX.Y.Z] — YYYY-MM-DD` section and add its link reference at the bottom.
+> 7. Append new entries above existing ones. **Never rewrite past entries** except to fix factual errors or repair the Keep a Changelog shape (and note the correction inline).
+> 8. Keep every past section, however old. Never trim, archive or delete history.
+> 9. Keep every entry under 2 lines. The file itself has no length limit.
+> 10. Add ✅ markers only for tagged versions and for changes I confirmed or a check passed. For "rescue", follow Rescue Mode.
+> 11. Follow [Keep a Changelog](https://keepachangelog.com/en/): bucket order, ISO dates, link references, `[YANKED]`, deprecations and breaking changes always listed.
