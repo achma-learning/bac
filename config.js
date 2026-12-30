@@ -38,6 +38,9 @@ window.BAC_SECTIONS = {
       { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Anglais - toutes filières.pdf", size: 1213975 },
     ],
     hint: "N = session normale, R = session de rattrapage.",
+    notes: [
+      { school: "Outils", title: "Emulateur Casio FX-991ES", text: "https://github.com/kishyassin/casio-fx-991es-emulator/archive/refs/heads/main.zip" },
+    ],
   },
   "2bac-sp": {
     items: [],
