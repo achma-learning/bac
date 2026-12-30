@@ -29,7 +29,7 @@ cd bac
 python3 -m http.server
 ```
 
-Then open http://localhost:8000. It is plain HTML, CSS and JavaScript, with no build step and no dependencies.
+Then open http://localhost:8000. It is plain HTML, CSS and JavaScript, with no build step. The PDF reader uses [PDF.js](https://mozilla.github.io/pdf.js/), included in the repo.
 
 ## Usage
 
@@ -38,7 +38,7 @@ Say you are in 2bac sciences maths and you want to revise complex numbers:
 1. Open **2bac SM → Maths**.
 2. In the card *Mathématiques : tous les examens*, open **Sujets**.
 3. Tap **Exercices par domaine**, then an exercise under *Nombres complexes*.
-4. Tap **Sommaire** at the top of any page to go back.
+4. Tap **Sommaire** at the top of any page to go back. Corrections open in a new tab, so you keep your place.
 
 Looking for one file? The search box of each stream takes several words, such as `svt 2021`.
 

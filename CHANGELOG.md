@@ -16,6 +16,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
 ### Added
+- PDF reader page `lire.html`, built on PDF.js 6.5 (`lib/pdfjs/`): loads only the pages being read, and a reload comes back to the same page. `(5730143)`
+
+### Fixed
+- Opening a correction closed the exam PDF — browsers' own PDF readers open every link in the same tab. "Ouvrir" now uses `lire.html`, where links open in a new tab. ✅ verified (5730143) `(5730143)`
+
+---
+
+## 2026-12-30 — Maths solutions and exams page
+_Merged in PR #13 (`2932be4`). Entries moved here from `[Unreleased]`._
+
+### Added
 - Maths SM 2015–2020: a sheet per session with a link and QR code to Pr El Fatihi's full solution, because official keys mostly give points and hints. ✅ verified (e1829a5): 18 QR codes decoded. `(e1829a5)`
 - `corrige.html?<key>` and `data/solutions.json`: stable addresses for these links, so printed copies survive if the file moves. `(e1829a5)`
 
