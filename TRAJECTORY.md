@@ -1,5 +1,5 @@
 # TRAJECTORY
-_Last synced: 2026-12-30 @ 86bc7fc · built from: my requests (chat) + GitHub issues #1–#12_
+_Last synced: 2026-12-30 @ f015283 · built from: my requests (chat) + GitHub issues #1–#12_
 
 ## 🎯 Final Goal
 A site where every 2bac student finds the national exams of their stream in one PDF per subject, usable offline, with the official cadre de référence. The exams are read by OCR (French, Arabic, English) to build a study guide per subject. The goal isn't to finish the whole exam: it is to get the highest grade in a limited time of 4 h, 3 h or 2 h, depending on the subject.
@@ -13,9 +13,8 @@ A site where every 2bac student finds the national exams of their stream in one 
 ## ✅ To Do
 
 ### Now
-- [ ] **T001** — Poly of Maths SM BIOF, two versions — the pilot for all other subjects · `(#9, #10, chat)`
-  - [x] 33 papers from 2010 to 2026 and 24 official answer keys inside
-  - [ ] Merge PR #9
+- [ ] **T019** — Link Pr El Fatihi's solutions for Maths SM 2015–2020 — "for mathematical correction we already have this good file" · `(#10, chat)`
+- [ ] **T020** — Rename the page "Polys" to "Examens nationaux / régionaux", grouped by year — "rename it" · `(chat)`
 
 ### Next
 - [ ] **T002** — Polys of the other 2bac SM subjects: Physique-Chimie, SVT, Philosophie, Anglais, Sciences de l'ingénieur — "first start with science mathematics BIOF" · `(#10, #3, chat)`
@@ -30,6 +29,7 @@ A site where every 2bac student finds the national exams of their stream in one 
 - [ ] **T009** — Decide whether to keep the 2021 cadres of other 1bac streams — clutter for sciences students · start when: T007 is done · `(#4)`
 
 ## ✔️ Done (latest 10)
+- [x] **T001** — Poly of Maths SM BIOF, two versions, 33 papers and 24 official answer keys · `(f015283, #9, #10, chat)`
 - [x] **T010** — Easier site with card views — "website look too brute" · `(51e0118, chat)`
 - [x] **T011** — Guide de l'épreuve page with the QR code of the subject's cadre, in the poly — "relevant finding that student should know" · `(51e0118, chat)`
 - [x] **T012** — Cadres de référence for SM and SP, BIOF and Arabic · `(a5a4a86, #4, chat)`
@@ -45,7 +45,7 @@ _Nothing rejected so far._
 
 ## ❓ Questions for me
 - PR #8 adds a calculator link that overlaps with the emulator note already on `main`: merge it or close it? `(#8)`
-- Teachers' corrigés are linked, not copied, because they belong to their authors. Do you have permission from any of them, such as Pr El Fatihi? `(#10)`
+- 1bac: which regional exams should the page "Examens nationaux / régionaux" have, and for which region? The site has none yet. `(chat)`
 
 ---
 
