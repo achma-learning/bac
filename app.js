@@ -1,37 +1,46 @@
 "use strict";
-const TITLES = { "1bac": "1re année du bac", "2bac-sm": "2e année du bac, sciences maths", "concours": "Concours d'accès" };
+// Pages, chosen by the address: # (home), #2bac-sm (subjects), #2bac-sm/maths (one subject), #polys.
+const SECTIONS = {
+  "2bac-sm": { short: "2bac SM", title: "2bac Sciences maths", icon: "📐", about: "Examens, cadres de référence et cours, filières A et B" },
+  "2bac-sp": { short: "2bac SP", title: "2bac Sciences physiques", icon: "⚛️", about: "Cadres de référence, BIOF et arabe" },
+  "1bac": { short: "1bac", title: "1re année du bac", icon: "📘", about: "Cadres de référence, livres et récitations" },
+  "concours": { short: "Concours", title: "Concours d'accès", icon: "🎓", about: "Anciens sujets et liens, par école" },
+};
+const ICONS = {
+  "Maths": "📐", "Physique-Chimie": "⚗️", "SVT": "🧬", "Sciences de l'ingénieur": "⚙️", "Anglais": "🇬🇧", "Français": "✒️", "Arabe": "📜",
+  "Histoire-Géographie": "🌍", "Philosophie": "💭", "Éducation islamique": "🕌", "Conseils et liens": "💡",
+};
+const KINDS = [["cadre", "Cadre de référence"], ["examen", "Examens"], ["cours", "Cours et résumés"], ["note", "Conseils et liens"]];
+const SESSIONS = { N: "Normale", R: "Rattrapage" };
+const ADVICE = "Conseils et liens";
+const VERSIONS = {
+  "Sujets": "Les sujets officiels seuls, pour s'entraîner comme à l'examen.",
+  "Sujets + corrigés": "Chaque sujet est suivi de ses éléments de réponse officiels ou du lien vers un corrigé.",
+};
 const AUDIO = /\.(m4a|mp3|ogg|opus|wav|flac)$/i;
 // Files Internet Archive adds to every item.
 const SYSTEM = /(_(meta|files|reviews)\.xml|_meta\.sqlite|_archive\.torrent|^__ia_thumb\.jpg)$/i;
 const $ = (id) => document.getElementById(id);
 const cache = new Map();
+let route = null;
 let shown = [];
-let current = "";
+
+function el(tag, props, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children.filter((c) => c != null));
+  return node;
+}
 
 function size(bytes) {
   const n = Number(bytes);
   if (!n) return "";
   return n < 1e6 ? `${Math.max(1, Math.round(n / 1e3))} Ko` : `${(n / 1e6).toFixed(1).replace(".", ",")} Mo`;
 }
+const plain = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const slug = (s) => plain(s).replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
+const say = (n, word) => `${n} ${word}${n > 1 && !/s$/.test(word) ? "s" : ""}`;
 
-async function loadItem(id) {
-  const res = await fetch(`https://archive.org/metadata/${encodeURIComponent(id)}`);
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
-  if (!Array.isArray(data.files)) throw new Error("item not found");
-  return data.files
-    .filter((f) => f.source === "original" && !SYSTEM.test(f.name))
-    .map((f) => {
-      const parts = f.name.split("/");
-      const name = parts.pop();
-      return {
-        name,
-        folder: parts.join(" / "),
-        size: size(f.size),
-        url: `https://archive.org/download/${encodeURIComponent(id)}/${f.name.split("/").map(encodeURIComponent).join("/")}`,
-      };
-    });
-}
+// ---------- Data ----------
 
 function loadOnce(key, start) {
   if (!cache.has(key)) {
@@ -42,68 +51,66 @@ function loadOnce(key, start) {
   return cache.get(key);
 }
 
-const loadCatalog = (url) => loadOnce(url, async () => {
+const loadJson = (url) => loadOnce(url, async () => {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
 });
 
+function split(path) {
+  const parts = path.split("/");
+  return [parts.pop(), parts];
+}
+
+async function loadItem(id) {
+  const data = await loadJson(`https://archive.org/metadata/${encodeURIComponent(id)}`);
+  if (!Array.isArray(data.files)) throw new Error("item not found");
+  return data.files.filter((f) => f.source === "original" && !SYSTEM.test(f.name)).map((f) => {
+    const [name, parts] = split(f.name);
+    return { name, folder: parts.join(" / "), size: size(f.size),
+      url: `https://archive.org/download/${encodeURIComponent(id)}/${f.name.split("/").map(encodeURIComponent).join("/")}` };
+  });
+}
+
 // One folder of a zip hosted on Internet Archive.
 async function loadZip({ catalog, folder, skip = [] }) {
-  const { base, files } = await loadCatalog(catalog);
-  return files
-    .filter((f) => f.path.startsWith(`${folder}/`) && !skip.some((s) => f.path.includes(s)))
-    .map((f) => {
-      const parts = f.path.slice(folder.length + 1).split("/");
-      const name = parts.pop();
-      return {
-        name,
-        folder: parts.map((p) => p.replace(/^\++/, "")).join(" / "),
-        size: size(f.size),
-        text: f.text,
-        url: base + encodeURIComponent(f.path),
-      };
-    });
+  const { base, files } = await loadJson(catalog);
+  return files.filter((f) => f.path.startsWith(`${folder}/`) && !skip.some((s) => f.path.includes(s))).map((f) => {
+    const [name, parts] = split(f.path.slice(folder.length + 1));
+    return { name, folder: parts.map((p) => p.replace(/^\++/, "")).join(" / "), size: size(f.size), text: f.text, url: base + encodeURIComponent(f.path) };
+  });
 }
 
 // A file stored in this repository: files/<section>/<folder>/<name>
 function localFile({ path, size: bytes }) {
-  const parts = path.split("/");
-  const name = parts.pop();
-  return {
-    name,
-    folder: parts.slice(2).join(" / "),
-    size: size(bytes),
-    url: path.split("/").map(encodeURIComponent).join("/"),
-  };
+  const [name, parts] = split(path);
+  return { name, folder: parts.slice(2).join(" / "), size: size(bytes), url: path.split("/").map(encodeURIComponent).join("/") };
 }
 
-const load = (id) => loadOnce(id, () => loadItem(id));
-
-function el(tag, props, ...children) {
-  const node = Object.assign(document.createElement(tag), props);
-  node.append(...children);
-  return node;
-}
-
-const KINDS = [
-  ["cours", "Supports de cours"],
-  ["examen", "Examens"],
-  ["cadre", "Cadres de référence"],
-  ["note", "Conseils et liens"],
-];
-const SESSIONS = { N: "Normale", R: "Rattrapage" };
-
-const plain = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-
-function describe(f) {
+function describe(f, bySchool) {
   const place = BAC_ORGANIZE.organize(f);
-  place.school = f.school || BAC_ORGANIZE.school(f);
   if (place.kind === "note" && place.module) place.kind = "cours";
-  const kind = KINDS.find(([k]) => k === place.kind)[1];
-  const words = [f.name, f.folder, kind, place.module, place.title, place.school, f.text, SESSIONS[place.session]];
-  return { ...f, ...place, words: plain(words.filter(Boolean).join(" ")) };
+  const school = f.school || BAC_ORGANIZE.school(f);
+  const group = bySchool ? school : place.module || ADVICE;
+  const words = [f.name, f.folder, KINDS.find(([k]) => k === place.kind)[1], place.module, place.title, bySchool && school, f.text, SESSIONS[place.session]];
+  return { ...f, ...place, group, words: plain(words.filter(Boolean).join(" ")) };
 }
+
+// All files of a section, sorted, and the names of the sources that failed.
+async function loadSection(section) {
+  const { items = [], files = [], zips = [], notes = [], bySchool } = window.BAC_SECTIONS?.[section] ?? {};
+  const results = await Promise.allSettled([...items.map(loadItem), ...zips.map(loadZip)]);
+  const list = [
+    ...files.map(localFile),
+    ...notes.map(({ title, text, school }) => ({ name: `${title}.txt`, folder: "", text, school })),
+    ...results.flatMap((r) => (r.status === "fulfilled" ? r.value : [])),
+  ].map((f) => describe(f, bySchool));
+  const cmp = new Intl.Collator("fr", { numeric: true }).compare;
+  list.sort((a, b) => a.order - b.order || cmp(a.name, b.name));
+  return { list, failed: [...items, ...zips.map((z) => z.folder)].filter((_, i) => results[i].status === "rejected") };
+}
+
+const loadPolys = () => loadJson("data/polys.json").catch(() => []);
 
 // Every word must match. Single letters, such as N or R, must be a whole word.
 function matcher(query) {
@@ -114,127 +121,189 @@ function matcher(query) {
   };
 }
 
-const link = (f) => el("a", { href: f.url, target: "_blank", rel: "noopener", dir: "auto", title: `${f.name} (${f.size})`, textContent: f.title });
+// ---------- Pieces ----------
 
-// A text note, shown on the page with its web addresses as links.
-function note(f) {
-  const parts = f.text.split(/(https?:\/\/\S+)/);
-  return el("li", {}, el("strong", { textContent: f.title }),
-    el("p", { className: "note" }, ...parts.map((p, i) => (i % 2
-      ? el("a", { href: p, target: "_blank", rel: "noopener", textContent: p }) : p))));
+const outside = { target: "_blank", rel: "noopener" };
+const grid = (cards, cls = "") => el("div", { className: `grid ${cls}` }, ...cards);
+
+function card({ href, icon, title, text, chips = [] }) {
+  return el("a", { className: "card", href },
+    el("span", { className: "icon", ariaHidden: "true", textContent: icon }),
+    el("span", { className: "body" }, el("strong", { textContent: title }), text ? el("span", { className: "text", textContent: text }) : null,
+      chips.length ? el("span", { className: "chips" }, ...chips.map((c) => el("span", { className: c.strong ? "chip strong" : "chip", textContent: c.label }))) : null));
 }
 
-function row(f) {
-  if (f.text) return note(f);
-  const li = el("li", {}, el("div", { className: "row" }, link(f), el("span", { className: "size", textContent: f.size })));
+function polyCard(p) {
+  return el("article", { className: "poly" },
+    el("div", { className: "poly-head" }, el("span", { className: "icon", ariaHidden: "true", textContent: "🖨️" }),
+      el("div", {}, el("h3", { textContent: `Poly d'examens : ${p.name}` }),
+        el("p", { className: "text", textContent: `${p.sessions} sujets, de ${p.from} à ${p.to}, ${p.option}. Un seul PDF à imprimer, utilisable sans connexion.` }))),
+    el("div", { className: "grid two" }, ...p.versions.map((v) => el("div", { className: "version" },
+      el("strong", { textContent: v.name }), el("span", { className: "text", textContent: `${v.pages} pages · ${size(v.size)}` }),
+      el("p", { className: "text", textContent: VERSIONS[v.name] || "" }),
+      el("div", { className: "actions" },
+        el("a", { className: "button main", href: v.file, ...outside, textContent: "Ouvrir", ariaLabel: `Ouvrir le poly ${p.name}, ${v.name}` }),
+        el("a", { className: "button", href: v.file, download: "", textContent: "Télécharger", ariaLabel: `Télécharger le poly ${p.name}, ${v.name}` }))))));
+}
+
+// A text note, shown on the page with its web addresses as links.
+function noteCard(f) {
+  const parts = f.text.split(/(https?:\/\/\S+)/);
+  return el("div", { className: "file" }, el("strong", { textContent: f.title }),
+    el("p", { className: "note" }, ...parts.map((p, i) => (i % 2 ? el("a", { href: p, ...outside, textContent: p }) : p))));
+}
+
+function fileCard(f) {
+  if (f.text) return noteCard(f);
   if (AUDIO.test(f.name)) {
     const audio = el("audio", { controls: true, preload: "none", src: f.url });
     audio.setAttribute("aria-label", f.title);
-    li.append(audio);
+    return el("div", { className: "file" }, el("a", { href: f.url, ...outside, dir: "auto", textContent: f.title }), el("span", { className: "text", textContent: f.size }), audio);
   }
-  return li;
+  return el("a", { className: "file", href: f.url, ...outside, title: f.name },
+    el("span", { className: "name", dir: "auto", textContent: f.title }), el("span", { className: "text", textContent: [f.name.split(".").pop().toUpperCase(), f.size].filter(Boolean).join(" · ") }));
 }
 
-// Exams of one module: a line per year, a column per session.
-function examTable(files) {
-  const sessions = files.some((f) => f.session) ? ["N", "R"] : [""];
+// One card per year, a line per session.
+function yearCards(files) {
   const years = [...new Set(files.map((f) => f.year))].sort((a, b) => b - a);
-  const head = el("tr", {}, ...["Année", ...sessions.map((s) => SESSIONS[s] || "Épreuve")]
-    .map((t) => el("th", { scope: "col", textContent: t })));
-  const lines = years.map((y) => el("tr", {}, el("th", { scope: "row", textContent: y }),
-    ...sessions.map((s) => {
-      const cell = files.filter((f) => f.year === y && f.session === s).sort((a, b) => a.order - b.order);
-      return el("td", {}, ...(cell.length ? cell.map(link) : ["–"]));
-    })));
-  return el("table", {}, el("thead", {}, head), el("tbody", {}, ...lines));
+  return grid(years.map((y) => {
+    const ofYear = files.filter((f) => f.year === y);
+    const lines = ["N", "R", ""].flatMap((s) => {
+      const cell = ofYear.filter((f) => f.session === s).sort((a, b) => a.order - b.order);
+      return cell.length ? [el("div", { className: "session" }, s ? el("span", { className: "text", textContent: SESSIONS[s] }) : null,
+        el("div", { className: "pills" }, ...cell.map((f) => el("a", { className: "pill", href: f.url, ...outside, title: `${f.name} (${f.size})`, textContent: f.title }))))] : [];
+    });
+    return el("article", { className: "year" }, el("h4", { textContent: y }), ...lines);
+  }), "years");
 }
 
-function moduleBlock(module, files, open) {
-  const loose = files.filter((f) => !f.year);
+function kindSection([kind, heading], list) {
+  const files = list.filter((f) => f.kind === kind);
+  if (!files.length) return null;
   const dated = files.filter((f) => f.year);
-  const box = el("details", { open }, el("summary", { textContent: `${module} (${files.length})` }));
-  if (loose.length) box.append(el("ul", {}, ...loose.map(row)));
-  if (dated.length) box.append(examTable(dated));
-  return box;
+  const loose = files.filter((f) => !f.year);
+  return el("section", { id: `k-${kind}` }, el("h2", {}, heading, el("span", { className: "count", textContent: files.length })),
+    loose.length ? grid(loose.map(fileCard), "files") : null, dated.length ? yearCards(dated) : null);
 }
 
-const byRank = (names) => (a, b) => names.indexOf(a) - names.indexOf(b);
-const unique = (list, key) => [...new Set(list.map((f) => f[key]))];
+// ---------- Pages ----------
 
-// Headings for lessons, exams and so on, each with its modules.
-function kindBlocks(list, tag, open) {
-  return KINDS.flatMap(([kind, heading]) => {
-    const files = list.filter((f) => f.kind === kind);
-    if (!files.length) return [];
-    const title = el(tag, { textContent: heading });
-    if (kind === "note") return [title, el("ul", {}, ...files.map(row))];
-    const modules = unique(files, "module").sort(byRank(BAC_ORGANIZE.MODULES));
-    return [title, ...modules.map((m) => moduleBlock(m, files.filter((f) => f.module === m), open || modules.length === 1))];
+const groupOrder = (bySchool) => (bySchool ? BAC_ORGANIZE.SCHOOLS : [...BAC_ORGANIZE.MODULES, ADVICE]);
+
+function groupCards(section, list, polys) {
+  const bySchool = Boolean(window.BAC_SECTIONS[section].bySchool);
+  const order = groupOrder(bySchool);
+  const groups = [...new Set(list.map((f) => f.group))].sort((a, b) => order.indexOf(a) - order.indexOf(b));
+  return grid(groups.map((g) => {
+    const files = list.filter((f) => f.group === g);
+    const count = (k) => files.filter((f) => f.kind === k).length;
+    const chips = [
+      polys.some((p) => p.module === g) && { label: "Poly PDF", strong: true },
+      count("cadre") && { label: "Cadre" },
+      count("examen") && { label: say(count("examen"), "examen") },
+      count("cours") && { label: `${count("cours")} cours` },
+      count("note") && g !== ADVICE && { label: say(count("note"), "lien") },
+    ].filter(Boolean);
+    return card({ href: `#${section}/${slug(g)}`, icon: ICONS[g] || (bySchool ? "🏫" : "📁"), title: g, chips });
+  }));
+}
+
+function searchResults(list, query) {
+  const found = list.filter(matcher(query));
+  $("status").textContent = found.length ? say(found.length, "résultat") : "Aucun fichier ne correspond.";
+  const order = groupOrder(Boolean(window.BAC_SECTIONS[route.section].bySchool));
+  const groups = [...new Set(found.map((f) => f.group))].sort((a, b) => order.indexOf(a) - order.indexOf(b));
+  return groups.map((g) => {
+    const files = found.filter((f) => f.group === g);
+    const titled = files.map((f) => (f.year ? { ...f, title: [f.title, SESSIONS[f.session], f.year].filter(Boolean).join(" · ") } : f));
+    return el("section", {}, el("h2", {}, g, el("span", { className: "count", textContent: files.length })), grid(titled.map(fileCard), "files"));
   });
 }
 
-function schoolBlocks(list, open) {
-  return unique(list, "school").sort(byRank(BAC_ORGANIZE.SCHOOLS)).map((s) => {
-    const files = list.filter((f) => f.school === s);
-    return el("details", { className: "school", open }, el("summary", { textContent: `${s} (${files.length})` }),
-      el("div", {}, ...kindBlocks(files, "h4", open)));
-  });
-}
-
-function count(list) {
-  const notes = list.filter((f) => f.text).length;
-  const say = (n, word) => (n ? [`${n} ${word}${n > 1 ? "s" : ""}`] : []);
-  return [...say(list.length - notes, "fichier"), ...say(notes, "note")].join(" et ");
-}
-
-function draw() {
-  const q = $("search").value.trim();
-  const list = shown.filter(matcher(q));
-  const bySchool = Boolean(window.BAC_SECTIONS?.[current]?.bySchool);
-  $("files").replaceChildren(...(bySchool ? schoolBlocks : (l, o) => kindBlocks(l, "h3", o))(list, Boolean(q)));
-  return list;
-}
-
-async function show() {
-  const hash = decodeURIComponent(location.hash.slice(1));
-  const section = Object.hasOwn(TITLES, hash) ? hash : "1bac";
-  if (section === current) return;
-  current = section;
-  shown = [];
+function head({ title, lead = "", crumbs = [], search = false }) {
+  document.title = title === "Bac Maroc" ? "Bac Maroc : examens, cadres de référence et cours" : `${title} · Bac Maroc`;
+  $("title").textContent = title;
+  $("lead").textContent = lead;
+  $("status").textContent = "";
   $("search").value = "";
-  $("search-box").hidden = true;
-  $("files").replaceChildren();
-  $("title").textContent = TITLES[section];
-  for (const a of document.querySelectorAll("nav a")) {
-    if (a.dataset.section === section) a.setAttribute("aria-current", "page");
-    else a.removeAttribute("aria-current");
-  }
-  const { items = [], files = [], zips = [], notes = [], hint = "" } = window.BAC_SECTIONS?.[section] ?? {};
-  $("hint").textContent = hint;
-  if (!items.length && !files.length && !zips.length && !notes.length) {
-    $("status").textContent = "Les fichiers de cette section arrivent bientôt.";
+  $("search-box").hidden = !search;
+  $("crumbs").replaceChildren(...crumbs.flatMap(([text, href], i) => [...(i ? [el("span", { ariaHidden: "true", textContent: "›" })] : []), el("a", { href, textContent: text })]));
+  $("view").replaceChildren();
+}
+
+async function home() {
+  head({ title: "Bac Maroc", lead: "Choisissez votre filière, puis votre matière." });
+  const polys = await loadPolys();
+  if (route.section) return;
+  $("view").replaceChildren(
+    grid(Object.entries(SECTIONS).map(([id, s]) => card({ href: `#${id}`, icon: s.icon, title: s.title, text: s.about })), "two"),
+    ...(polys.length ? [el("h2", { textContent: "À imprimer" }), grid([card({ href: "#polys", icon: "🖨️", title: "Polys d'examens",
+      text: "Tous les examens nationaux d'une matière dans un seul PDF, avec sommaire cliquable et guide de l'épreuve.", chips: polys.map((p) => ({ label: `${p.name} ${p.label}`, strong: true })) })], "one")] : []));
+}
+
+async function polysPage() {
+  head({ title: "Polys d'examens", lead: "Un PDF par matière, à imprimer ou à garder sur son téléphone.", crumbs: [["Accueil", "#"]] });
+  const polys = await loadPolys();
+  if (route.section !== "polys") return;
+  $("view").replaceChildren(...polys.map(polyCard), el("p", { className: "text", textContent: "D'autres matières arrivent bientôt." }));
+}
+
+async function sectionPage(mine) {
+  const { section, group } = mine;
+  const s = SECTIONS[section];
+  const crumbs = [["Accueil", "#"], ...(group ? [[s.title, `#${section}`]] : [])];
+  head({ title: s.title, lead: group ? "" : window.BAC_SECTIONS[section].bySchool ? "Choisissez une école." : "Choisissez une matière.", crumbs });
+  $("status").textContent = "Chargement…";
+  const [{ list, failed }, allPolys] = await Promise.all([loadSection(section), loadPolys()]);
+  if (route !== mine) return; // the visitor moved on meanwhile
+  const polys = allPolys.filter((p) => p.section === section);
+  const trouble = failed.length ? `Impossible de charger : ${failed.join(", ")}. Réessayez plus tard.` : "";
+  if (!group) {
+    shown = list;
+    $("search-box").hidden = !list.length;
+    $("view").replaceChildren(groupCards(section, list, polys));
+    $("status").textContent = trouble;
     return;
   }
-  $("status").textContent = "Chargement…";
-  const results = await Promise.allSettled([...items.map(load), ...zips.map(loadZip)]);
-  if (section !== current) return; // the visitor switched section meanwhile
-  const failed = [...items, ...zips.map((z) => z.folder)].filter((_, i) => results[i].status === "rejected");
-  shown = [
-    ...files.map(localFile),
-    ...notes.map(({ title, text, school }) => ({ name: `${title}.txt`, folder: "", text, school })),
-    ...results.flatMap((r) => (r.status === "fulfilled" ? r.value : [])),
-  ].map(describe);
-  const cmp = new Intl.Collator("fr", { numeric: true }).compare;
-  shown.sort((a, b) => a.order - b.order || cmp(a.name, b.name));
-  $("search-box").hidden = !shown.length;
-  draw();
-  $("status").textContent = failed.length
-    ? `Impossible de charger : ${failed.join(", ")}. Réessayez plus tard.`
-    : count(shown);
+  const files = list.filter((f) => slug(f.group) === group);
+  if (!files.length) { location.replace(`#${section}`); return; }
+  const name = files[0].group;
+  const mineToo = polys.filter((p) => p.module === name);
+  head({ title: name, lead: s.title, crumbs });
+  $("status").textContent = trouble;
+  const parts = [
+    mineToo.length ? el("section", { id: "k-poly" }, ...mineToo.map(polyCard)) : null,
+    ...KINDS.map((k) => kindSection(k, files)),
+  ].filter(Boolean);
+  const jumps = parts.length > 1 ? [el("div", { className: "jumps" }, ...parts.map((p) => el("button", {
+    type: "button", className: "chip", textContent: p.id === "k-poly" ? "Poly PDF" : p.querySelector("h2").firstChild.textContent,
+    onclick: () => p.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }) })))] : [];
+  $("view").replaceChildren(...jumps, ...parts);
 }
 
-$("search").addEventListener("input", () => {
-  $("status").textContent = count(draw()) || "Aucun fichier ne correspond.";
+function show() {
+  const first = !route;
+  const [section = "", group = ""] = decodeURIComponent(location.hash.slice(1)).split("/");
+  route = { section: Object.hasOwn(SECTIONS, section) || section === "polys" ? section : "", group };
+  for (const a of $("nav").children) {
+    if (a.hash === `#${route.section}`) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  }
+  if (!first) { scrollTo(0, 0); $("title").focus({ preventScroll: true }); }
+  if (!route.section) home();
+  else if (route.section === "polys") polysPage();
+  else sectionPage(route);
+}
+
+$("nav").append(...Object.entries(SECTIONS).map(([id, s]) => el("a", { href: `#${id}`, textContent: s.short })), el("a", { href: "#polys", textContent: "Polys" }));
+$("search").addEventListener("input", async () => {
+  const q = $("search").value.trim();
+  const mine = route;
+  const polys = (await loadPolys()).filter((p) => p.section === mine.section);
+  if (route !== mine || q !== $("search").value.trim()) return;
+  if (q) $("view").replaceChildren(...searchResults(shown, q));
+  else { $("status").textContent = ""; $("view").replaceChildren(groupCards(mine.section, shown, polys)); }
 });
 addEventListener("hashchange", show);
 show();

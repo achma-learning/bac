@@ -1,0 +1,71 @@
+# Bac Maroc — AI Context File
+_Last synced: 2026-12-30 @ 86bc7fc_
+
+## 1. What This Is (Plain English)
+- **In one sentence:** a free website where Moroccan high-school students find past exams, official programmes and lessons, sorted by stream and subject.
+- **Why it exists:** these files are scattered over many sites, often mislabelled or unreadable. Here they are checked, sorted and, for exams, bundled into one PDF per subject that works offline.
+- **Who uses it:** the public. The site is at https://achma-learning.github.io/bac/, so a wrong year or a wrong stream misleads a real student.
+- **Vibe:** small personal project with no build step, growing toward "help students get the highest grade", not just "a list of files".
+
+**Words you will meet:** *2bac* = final year · *SM* = sciences maths (A and B) · *SP* = sciences physiques · *BIOF* = taught in French · *normale / rattrapage* (N / R) = main and retake sessions · *cadre de référence* = the official exam programme with the weight of each chapter · *éléments de réponse* = the official answer key · *poly* = our printable exam book.
+
+## 2. How To Run It
+- **Setup once:** nothing to install for the website.
+- **Run dev:** `python3 -m http.server`, then open http://localhost:8000. Opening `index.html` directly does not work, because the page fetches JSON files.
+- **Build a poly:** `python3 tools/poly/build.py maths-sm.json /tmp/poly-cache` (needs the tools listed in §3). It writes `poly/…pdf` and `data/polys.json`.
+- **Deploy:** GitHub Pages serves the site; there is no workflow in the repo. The live site shows what is on `main`. _Pages settings themselves: not yet figured out (no access)._
+- **Required env vars:** none.
+
+## 3. Tech Stack
+- **Website:** plain HTML, CSS and browser JavaScript. No framework, no dependencies, no package manager.
+- **Poly builder:** Python 3 with `pypdf`, `Pillow`, `reportlab`, `qrcode`; Node with Playwright (Chromium) to print HTML; the Inter font. No version is pinned. Last built with Python 3.13, Node 22, pypdf 6.21, reportlab 5.1.
+- **What kind of project:** static website plus an offline PDF generator.
+- **External services:** Internet Archive (hosts the zip `supports-lycee-maroc-2023`; the site links to files inside it). AlloSchool and MonBac are linked for teachers' corrigés.
+
+## 4. Code Map (The Important Files Only)
+- `index.html` — **open this first.** Empty shell; it loads the three scripts below in order.
+- `config.js` — the content: which files, zips and notes belong to each section. Most content changes happen only here.
+- `organize.js` — decides where each file goes (kind, subject, title, year, session) from its **name**. Order in `KNOWN` is the order on the page.
+- `app.js` — pages and cards. The address picks the page: `#`, `#2bac-sm`, `#2bac-sm/maths`, `#polys`.
+- `style.css` — one stylesheet, light and dark.
+- `cadre.html` — stable addresses for printed QR codes, such as `cadre.html?maths-sm`.
+- `data/supports-lycee-maroc-2023.json` — index of the archive.org zip, made by `tools/build_catalog.py`.
+- `data/polys.json` — the poly cards. Written by the builder; don't edit by hand.
+- `files/2bac/Cadres de référence 2025/` — official 2025 programmes, SM and SP, BIOF and Arabic.
+- `tools/poly/maths-sm.json` — everything specific to one subject: guide text, sessions, sources, page of each exercise.
+- `tools/poly/build.py`, `poly.css`, `render.js` — turn that JSON into two PDFs.
+
+## 5. Rules For Editing This Code
+- Keep the website dependency-free and build-free.
+- Text shown to students is in French. File names, code and docs are in English, except official titles.
+- Name files by the existing patterns, or `organize.js` will misplace them: `(PC) 2022 N c.pdf`, `Cadre 2025 - Maths - SM - BIOF.pdf`.
+- A new file in the repo also needs its line in `config.js`, with its real size.
+- **Open every document before publishing it.** Check stream, year, session, page order and readable symbols. Web titles are often wrong.
+- Include documents of the ministry (papers, official keys). Link to corrigés written by teachers; don't copy them.
+- In a poly JSON, the points of a session must add up to 20 (23.5 in 2020, where one exercise is a choice).
+- Wait 10 seconds between AlloSchool requests (its robots.txt); `build.py` already does.
+
+## 6. Fragile Bits & Landmines
+- **Printed QR codes point to `cadre.html?<key>`.** Never rename that page or its keys. For a new edition, change only the paths inside it.
+- **The poly has fixed page numbers.** Page counts are computed before rendering, and `render.js` stops the build if a page overflows. Fix the content or the CSS; don't remove the check.
+- **Symbols misprinted at the source:** several official files show `Î` for ∈ or `□` for ℝ. It is in the documents, not in our code. A `legend` on the session explains it. The wrong symbols differ from copy to copy, so look before reusing a legend.
+- **Page lists such as `[[1,null],[3,"L"]…]`** in a session repair scans that hold two pages per sheet or are out of order (rattrapage 2026).
+- **vmaths.fr's "SMratt 2025" is really the normale.** Don't use it.
+- **Archive `Maths nationnal 2008-2021.pdf` is not official:** a teacher retyped and reworded the papers, and it stops at 2020.
+- **`.nojekyll`** is empty on purpose; keep it.
+- **`skip` in `config.js`** hides zip files that are already stored in the repo.
+
+## 7. Current State
+- **Last shipped (on branch `claude/fervent-bohr-qghxrp`, PR #9, not merged):** 2025 cadres for SM and SP, the 2bac-sp section, the new card-based site, the poly builder, and the Maths SM poly: 33 sessions from 2010 to 2026, with the official answer key for 24 of them.
+- **Working on now:** nothing in progress; PR #9 waits for review and merge.
+- **Next up:** see `TRAJECTORY.md`.
+- **Other open work:** PR #8 (calculator link) edits `config.js` too and overlaps with a note already on `main`.
+
+## 8. Update Protocol (Verbatim)
+> **For the AI Assistant:** When asked to "Update CONTEXT.md":
+> 1. Re-run Phase 0 — check for new or changed `CLAUDE.md` / `AGENTS.md` / `GEMINI.md` / `.github/` files, merge what's new, and re-run Phase 3 so each of them still points to `CONTEXT.md`.
+> 2. Re-scan the tree, manifests, and `.github/workflows/` for drift.
+> 3. Read our recent conversation for new decisions, fragile bits discovered, or shifted goals.
+> 4. Refresh the `_Last synced_` line with today's date and current commit SHA.
+> 5. Rewrite — do not append. One clean source of truth. Preserve still-true content, revise the rest.
+> 6. Keep §1 and §2 in plain English. Keep the file under ~200 lines.

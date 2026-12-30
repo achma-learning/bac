@@ -3,7 +3,7 @@
 // and for exams the year and session. school() gives the school of a concours file. Unknown files are guessed from their name and folder.
 (() => {
   const PC = "Physique-Chimie", EI = "Éducation islamique", ALL = "Tous les modules", OTHER = "Autres";
-  const MODULES = ["Maths", PC, "SVT", "Anglais", "Français", "Arabe", "Histoire-Géographie", "Philosophie", EI, ALL, "Autres filières", OTHER];
+  const MODULES = ["Maths", PC, "SVT", "Sciences de l'ingénieur", "Anglais", "Français", "Arabe", "Histoire-Géographie", "Philosophie", EI, ALL, "Autres filières", OTHER];
 
   // [name pattern, kind, module, title]. Order here is the order on the page.
   const KNOWN = [
@@ -42,9 +42,9 @@
     [/^astuces-concours/i, "cours", "Maths", "Astuces pour les concours (Pr Atmani)"],
     [/^Livre_Astuces/i, "cours", "Maths", "Livre d'astuces pour les concours 2023"],
     // Exam collections
-    [/^Maths nationnal/i, "examen", "Maths", "Sujets 2008-2020 (N + R)"],
-    [/^math natio 2015/i, "examen", "Maths", "Sujets 2015-2020 (N + R)"],
-    [/^correctione exam maths/i, "examen", "Maths", "Corrigés des examens depuis 2015"],
+    [/^Maths nationnal/i, "examen", "Maths", "Sujets 2008-2020 (N + R), réécrits par Pr El Fatihi"],
+    [/^math natio 2015/i, "examen", "Maths", "Sujets 2015-2020 (N + R), réécrits par Pr El Fatihi"],
+    [/^correctione exam maths/i, "examen", "Maths", "Corrigés des examens depuis 2015 (Pr El Fatihi)"],
     [/^Examens 2 Bac MATHS/i, "examen", "Maths", "Livre d'examens : nationaux, blancs et corrigés (Pr El Fatihi)"],
     [/^كتاب الامتحانات/, "examen", "Maths", "Livre d'examens (Pr El Fatihi), deuxième exemplaire"],
     [/^PC nationaux/i, "examen", PC, "Tous les sujets 2008-2021 (N + R)"],
@@ -143,6 +143,13 @@
     m = /^ENSAM (\d{4}) - (?:epreuve )?(maths|pc)(.*)\.pdf$/i.exec(name);
     if (m) return { kind: "examen", module: guess(m[2]), year: Number(m[1]), session: "", title: `Sujet Ensam${details(m[3])}`, order: 0 };
 
+    // Cadres de référence, like "Cadre 2025 - Maths - SM - BIOF.pdf". BIOF comes first.
+    m = /^Cadre (\d{4}) - (.+?) - (.+?)(?: - (BIOF|arabe))?\.pdf$/i.exec(name);
+    if (m) {
+      const option = { BIOF: "option française (BIOF)", arabe: "option arabe" }[m[4]];
+      return { kind: "cadre", module: MODULES.includes(m[2]) ? m[2] : guess(m[2]) || OTHER, order: m[4] === "arabe" ? 1 : 0,
+        title: `Cadre de référence ${m[1]}, ${m[3]}${option ? `, ${option}` : ""}` };
+    }
     // Recitations, like "12 - sourat yussuf part 1 [1-21].m4a"
     m = /^\d+ - sourat (\S+) (?:full|part (\d+)) \[(\d+)-(\d+)\]/i.exec(name);
     if (m) {

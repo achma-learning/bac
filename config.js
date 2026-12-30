@@ -27,10 +27,31 @@ window.BAC_SECTIONS = {
     zips: [{ catalog: "data/supports-lycee-maroc-2023.json", folder: "Supports lycée/Support 2BAC SM", skip: ["سورة يس"] }],
     files: [
       { path: "files/2bac-sm/Education islamique/36 - sourat yassine full [1-83].mp3", size: 2604476 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Maths - SM - BIOF.pdf", size: 700368 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Maths - SM - arabe.pdf", size: 579488 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Physique-Chimie - SM - BIOF.pdf", size: 3741769 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Physique-Chimie - SM - arabe.pdf", size: 2977391 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - SVT - SM A - BIOF.pdf", size: 1138421 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - SVT - SM A - arabe.pdf", size: 1030599 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Sciences de l'ingénieur - SM B - arabe.pdf", size: 426308 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Philosophie - toutes filières.pdf", size: 745045 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Anglais - toutes filières.pdf", size: 1213975 },
     ],
-    hint: "N = session normale, R = session de rattrapage.",
     notes: [
       { school: "Outils", title: "Emulateur Casio FX-991ES", text: "Téléchargement principal: https://github.com/kishyassin/casio-fx-991es-emulator/archive/refs/heads/main.zip\nBackup: https://archive.org/download/fx_ES_PLUS_Emulator_Subscription_for_fx_991ES_PLUS_C_2nd_edition_Ver.5.00_a/casio-fx-991es-emulator-main.zip\nkey = 00000000000000000000000000000000" },
+    ],
+  },
+  "2bac-sp": {
+    items: [],
+    files: [
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Maths - Sciences expérimentales - BIOF.pdf", size: 574001 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Maths - Sciences expérimentales - arabe.pdf", size: 492752 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Physique-Chimie - SP - BIOF.pdf", size: 3654746 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Physique-Chimie - SP - arabe.pdf", size: 3022470 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - SVT - SP - BIOF.pdf", size: 2538007 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - SVT - SP - arabe.pdf", size: 1716155 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Philosophie - toutes filières.pdf", size: 745045 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Anglais - toutes filières.pdf", size: 1213975 },
     ],
   },
   "concours": {

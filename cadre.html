@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadre de référence</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Cadres de référence</h1>
+<p id="text">Choisissez une matière.</p>
+<ul id="list" class="plain"></ul>
+<p><a href="index.html">Retour au site</a></p>
+<script>
+// Stable addresses for the QR codes printed in the polys: cadre.html?maths-sm opens the BIOF
+// version, cadre.html?maths-sm-ar the Arabic one. For a new edition, change only the paths here.
+const DIR = "files/2bac/Cadres de référence 2025/Cadre 2025 - ";
+const CADRES = {
+  "maths-sm": "Maths - SM - BIOF", "maths-sm-ar": "Maths - SM - arabe",
+  "pc-sm": "Physique-Chimie - SM - BIOF", "pc-sm-ar": "Physique-Chimie - SM - arabe",
+  "svt-sm": "SVT - SM A - BIOF", "svt-sm-ar": "SVT - SM A - arabe",
+  "si-sm": "Sciences de l'ingénieur - SM B - arabe",
+  "maths-sx": "Maths - Sciences expérimentales - BIOF", "maths-sx-ar": "Maths - Sciences expérimentales - arabe",
+  "pc-sp": "Physique-Chimie - SP - BIOF", "pc-sp-ar": "Physique-Chimie - SP - arabe",
+  "svt-sp": "SVT - SP - BIOF", "svt-sp-ar": "SVT - SP - arabe",
+  "anglais": "Anglais - toutes filières", "philo": "Philosophie - toutes filières",
+};
+const address = (key) => `${DIR}${CADRES[key]}.pdf`.split("/").map(encodeURIComponent).join("/");
+const wanted = location.search.slice(1).split("&")[0];
+if (Object.hasOwn(CADRES, wanted)) location.replace(address(wanted));
+for (const key of Object.keys(CADRES)) {
+  const a = Object.assign(document.createElement("a"), { href: address(key), textContent: CADRES[key], className: "file" });
+  const li = document.createElement("li");
+  li.append(a);
+  document.getElementById("list").append(li);
+}
+</script>
+</body>
+</html>

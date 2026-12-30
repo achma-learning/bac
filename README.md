@@ -1,38 +1,90 @@
-# bac
+# Bac Maroc
 
-Static website with three sections:
+> Past exams, official programmes and lessons for the Moroccan bac, sorted by stream and subject, with exam books you can print or keep on your phone.
 
-- **1bac** (1re année du bac)
-- **2bac-sm** (2e année du bac, sciences maths)
-- **concours** (sorted by school)
+**Quick start:** 1. Open [achma-learning.github.io/bac](https://achma-learning.github.io/bac/) · 2. Pick your stream, then your subject · 3. Open or download the PDF you need.
 
-## Add data
+![The subjects of 2bac sciences maths, shown as cards](./docs/preview.png)
 
-1. Upload the files to an [Internet Archive](https://archive.org) item.
-2. Put the item's identifier in `config.js`, under the right section:
+## What it is
+
+A free website for students of the 1re and 2e année du bac, mostly in sciences. Each subject has one page with its official programme (*cadre de référence*), its national exams and its lessons. Entrance exams (*concours*) are sorted by school.
+
+What makes it different is the **poly**: every national exam of a subject in one PDF that works offline. You get:
+
+- a clickable table of contents, and a button back to it on every page
+- a one-page guide: time, points per chapter, what keeps coming back
+- the exercises sorted by chapter, with their page numbers
+- two versions: papers only, to train like on exam day, or papers with the official answers
+
+The first poly is Maths for sciences maths (BIOF). The site itself is in French, with some files in Arabic and English.
+
+## Install & run
+
+You don't need to install anything to use the site. To run your own copy:
+
+```bash
+git clone https://github.com/achma-learning/bac.git
+cd bac
+python3 -m http.server
+```
+
+Then open http://localhost:8000. It is plain HTML, CSS and JavaScript, with no build step and no dependencies.
+
+## Usage
+
+Say you are in 2bac sciences maths and you want to revise complex numbers:
+
+1. Open **2bac SM → Maths**.
+2. In the poly card, open **Sujets**.
+3. Tap **Exercices par domaine**, then an exercise under *Nombres complexes*.
+4. Tap **Sommaire** at the top of any page to go back.
+
+Looking for one file? The search box of each stream takes several words, such as `svt 2021`.
+
+## Add a file
+
+1. Put a small file in `files/<section>/<folder>/`, or a big one in an [Internet Archive](https://archive.org) item.
+2. Add its line to `config.js`, in the right section. For an Internet Archive item, its identifier is enough:
 
 ```js
 "1bac": { items: ["my-item"] },
 ```
 
-The site reads the file list live, so files added to the item later appear without another change here. Audio files get a player.
+The site finds the subject and the year from the file name, so follow the existing ones: `(PC) 2022 N c.pdf` is the correction (`c`) of the 2022 normal session (`N`) in Physique-Chimie.
 
-Small files can also be stored here, under `files/<section>/<folder>/`, and listed in `config.js` under `files`.
-
-If the item holds a zip, build an index of it from a local copy, then list its folders in `config.js` under `zips`:
+If the files are in a zip on Internet Archive, build an index of it from a local copy, then list its folders under `zips` in `config.js`:
 
 ```bash
 python3 tools/build_catalog.py my-item my-file.zip > data/my-item.json
 ```
 
-## How files are sorted
+## Build a poly
 
-`organize.js` puts each file under lessons, exams or cadres de référence, then by module. Exams named like `(PC) 2022 N c.pdf` (N or R, `c` for a correction) go into the year table on their own. Other files are guessed from their name and folder; add a line to `KNOWN` to choose the module and title.
-
-In **concours**, files are grouped by school first. The school is found in the file name or folder, so `Concours/Medecine/...` goes under Médecine.
-
-## Preview
+The text and sources of a subject are in `tools/poly/<subject>.json`. You need Python 3 with `pypdf`, `Pillow`, `reportlab` and `qrcode`, Node with Playwright, and the Inter font.
 
 ```bash
-python3 -m http.server
+python3 tools/poly/build.py maths-sm.json /tmp/poly-cache
 ```
+
+This writes the two PDFs in `poly/` and their card on the site.
+
+## What's new
+
+**December 2026** — card-based site, 2025 official programmes for sciences maths and sciences physiques, and the first poly. [Full changelog →](./CHANGELOG.md)
+
+## Why I built this
+
+The goal isn't to finish the whole exam. It is to get the highest grade in the time you have: 4, 3 or 2 hours. That starts with having every past paper in one place, then knowing which chapters give the most points.
+
+## About the documents
+
+Exam papers, official answers and programmes come from the Moroccan ministry of education. Corrections written by teachers belong to them, so the polys link to those instead of copying them. This site is not affiliated with the ministry.
+
+Found a mistake or a missing exam? [Open an issue](https://github.com/achma-learning/bac/issues).
+
+## See also
+
+- [`CONTEXT.md`](./CONTEXT.md) — for AI assistants joining the project
+- [`CHANGELOG.md`](./CHANGELOG.md) — what shipped when
+- [`TRAJECTORY.md`](./TRAJECTORY.md) — the final goal and the to-do list
