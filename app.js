@@ -20,6 +20,7 @@ const VERSIONS = {
   "Sujets": "Les sujets officiels seuls, pour s'entraîner comme à l'examen.",
   "Sujets + corrigés": "Chaque sujet est suivi de ses éléments de réponse officiels ou du lien vers un corrigé.",
 };
+const SITE = "https://achma-learning.github.io/bac/"; // also in qr.svg
 const AUDIO = /\.(m4a|mp3|ogg|opus|wav|flac)$/i;
 // Files Internet Archive adds to every item.
 const SYSTEM = /(_(meta|files|reviews)\.xml|_meta\.sqlite|_archive\.torrent|^__ia_thumb\.jpg)$/i;
@@ -113,7 +114,10 @@ async function loadSection(section) {
   return { list, failed: [...items, ...zips.map((z) => z.folder)].filter((_, i) => results[i].status === "rejected") };
 }
 
-const loadPolys = () => loadJson("data/polys.json").catch(() => []);
+const loadPolys = () => loadJson("data/polys.json").then((polys) => {
+  const rank = (p) => BAC_ORGANIZE.MODULES.indexOf(p.module);
+  return [...polys].sort((a, b) => rank(a) - rank(b));
+}).catch(() => []);
 
 // Every word must match. Single letters, such as N or R, must be a whole word.
 function matcher(query) {
@@ -241,11 +245,33 @@ async function home() {
   head({ title: "Bac Maroc", lead: "Choisissez votre filière, puis votre matière." });
   const polys = await loadPolys();
   if (route.section) return;
-  $("view").replaceChildren(
-    grid(Object.entries(SECTIONS).map(([id, s]) => card({ href: `#${id}`, icon: s.icon, title: s.title, text: s.about })), "two"),
-    el("h2", { textContent: "À imprimer ou à garder hors connexion" }),
-    grid([card({ href: "#examens", icon: "🖨️", title: EXAMS,
-      text: "Tous les examens d'une matière dans un seul PDF, avec sommaire cliquable et guide de l'épreuve.", chips: polys.map((p) => ({ label: `${p.name} ${p.label}`, strong: true })) })], "one"));
+  $("view").replaceChildren(el("div", { className: "home" },
+    el("div", {},
+      grid(Object.entries(SECTIONS).map(([id, s]) => card({ href: `#${id}`, icon: s.icon, title: s.title, text: s.about })), "two"),
+      el("h2", { textContent: "À imprimer ou à garder hors connexion" }),
+      grid([card({ href: "#examens", icon: "🖨️", title: EXAMS,
+        text: "Tous les examens d'une matière dans un seul PDF, avec sommaire cliquable et guide de l'épreuve.", chips: polys.map((p) => ({ label: `${p.name} ${p.label}`, strong: true })) })], "one")),
+    sharePanel()));
+}
+
+// The phone's own share menu when there is one, else the address is copied.
+async function share(status) {
+  const data = { title: "Bac Maroc", text: "Examens nationaux, cadres de référence et cours du bac marocain", url: SITE };
+  if (navigator.share) {
+    try { await navigator.share(data); return; } catch (e) { if (e.name === "AbortError") return; }
+  }
+  try {
+    await navigator.clipboard.writeText(SITE);
+    status.textContent = "Lien copié. Collez-le où vous voulez.";
+  } catch { status.textContent = `Copiez ce lien : ${SITE}`; }
+}
+
+function sharePanel() {
+  const status = el("p", { className: "text", role: "status" });
+  return el("aside", { className: "share" }, el("h2", { textContent: "Partager le site" }),
+    el("img", { src: "qr.svg", alt: "QR code qui ouvre le site Bac Maroc", width: 176, height: 176 }),
+    el("p", { className: "text", textContent: "Faites scanner ce code à vos camarades, ou envoyez-leur le lien." }),
+    el("button", { type: "button", className: "button main", textContent: "Partager", onclick: () => share(status) }), status);
 }
 
 async function examsPage() {
