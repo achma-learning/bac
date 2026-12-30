@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecture</title>
+<link rel="stylesheet" href="lib/pdfjs/pdf_viewer.css">
+<link rel="stylesheet" href="lire.css">
+</head>
+<body>
+<header>
+  <a id="back" href="index.html#examens" aria-label="Retour au site">←</a>
+  <button type="button" id="toc">Sommaire</button>
+  <div class="group">
+    <button type="button" id="prev" aria-label="Page précédente">‹</button>
+    <label><span class="sr">Page</span><input id="page" inputmode="numeric" autocomplete="off" value="1"></label><span id="total"></span>
+    <button type="button" id="next" aria-label="Page suivante">›</button>
+  </div>
+  <div class="group">
+    <button type="button" id="out" aria-label="Réduire">−</button>
+    <button type="button" id="in" aria-label="Agrandir">+</button>
+  </div>
+  <a id="save" download>Télécharger</a>
+</header>
+<p id="status" role="status">Ouverture du PDF…</p>
+<div id="container" tabindex="0"><div id="viewer" class="pdfViewer"></div></div>
+<noscript>La lecture en ligne a besoin de JavaScript. Vous pouvez télécharger le PDF depuis le site.</noscript>
+<script type="module" src="lire.js"></script>
+</body>
+</html>

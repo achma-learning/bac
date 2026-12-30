@@ -145,7 +145,7 @@ function polyCard(p) {
       el("strong", { textContent: v.name }), el("span", { className: "text", textContent: `${v.pages} pages · ${size(v.size)}` }),
       el("p", { className: "text", textContent: VERSIONS[v.name] || "" }),
       el("div", { className: "actions" },
-        el("a", { className: "button main", href: v.file, ...outside, textContent: "Ouvrir", ariaLabel: `Ouvrir le poly ${p.name}, ${v.name}` }),
+        el("a", { className: "button main", href: `lire.html?${v.file}`, ...outside, textContent: "Ouvrir", ariaLabel: `Ouvrir le poly ${p.name}, ${v.name}` }),
         el("a", { className: "button", href: v.file, download: "", textContent: "Télécharger", ariaLabel: `Télécharger le poly ${p.name}, ${v.name}` }))))),
     p.solutions ? el("p", { className: "text solutions" }, el("a", { href: p.solutions.url, ...outside, textContent: `Solutions détaillées ${p.solutions.from} à ${p.solutions.to}` }),
       `, par ${p.solutions.author}. Un PDF à part, à enregistrer pour l'utiliser sans connexion.`) : null);
