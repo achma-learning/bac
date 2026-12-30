@@ -18,7 +18,7 @@ table { width: 100%; border-collapse: collapse; } td, th { padding: 1.25mm 1.5mm
 .toc { margin-top: 4mm; } .toc td { padding: 1.42mm 1mm; } .toc .y { font-size: 12.5pt; font-weight: 800; width: 15mm; } .toc .btn { width: 26mm; } .toc .c { width: 28mm; } .toc .btn.web { justify-content: center; }
 .front { display: flex; gap: 2mm; margin-top: 4mm; } .front .btn { flex: 1; padding: 1.4mm 3mm; font-size: 8.6pt; }
 .legend { margin-top: 3mm; border-top: .3mm solid #000; padding-top: 2mm; }
-.facts { display: grid; grid-template-columns: .7fr .8fr .8fr 1.6fr; gap: 2mm; margin-top: 3.5mm; } .facts div { border: .25mm solid #000; border-radius: 1.4mm; padding: 1.2mm 2.5mm; font-size: 7.6pt; } .facts b { display: block; font-size: 11pt; }
+.facts { text-align: center; font-size: 8.8pt; margin-top: 1.2mm; }
 .big { font-size: 13pt; font-weight: 800; }
 .skills { display: grid; grid-template-columns: 1fr 1fr 1fr; border: .25mm solid #000; border-radius: 1.4mm; overflow: hidden; } .skills div { padding: 1.2mm 2mm; font-size: 7.4pt; line-height: 1.3; } .skills div + div { border-left: .25mm solid #000; } .skills b { font-size: 8.6pt; }
 .find { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm 5mm; } .find p { font-size: 8.3pt; line-height: 1.38; } .find b { display: block; font-size: 9pt; }
@@ -30,3 +30,6 @@ ul { padding-left: 4mm; } li { font-size: 8.5pt; line-height: 1.4; margin-bottom
 .cor { display: grid; grid-template-columns: 1fr 58mm; gap: 7mm; margin-top: 8mm; } .cor .qr { width: auto; margin: 0; padding: 4mm; font-size: 8.6pt; } .cor .qr svg { width: 42mm; height: 42mm; } .cor td { padding: 2.6mm 1.5mm; } .line { border-bottom: .2mm solid #999; height: 9mm; }
 .older { display: flex; flex-wrap: wrap; gap: 1mm; align-items: center; margin: 1.6mm 0 1mm; font-size: 7.6pt; } .older .btn { padding: 0 1.8mm; font-size: 7.2pt; font-weight: 500; }
 .symbols { position: absolute; left: 13mm; right: 13mm; bottom: 9.2mm; font-size: 6.6pt; line-height: 1.25; text-align: center; }
+.rule { font-size: 8.8pt; } .passes { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2mm; margin-top: 2mm; } .passes div { border: .25mm solid #000; border-radius: 1.4mm; padding: 1.4mm 2.4mm; font-size: 8pt; line-height: 1.36; } .passes b { font-size: 9.4pt; } .passes i { display: block; font-style: normal; font-size: 7.6pt; margin-bottom: .6mm; }
+.where-points td { padding: .9mm 1.5mm; } .where-points td:first-child { width: 7mm; } .where-points td:last-child { width: 58mm; padding-left: 4mm; } .where-points th:last-child { padding-left: 4mm; } .where-points .big { white-space: nowrap; font-size: 11.5pt; }
+.target { margin-top: 1.4mm; } #guide h1 { font-size: 18pt; } #guide h2 { margin: 2.6mm 0 1.4mm; padding: .8mm 2.5mm; font-size: 10pt; } #guide .find { gap: 1.6mm 5mm; } #guide .find p { font-size: 8pt; } #guide li { font-size: 8.2pt; margin-bottom: .6mm; } #guide .qr { margin-top: 3mm; }

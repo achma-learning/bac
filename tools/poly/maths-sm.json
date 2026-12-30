@@ -34,41 +34,40 @@
   ],
   "weights": [
    {
-    "domain": "Analyse",
-    "weight": 50,
-    "points": 10,
-    "time": "1 h 50",
-    "chapters": "Suites numériques ; limites et continuité ; dérivation et étude de fonctions ; calcul intégral"
-   },
-   {
     "domain": "Complexes et structures",
     "weight": 35,
-    "points": 7,
-    "time": "1 h 15",
-    "chapters": "Nombres complexes ; structures algébriques"
+    "points": "7",
+    "chapters": "Nombres complexes ; structures algébriques",
+    "why": "Deux exercices presque toujours au même modèle, avec beaucoup de résultats donnés à montrer."
+   },
+   {
+    "domain": "Analyse",
+    "weight": 50,
+    "points": "10",
+    "chapters": "Suites ; limites et continuité ; dérivation et étude de fonctions ; calcul intégral",
+    "why": "La moitié des points. Prenez d’abord limites, dérivées, variations et la suite récurrente."
    },
    {
     "domain": "Arithmétique et probabilités",
     "weight": 15,
-    "points": 3,
-    "time": "35 min",
-    "chapters": "Arithmétique ; calcul des probabilités"
+    "points": "3",
+    "chapters": "Arithmétique ; calcul des probabilités",
+    "why": "Peu de points : les premières questions (Bézout, Fermat), puis avancez."
    }
   ],
-  "weights_note": "Temps conseillé : 11 min par point environ, ce qui laisse 20 min pour relire. Les couvertures de 25 sessions (2014 à 2026) donnent exactement 10, 7 et 3 points, sauf en 2020 et 2021.",
   "skills": [
    [
-    40,
+    "8 pts",
     "Application directe",
     "une définition, un théorème, une formule"
    ],
    [
-    40,
+    "8 pts",
     "Situation habituelle",
     "trouver soi-même quel résultat utiliser"
    ],
    [
-    20,
+    "4 pts",
     "Situation inhabituelle",
     "combiner plusieurs résultats"
    ]
@@ -100,16 +99,36 @@
    ]
   ],
   "tips": [
-   "Lisez tout le sujet, puis commencez par l’exercice que vous maîtrisez le mieux : l’ordre est libre.",
    "Beaucoup de questions disent « Montrer que » : si vous bloquez, admettez le résultat et utilisez-le dans la suite.",
-   "La plupart des questions valent 0,25 ou 0,5 point : ne restez pas 15 minutes sur une seule.",
-   "N’utilisez pas la couleur rouge : les consignes l’interdisent."
+   "Écrivez les étapes : une clé officielle (2012) demande de répartir la note selon les étapes de la résolution.",
+   "Mais finissez ce que vous commencez : en 2021, certaines réponses incomplètes valaient 0.",
+   "Les exercices sont indépendants : changez d’exercice dès que vous bloquez. Pas de couleur rouge."
   ],
   "cadre": {
    "title": "Cadre de référence 2025",
    "text": "Le programme officiel de cette épreuve, chapitre par chapitre.",
    "url": "https://achma-learning.github.io/bac/cadre.html?maths-sm"
-  }
+  },
+  "goal": "le but n’est pas de tout finir",
+  "rule": "<b>1 point = 12 min en moyenne.</b> Une question à 0,25 point mérite donc 3 min, à 0,5 point 6 min, à 1 point 12 min. Au-delà, passez à la suivante : vos minutes rapportent plus ailleurs.",
+  "passes": [
+   [
+    "1. Récolter",
+    "10 min de lecture + 1 h 40",
+    "Dans chaque exercice, faites tout ce que vous savez faire tout de suite. Laissez de la place et sautez le reste sans hésiter."
+   ],
+   [
+    "2. Construire",
+    "1 h 20",
+    "Revenez aux questions que vous savez démarrer, en commençant par celles qui valent le plus."
+   ],
+   [
+    "3. Grappiller",
+    "40 min + 10 min de relecture",
+    "Sur ce qui reste, écrivez une loi, une formule, une étape. Puis relisez les réponses faciles : un point perdu y coûte cher."
+   ]
+  ],
+  "target": "Selon le cadre (40 %, 40 %, 20 %) : on peut viser 16/20 sans aucune question inhabituelle. Les rangs et les durées sont des repères : adaptez-les à vos points forts en vous chronométrant."
  },
  "domain_pages": [
   [
@@ -123,59 +142,65 @@
   ]
  ],
  "solutions": {
-  "author": "Pr Badr Eddine El Fatihi",
-  "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf",
-  "pages": {
-   "2015N": [
-    2,
-    9
-   ],
-   "2015R": [
-    9,
-    17
-   ],
-   "2016N": [
-    18,
-    25
-   ],
-   "2016R": [
-    25,
-    29
-   ],
-   "2017N": [
-    29,
-    37
-   ],
-   "2017R": [
-    73,
-    79
-   ],
-   "2018N": [
-    57,
-    65
-   ],
-   "2018R": [
-    66,
-    72
-   ],
-   "2019N": [
-    80,
-    90
-   ],
-   "2019R": [
-    91,
-    100
-   ],
-   "2020N": [
-    101,
-    110
-   ],
-   "2020R": [
-    111,
-    124
-   ]
+  "about": "De 2015 à 2020, les solutions détaillées sont celles du Pr Badr Eddine El Fatihi.",
+  "card": {
+   "author": "Pr Badr Eddine El Fatihi",
+   "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf",
+   "from": 2015,
+   "to": 2020
+  },
+  "sessions": {
+   "2015N": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=2",
+    "credit": "Pr Badr Eddine El Fatihi\npages 2 à 9 de son recueil"
+   },
+   "2015R": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=9",
+    "credit": "Pr Badr Eddine El Fatihi\npages 9 à 17 de son recueil"
+   },
+   "2016N": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=18",
+    "credit": "Pr Badr Eddine El Fatihi\npages 18 à 25 de son recueil"
+   },
+   "2016R": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=25",
+    "credit": "Pr Badr Eddine El Fatihi\npages 25 à 29 de son recueil"
+   },
+   "2017N": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=29",
+    "credit": "Pr Badr Eddine El Fatihi\npages 29 à 37 de son recueil"
+   },
+   "2017R": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=73",
+    "credit": "Pr Badr Eddine El Fatihi\npages 73 à 79 de son recueil"
+   },
+   "2018N": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=57",
+    "credit": "Pr Badr Eddine El Fatihi\npages 57 à 65 de son recueil"
+   },
+   "2018R": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=66",
+    "credit": "Pr Badr Eddine El Fatihi\npages 66 à 72 de son recueil"
+   },
+   "2019N": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=80",
+    "credit": "Pr Badr Eddine El Fatihi\npages 80 à 90 de son recueil"
+   },
+   "2019R": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=91",
+    "credit": "Pr Badr Eddine El Fatihi\npages 91 à 100 de son recueil"
+   },
+   "2020N": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=101",
+    "credit": "Pr Badr Eddine El Fatihi\npages 101 à 110 de son recueil"
+   },
+   "2020R": {
+    "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf#page=111",
+    "credit": "Pr Badr Eddine El Fatihi\npages 111 à 124 de son recueil"
+   }
   }
  },
+ "included_in": "l’exercice d’arithmétique",
  "sessions": [
   {
    "id": "2026N",

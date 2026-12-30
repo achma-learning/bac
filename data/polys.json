@@ -15,13 +15,13 @@
     "name": "Sujets",
     "file": "poly/2bac-sm/Maths-SM-BIOF_Sujets.pdf",
     "pages": 164,
-    "size": 28770918
+    "size": 23365988
    },
    {
     "name": "Sujets + corrigés",
     "file": "poly/2bac-sm/Maths-SM-BIOF_Sujets-Corriges.pdf",
     "pages": 251,
-    "size": 42784826
+    "size": 33879433
    }
   ],
   "solutions": {
@@ -30,5 +30,31 @@
    "from": 2015,
    "to": 2020
   }
+ },
+ {
+  "slug": "pc-sm",
+  "section": "2bac-sm",
+  "module": "Physique-Chimie",
+  "label": "SM",
+  "name": "Physique-Chimie",
+  "option": "option française (BIOF)",
+  "sessions": 38,
+  "from": 2008,
+  "to": 2026,
+  "cadre": "cadre.html?pc-sm",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac-sm/Physique-Chimie-SM-BIOF_Sujets.pdf",
+    "pages": 319,
+    "size": 42483093
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac-sm/Physique-Chimie-SM-BIOF_Sujets-Corriges.pdf",
+    "pages": 456,
+    "size": 58380071
+   }
+  ]
  }
 ]
