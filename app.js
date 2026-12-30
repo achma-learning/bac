@@ -1,5 +1,5 @@
 "use strict";
-// Pages, chosen by the address: # (home), #2bac-sm (subjects), #2bac-sm/maths (one subject), #polys.
+// Pages, chosen by the address: # (home), #2bac-sm (subjects), #2bac-sm/maths (one subject), #examens.
 const SECTIONS = {
   "2bac-sm": { short: "2bac SM", title: "2bac Sciences maths", icon: "📐", about: "Examens, cadres de référence et cours, filières A et B" },
   "2bac-sp": { short: "2bac SP", title: "2bac Sciences physiques", icon: "⚛️", about: "Cadres de référence, BIOF et arabe" },
@@ -10,6 +10,9 @@ const ICONS = {
   "Maths": "📐", "Physique-Chimie": "⚗️", "SVT": "🧬", "Sciences de l'ingénieur": "⚙️", "Anglais": "🇬🇧", "Français": "✒️", "Arabe": "📜",
   "Histoire-Géographie": "🌍", "Philosophie": "💭", "Éducation islamique": "🕌", "Conseils et liens": "💡",
 };
+const EXAMS = "Examens nationaux / régionaux";
+// Sections of the exams page, with the exam that ends each year.
+const EXAM_YEARS = [["2bac-sm", "examen national"], ["2bac-sp", "examen national"], ["1bac", "examen régional"]];
 const KINDS = [["cadre", "Cadre de référence"], ["examen", "Examens"], ["cours", "Cours et résumés"], ["note", "Conseils et liens"]];
 const SESSIONS = { N: "Normale", R: "Rattrapage" };
 const ADVICE = "Conseils et liens";
@@ -136,14 +139,16 @@ function card({ href, icon, title, text, chips = [] }) {
 function polyCard(p) {
   return el("article", { className: "poly" },
     el("div", { className: "poly-head" }, el("span", { className: "icon", ariaHidden: "true", textContent: "🖨️" }),
-      el("div", {}, el("h3", { textContent: `Poly d'examens : ${p.name}` }),
+      el("div", {}, el("h3", { textContent: `${p.name} : tous les examens` }),
         el("p", { className: "text", textContent: `${p.sessions} sujets, de ${p.from} à ${p.to}, ${p.option}. Un seul PDF à imprimer, utilisable sans connexion.` }))),
     el("div", { className: "grid two" }, ...p.versions.map((v) => el("div", { className: "version" },
       el("strong", { textContent: v.name }), el("span", { className: "text", textContent: `${v.pages} pages · ${size(v.size)}` }),
       el("p", { className: "text", textContent: VERSIONS[v.name] || "" }),
       el("div", { className: "actions" },
         el("a", { className: "button main", href: v.file, ...outside, textContent: "Ouvrir", ariaLabel: `Ouvrir le poly ${p.name}, ${v.name}` }),
-        el("a", { className: "button", href: v.file, download: "", textContent: "Télécharger", ariaLabel: `Télécharger le poly ${p.name}, ${v.name}` }))))));
+        el("a", { className: "button", href: v.file, download: "", textContent: "Télécharger", ariaLabel: `Télécharger le poly ${p.name}, ${v.name}` }))))),
+    p.solutions ? el("p", { className: "text solutions" }, el("a", { href: p.solutions.url, ...outside, textContent: `Solutions détaillées ${p.solutions.from} à ${p.solutions.to}` }),
+      `, par ${p.solutions.author}. Un PDF à part, à enregistrer pour l'utiliser sans connexion.`) : null);
 }
 
 // A text note, shown on the page with its web addresses as links.
@@ -199,7 +204,7 @@ function groupCards(section, list, polys) {
     const files = list.filter((f) => f.group === g);
     const count = (k) => files.filter((f) => f.kind === k).length;
     const chips = [
-      polys.some((p) => p.module === g) && { label: "Poly PDF", strong: true },
+      polys.some((p) => p.module === g) && { label: "Examens PDF", strong: true },
       count("cadre") && { label: "Cadre" },
       count("examen") && { label: say(count("examen"), "examen") },
       count("cours") && { label: `${count("cours")} cours` },
@@ -238,15 +243,20 @@ async function home() {
   if (route.section) return;
   $("view").replaceChildren(
     grid(Object.entries(SECTIONS).map(([id, s]) => card({ href: `#${id}`, icon: s.icon, title: s.title, text: s.about })), "two"),
-    ...(polys.length ? [el("h2", { textContent: "À imprimer" }), grid([card({ href: "#polys", icon: "🖨️", title: "Polys d'examens",
-      text: "Tous les examens nationaux d'une matière dans un seul PDF, avec sommaire cliquable et guide de l'épreuve.", chips: polys.map((p) => ({ label: `${p.name} ${p.label}`, strong: true })) })], "one")] : []));
+    el("h2", { textContent: "À imprimer ou à garder hors connexion" }),
+    grid([card({ href: "#examens", icon: "🖨️", title: EXAMS,
+      text: "Tous les examens d'une matière dans un seul PDF, avec sommaire cliquable et guide de l'épreuve.", chips: polys.map((p) => ({ label: `${p.name} ${p.label}`, strong: true })) })], "one"));
 }
 
-async function polysPage() {
-  head({ title: "Polys d'examens", lead: "Un PDF par matière, à imprimer ou à garder sur son téléphone.", crumbs: [["Accueil", "#"]] });
+async function examsPage() {
+  head({ title: EXAMS, lead: "Un PDF par matière, à imprimer ou à garder sur son téléphone.", crumbs: [["Accueil", "#"]] });
   const polys = await loadPolys();
-  if (route.section !== "polys") return;
-  $("view").replaceChildren(...polys.map(polyCard), el("p", { className: "text", textContent: "D'autres matières arrivent bientôt." }));
+  if (route.section !== "examens") return;
+  $("view").replaceChildren(...EXAM_YEARS.map(([id, exam]) => {
+    const mine = polys.filter((p) => p.section === id);
+    return el("section", {}, el("h2", { textContent: `${SECTIONS[id].title} : ${exam}` }),
+      ...(mine.length ? mine.map(polyCard) : [el("p", { className: "text" }, "PDF bientôt disponibles. En attendant, voyez la page ", el("a", { href: `#${id}`, textContent: SECTIONS[id].title }), ".")]));
+  }));
 }
 
 async function sectionPage(mine) {
@@ -277,26 +287,27 @@ async function sectionPage(mine) {
     ...KINDS.map((k) => kindSection(k, files)),
   ].filter(Boolean);
   const jumps = parts.length > 1 ? [el("div", { className: "jumps" }, ...parts.map((p) => el("button", {
-    type: "button", className: "chip", textContent: p.id === "k-poly" ? "Poly PDF" : p.querySelector("h2").firstChild.textContent,
+    type: "button", className: "chip", textContent: p.id === "k-poly" ? "Tous les examens (PDF)" : p.querySelector("h2").firstChild.textContent,
     onclick: () => p.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }) })))] : [];
   $("view").replaceChildren(...jumps, ...parts);
 }
 
 function show() {
   const first = !route;
-  const [section = "", group = ""] = decodeURIComponent(location.hash.slice(1)).split("/");
-  route = { section: Object.hasOwn(SECTIONS, section) || section === "polys" ? section : "", group };
+  const [asked = "", group = ""] = decodeURIComponent(location.hash.slice(1)).split("/");
+  const section = asked === "polys" ? "examens" : asked; // the page's first address
+  route = { section: Object.hasOwn(SECTIONS, section) || section === "examens" ? section : "", group };
   for (const a of $("nav").children) {
     if (a.hash === `#${route.section}`) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   }
   if (!first) { scrollTo(0, 0); $("title").focus({ preventScroll: true }); }
   if (!route.section) home();
-  else if (route.section === "polys") polysPage();
+  else if (route.section === "examens") examsPage();
   else sectionPage(route);
 }
 
-$("nav").append(...Object.entries(SECTIONS).map(([id, s]) => el("a", { href: `#${id}`, textContent: s.short })), el("a", { href: "#polys", textContent: "Polys" }));
+$("nav").append(...Object.entries(SECTIONS).map(([id, s]) => el("a", { href: `#${id}`, textContent: s.short })), el("a", { href: "#examens", textContent: "Nationaux / Régionaux" }));
 $("search").addEventListener("input", async () => {
   const q = $("search").value.trim();
   const mine = route;

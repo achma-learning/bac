@@ -15,14 +15,20 @@
     "name": "Sujets",
     "file": "poly/2bac-sm/Maths-SM-BIOF_Sujets.pdf",
     "pages": 164,
-    "size": 28758081
+    "size": 28770918
    },
    {
     "name": "Sujets + corrigés",
     "file": "poly/2bac-sm/Maths-SM-BIOF_Sujets-Corriges.pdf",
-    "pages": 242,
-    "size": 42541744
+    "pages": 251,
+    "size": 42784826
    }
-  ]
+  ],
+  "solutions": {
+   "author": "Pr Badr Eddine El Fatihi",
+   "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf",
+   "from": 2015,
+   "to": 2020
+  }
  }
 ]

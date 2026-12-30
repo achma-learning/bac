@@ -29,6 +29,7 @@ ROOT = HERE.parent.parent
 MM = 72 / 25.4
 # Where an exam page goes: left, bottom, width, height in points.
 AREA = (9 * MM, 11 * MM, 192 * MM, 269 * MM)
+SITE = "https://achma-learning.github.io/bac/"
 KIND = {"N": "Normale", "R": "Rattrapage"}
 esc = html.escape
 
@@ -104,6 +105,7 @@ class Poly:
     def __init__(self, data, scans, keys, with_answers):
         self.d, self.scans, self.keys, self.answers = data, scans, keys, with_answers
         self.sessions = data["sessions"]
+        self.solved = data.get("solutions", {}).get("pages", {})
         self.pages, self.start, self.answer_page = [], {}, {}
         n = 3 + len(data["domain_pages"])  # after the sommaire, the guide and the exercises by domain
         for s in self.sessions:
@@ -111,8 +113,16 @@ class Poly:
             n += len(scans[s["id"]])
             if with_answers:
                 self.answer_page[s["id"]] = n
-                n += len(keys.get(s["id"], [0]))
+                n += len(keys.get(s["id"], [])) + self.has_sheet(s["id"])
         self.total = n - 1
+
+    def has_sheet(self, sid):
+        """A sheet that links to a teacher's corrigé: when there is no official key, or a full solution exists."""
+        return sid not in self.keys or sid in self.solved
+
+    def solution(self, sid):
+        """A short address of ours, so printed QR codes survive if the file moves. See corrige.html."""
+        return f'{SITE}corrige.html?{self.d["slug"]}-{sid}' if sid in self.solved else None
 
     def bar(self, buttons, where, detail=""):
         links = "".join(f'<a class="btn{" dark" if i == 0 else ""}" href="{esc(u)}">{t}</a>' for i, (t, u) in enumerate(buttons))
@@ -132,7 +142,7 @@ class Poly:
         if page:
             anchor = f"s{sid}" if what == "sujet" else f"c{sid}"
             return f'<a class="btn{"" if what == "sujet" else " dark"}" href="#{anchor}"><span>{name}</span><span>{page}</span></a>'
-        url = self.d["online"].get(sid, {}).get(what)
+        url = (self.solution(sid) if what == "corrige" else None) or self.d["online"].get(sid, {}).get(what)
         return f'<a class="btn web" href="{esc(url)}">{name} ↗</a>' if url else "–"
 
     def cover(self):
@@ -142,15 +152,17 @@ class Poly:
             f'<tr><td class="y">{y}</td>' + "".join(f'<td class="c">{self.button(f"{y}{k}", w)}</td>' for k in "NR" for w in ("sujet", "corrige")) + "</tr>"
             for y in range(new, old - 1, -1))
         count = len(self.keys)
-        inside = f"Après chaque sujet : les éléments de réponse officiels ({count} sessions), ou une fiche avec le lien et le QR code d’un corrigé de professeur." if self.answers \
-            else "Cette version contient les sujets seuls, pour travailler dans les conditions de l’examen. Les corrigés s’ouvrent en ligne."
+        years = sorted(self.solved)
+        solved = f" De {years[0][:4]} à {years[-1][:4]}, les solutions détaillées sont celles du {esc(d['solutions']['author'])}." if years else ""
+        inside = f"Après chaque sujet : les éléments de réponse officiels ({count} sessions) et, si une solution de professeur existe en ligne, une fiche avec son lien et son QR code.{solved}" if self.answers \
+            else f"Cette version contient les sujets seuls, pour travailler dans les conditions de l’examen. Les corrigés s’ouvrent en ligne.{solved}"
         self.add("sommaire", f'''
 <div class="head"><span>2e année du baccalauréat<br><b>{esc(d["filiere"])}</b></span><span style="text-align:right">Examen national unifié<br><b>{esc(d["option"])}</b></span></div>
 <p class="kicker">{"SUJETS ET CORRIGÉS" if self.answers else "RECUEIL DES SUJETS"}</p><h1>{esc(d["name"])}</h1>
 <p class="sub">{len(self.sessions)} sujets officiels, de {self.sessions[-1]["id"][:4]} à {self.sessions[0]["id"][:4]} · {self.total} pages</p>
 <div class="front"><a class="btn dark" href="#guide"><span>Guide de l’épreuve</span><span>2</span></a><a class="btn dark" href="#domaines"><span>Exercices par domaine</span><span>3</span></a></div>
 <table class="toc"><tr><th></th><th colspan="2">Session normale</th><th colspan="2">Session de rattrapage</th></tr>{rows}</table>
-<div class="legend small"><b>Bouton plein :</b> ouvre une page de ce PDF, sans connexion ; le nombre est la page. <b>Bouton en pointillés ↗ :</b> ouvre un site externe (corrigés AlloSchool ou MonBac). Chaque page a un bouton « Sommaire ». {inside}<br>
+<div class="legend small"><b>Bouton plein :</b> ouvre une page de ce PDF, sans connexion ; le nombre est la page. <b>Bouton en pointillés ↗ :</b> ouvre un site externe (corrigés de professeurs). Chaque page a un bouton « Sommaire ». {inside}<br>
 Sujets et éléments de réponse : Centre national des examens, documents d’origine. Copies : {esc(d["source"])}. Recueil d’étude gratuit, sans lien avec le ministère.</div>''', "cover")
 
     def guide(self):
@@ -194,7 +206,7 @@ Sujets et éléments de réponse : Centre national des examens, documents d’or
 
     def exam(self, s):
         sid, count = s["id"], len(self.scans[s["id"]])
-        online = self.d["online"].get(sid, {}).get("corrige")
+        online = self.solution(sid) or self.d["online"].get(sid, {}).get("corrige")
         answer = f"#c{sid}" if self.answers else online
         links = [("Sommaire", "#sommaire")] + ([("Corrigé" if self.answers else "Corrigé ↗", answer)] if answer else [])
         for i in range(count):
@@ -209,25 +221,33 @@ Sujets et éléments de réponse : Centre national des examens, documents d’or
         sid, count = s["id"], len(self.keys[s["id"]])
         for i in range(count):
             n = len(self.pages) + 1
-            self.add(f"c{sid}" if i == 0 else f"x{n}", self.bar([("Sommaire", "#sommaire"), ("Sujet", f"#s{sid}")], label(sid),
+            self.add(f"c{sid}" if i == 0 else f"x{n}", self.bar([("Sommaire", "#sommaire"), ("Sujet", f"#s{sid}")] + ([("Solution détaillée", f"#f{sid}")] if self.has_sheet(sid) else []), label(sid),
                      f"Éléments de réponse officiels · {i + 1}/{count}"), legend=s["key"].get("legend", ""))
 
     def answer(self, s):
         sid = s["id"]
-        url = self.d["online"].get(sid, {}).get("corrige")
-        site = "MonBac.ma" if url and "monbac" in url else "AlloSchool"
-        code = f'''<a class="qr" href="{esc(url)}"><b>Corrigé en ligne</b>{qr(url)}{site}<br>Scannez ou cliquez.</a>''' if url else '<div class="qr"><b>Pas de corrigé trouvé</b><br>pour cette session.</div>'
+        official = sid in self.keys
+        other = self.d["online"].get(sid, {}).get("corrige")
+        url = self.solution(sid) or other
+        if self.solution(sid):
+            first, last = self.solved[sid]
+            title, credit = "Solution détaillée", f'{esc(self.d["solutions"]["author"])}<br>pages {first} à {last} de son recueil'
+        else:
+            title, credit = "Corrigé en ligne", "MonBac.ma" if url and "monbac" in url else "AlloSchool"
+        code = f'''<a class="qr" href="{esc(url)}"><b>{title}</b>{qr(url)}{credit}<br>Scannez ou cliquez.</a>''' if url else '<div class="qr"><b>Pas de corrigé trouvé</b><br>pour cette session.</div>'
+        second = f' Autre corrigé : <a href="{esc(other)}"><u>AlloSchool ↗</u></a>.' if self.solution(sid) and other and not official else ""
         parts = lambda x: [p for p in s["exercises"] if p["n"] == x["n"] and p["points"] is None]
         rows = "".join(
             f'<tr><td><b>Exercice {x["n"]}</b></td><td>{esc(" et ".join([x["domain"]] + [p["domain"].lower() for p in parts(x)]))}<br><span class="small">{esc(x["topic"])}</span></td><td class="num">…… / {points(x["points"])}</td></tr>'
             for x in s["exercises"] if x["points"] is not None)
         choice = "Exercice 1 ou exercice 2, au choix : comptez un seul des deux." if s.get("choice") else ""
-        self.add(f"c{sid}", self.bar([("Sommaire", "#sommaire"), ("Sujet", f"#s{sid}")], label(sid), "Corrigé") + f'''
-<h1 style="margin-top:6mm">Corrigé</h1><p class="sub">{esc(self.d["name"])} · {label(sid)}</p>
+        buttons = [("Sommaire", "#sommaire"), ("Sujet", f"#s{sid}")] + ([("Éléments de réponse", f"#c{sid}")] if official else [])
+        self.add(f"f{sid}" if official else f"c{sid}", self.bar(buttons, label(sid), title) + f'''
+<h1 style="margin-top:6mm">{title}</h1><p class="sub">{esc(self.d["name"])} · {label(sid)}</p>
 <div class="cor"><div><table><tr><th></th><th>Domaine</th><th class="num">Mes points</th></tr>{rows}<tr><td colspan="2"><b>Total</b> <span class="small">{choice}</span></td><td class="num"><b>…… / 20</b></td></tr></table></div>
 {code}</div>
 <h2 style="margin-top:9mm">Mes erreurs à retravailler</h2>{'<div class="line"></div>' * 11}
-<p class="small" style="margin-top:5mm">Le corrigé est l’œuvre de ses auteurs et reste sur leur site : ce n’est pas un corrigé officiel du ministère. Notez d’abord vos points question par question, puis cherchez pourquoi chaque point manque : résultat oublié, calcul ou rédaction.</p>''')
+<p class="small" style="margin-top:5mm">Le corrigé est l’œuvre de ses auteurs et reste sur leur site : ce n’est pas un corrigé officiel du ministère. Notez d’abord vos points question par question, puis cherchez pourquoi chaque point manque : résultat oublié, calcul ou rédaction.{second}</p>''')
 
     def build(self, out, work):
         self.cover()
@@ -236,7 +256,10 @@ Sujets et éléments de réponse : Centre national des examens, documents d’or
         for s in self.sessions:
             self.exam(s)
             if self.answers:
-                (self.key if s["id"] in self.keys else self.answer)(s)
+                if s["id"] in self.keys:
+                    self.key(s)
+                if self.has_sheet(s["id"]):
+                    self.answer(s)
         assert len(self.pages) == self.total
         css = (HERE / "poly.css").read_text()
         page = work / "poly.html"
@@ -283,6 +306,15 @@ def main():
     ids = [s["id"][:4] for s in data["sessions"]]
     card = {"slug": data["slug"], "section": data["section"], "module": data["module"], "label": data["label"], "name": data["name"], "option": data["option"],
             "sessions": len(ids), "from": int(min(ids)), "to": int(max(ids)), "cadre": data["guide"]["cadre"]["url"].rsplit("/", 1)[-1], "versions": versions}
+    done = data.get("solutions")
+    if done:
+        years = sorted(done["pages"])
+        card["solutions"] = {"author": done["author"], "url": done["url"], "from": int(years[0][:4]), "to": int(years[-1][:4])}
+        target = ROOT / "data/solutions.json"
+        links = json.loads(target.read_text()) if target.exists() else {}
+        links = {k: v for k, v in links.items() if not k.startswith(data["slug"] + "-")}
+        links.update({f'{data["slug"]}-{sid}': f'{done["url"]}#page={first}' for sid, (first, _) in done["pages"].items()})
+        target.write_text(json.dumps(links, ensure_ascii=False, indent=1) + "\n")
     cards = [c for c in cards if c["slug"] != data["slug"]] + [card]
     index.write_text(json.dumps(cards, ensure_ascii=False, indent=1) + "\n")
 

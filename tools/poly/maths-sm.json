@@ -122,6 +122,60 @@
    "Probabilités"
   ]
  ],
+ "solutions": {
+  "author": "Pr Badr Eddine El Fatihi",
+  "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf",
+  "pages": {
+   "2015N": [
+    2,
+    9
+   ],
+   "2015R": [
+    9,
+    17
+   ],
+   "2016N": [
+    18,
+    25
+   ],
+   "2016R": [
+    25,
+    29
+   ],
+   "2017N": [
+    29,
+    37
+   ],
+   "2017R": [
+    73,
+    79
+   ],
+   "2018N": [
+    57,
+    65
+   ],
+   "2018R": [
+    66,
+    72
+   ],
+   "2019N": [
+    80,
+    90
+   ],
+   "2019R": [
+    91,
+    100
+   ],
+   "2020N": [
+    101,
+    110
+   ],
+   "2020R": [
+    111,
+    124
+   ]
+  }
+ },
  "sessions": [
   {
    "id": "2026N",
@@ -531,7 +585,7 @@
    ],
    "key": {
     "src": "https://drive.usercontent.google.com/download?id=1VevL2ZGndUs3o_QOxnN_VgW0HCCXM4cb&export=download&confirm=t",
-    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ ; ò = ∫ ; å = Σ ; Û = ⇔."
    }
   },
   {
@@ -569,7 +623,7 @@
    ],
    "key": {
     "src": "https://drive.usercontent.google.com/download?id=1au9I7YoUDlMaUCNWVFm9O3s-DUJe-WLX&export=download&confirm=t",
-    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ ; ò = ∫ ; å = Σ ; Û = ⇔."
    }
   },
   {
@@ -674,7 +728,7 @@
    ],
    "key": {
     "src": "https://drive.usercontent.google.com/download?id=1LgBY_l2EvN0XtERi78pITdJHrFHail5j&export=download&confirm=t",
-    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ ; ò = ∫ ; å = Σ ; Û = ⇔."
    },
    "choice": true
   },
@@ -713,7 +767,7 @@
    ],
    "key": {
     "src": "https://drive.usercontent.google.com/download?id=1XqyOhOz6cGcL5e2WxRz_MKMLGCn4AOSS&export=download&confirm=t",
-    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ ; ò = ∫ ; å = Σ ; Û = ⇔."
    },
    "choice": true
   },
@@ -865,7 +919,7 @@
      "https://www.alloschool.com/assets/documents/course-435/upload-80043/0002-big.jpg",
      "https://www.alloschool.com/assets/documents/course-435/upload-80043/0003-big.jpg"
     ],
-    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ ; ò = ∫ ; å = Σ ; Û = ⇔."
    }
   },
   {
@@ -907,7 +961,7 @@
      "https://www.alloschool.com/assets/documents/course-435/upload-45344/0002-big.jpg",
      "https://www.alloschool.com/assets/documents/course-435/upload-45344/0003-big.jpg"
     ],
-    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ ; ò = ∫ ; å = Σ ; Û = ⇔."
    }
   },
   {
@@ -948,7 +1002,7 @@
      "https://www.alloschool.com/assets/documents/course-435/upload-80041/0001-big.jpg",
      "https://www.alloschool.com/assets/documents/course-435/upload-80041/0002-big.jpg"
     ],
-    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ ; ò = ∫ ; å = Σ ; Û = ⇔."
    }
   },
   {
@@ -1004,9 +1058,9 @@
      "https://www.alloschool.com/assets/documents/course-435/upload-45336/0003-big.jpg",
      "https://www.alloschool.com/assets/documents/course-435/upload-45336/0004-big.jpg"
     ],
-    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ ; ò = ∫ ; å = Σ ; Û = ⇔."
    },
-   "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; □ = ℕ, ℤ ou ℂ."
+   "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; ò = ∫ ; å = Σ ; □ = ℕ, ℤ ou ℂ."
   },
   {
    "id": "2016R",
@@ -1059,9 +1113,9 @@
      "https://www.alloschool.com/assets/documents/course-435/upload-45340/0002-big.jpg",
      "https://www.alloschool.com/assets/documents/course-435/upload-45340/0003-big.jpg"
     ],
-    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : Î = ∈ ; \" = ∀ ; £ = ≤ ou ℂ ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; º = ≡ ; ® = → ; ¥ = ∞ ou ℕ ; ¡ = ℝ ; ¢ = ′ ou ℤ ; Ù = ∧ ; j = φ ; a = α ; D = Δ ; ò = ∫ ; å = Σ ; Û = ⇔."
    },
-   "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; □ = ℕ, ℤ ou ℂ."
+   "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; ò = ∫ ; å = Σ ; □ = ℕ, ℤ ou ℂ."
   },
   {
    "id": "2015N",
@@ -1115,9 +1169,9 @@
      "https://www.alloschool.com/assets/documents/course-435/upload-45328/0003-big.jpg",
      "https://www.alloschool.com/assets/documents/course-435/upload-45328/0004-big.jpg"
     ],
-    "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; □ = ℕ, ℤ ou ℂ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; ò = ∫ ; å = Σ ; □ = ℕ, ℤ ou ℂ."
    },
-   "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; □ = ℕ, ℤ ou ℂ."
+   "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; ò = ∫ ; å = Σ ; □ = ℕ, ℤ ou ℂ."
   },
   {
    "id": "2015R",
@@ -1177,9 +1231,9 @@
      "https://www.alloschool.com/assets/documents/course-435/upload-45332/0002-big.jpg",
      "https://www.alloschool.com/assets/documents/course-435/upload-45332/0003-big.jpg"
     ],
-    "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; □ = ℕ, ℤ ou ℂ."
+    "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; ò = ∫ ; å = Σ ; □ = ℕ, ℤ ou ℂ."
    },
-   "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; □ = ℕ, ℤ ou ℂ."
+   "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; petite virgule = ℝ, ou ≡ devant un nombre entre crochets ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ³ = ≥ ; ¹ = ≠ ; ´ = × ; ® = → ; j = φ ; p = π ; D = Δ ; ò = ∫ ; å = Σ ; □ = ℕ, ℤ ou ℂ."
   },
   {
    "id": "2014N",
