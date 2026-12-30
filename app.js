@@ -2,8 +2,8 @@
 // Pages, chosen by the address: # (home), #2bac-sm (subjects), #2bac-sm/maths (one subject), #examens.
 const SECTIONS = {
   "2bac-sm": { short: "2bac SM", title: "2bac Sciences maths", icon: "📐", about: "Examens, cadres de référence et cours, filières A et B" },
-  "2bac-sp": { short: "2bac SP", title: "2bac Sciences physiques", icon: "⚛️", about: "Cadres de référence, BIOF et arabe" },
-  "1bac": { short: "1bac", title: "1re année du bac", icon: "📘", about: "Cadres de référence, livres et récitations" },
+  "2bac-sp": { short: "2bac SP", title: "2bac Sciences physiques", icon: "⚛️", about: "Examens et cadres de référence" },
+  "1bac": { short: "1bac", title: "1re année du bac", icon: "📘", about: "Examens régionaux de Marrakech-Safi, cadres de référence et récitations" },
   "concours": { short: "Concours", title: "Concours d'accès", icon: "🎓", about: "Anciens sujets et liens, par école" },
 };
 const ICONS = {
@@ -250,7 +250,7 @@ async function home() {
       grid(Object.entries(SECTIONS).map(([id, s]) => card({ href: `#${id}`, icon: s.icon, title: s.title, text: s.about })), "two"),
       el("h2", { textContent: "À imprimer ou à garder hors connexion" }),
       grid([card({ href: "#examens", icon: "🖨️", title: EXAMS,
-        text: "Tous les examens d'une matière dans un seul PDF, avec sommaire cliquable et guide de l'épreuve.", chips: polys.map((p) => ({ label: `${p.name} ${p.label}`, strong: true })) })], "one")),
+        text: "Tous les examens d'une matière dans un seul PDF, avec sommaire cliquable et guide de l'épreuve.", chips: polys.map((p) => ({ label: `${p.module} ${p.label}`.trim(), strong: true })) })], "one")),
     sharePanel()));
 }
 
@@ -278,11 +278,12 @@ async function examsPage() {
   head({ title: EXAMS, lead: "Un PDF par matière, à imprimer ou à garder sur son téléphone.", crumbs: [["Accueil", "#"]] });
   const polys = await loadPolys();
   if (route.section !== "examens") return;
+  const shared = polys.filter((p) => p.sections);
   $("view").replaceChildren(...EXAM_YEARS.map(([id, exam]) => {
-    const mine = polys.filter((p) => p.section === id);
+    const mine = polys.filter((p) => !p.sections && p.section === id);
     return el("section", {}, el("h2", { textContent: `${SECTIONS[id].title} : ${exam}` }),
-      ...(mine.length ? mine.map(polyCard) : [el("p", { className: "text" }, "PDF bientôt disponibles. En attendant, voyez la page ", el("a", { href: `#${id}`, textContent: SECTIONS[id].title }), ".")]));
-  }));
+      ...(mine.length ? mine.map(polyCard) : [el("p", { className: "text" }, "Le PDF par matière est en préparation. Les examens sont déjà sur la page ", el("a", { href: `#${id}`, textContent: SECTIONS[id].title }), ".")]));
+  }), shared.length ? el("section", {}, el("h2", { textContent: "2bac, toutes les filières scientifiques : examen national" }), ...shared.map(polyCard)) : "");
 }
 
 async function sectionPage(mine) {
@@ -293,7 +294,7 @@ async function sectionPage(mine) {
   $("status").textContent = "Chargement…";
   const [{ list, failed }, allPolys] = await Promise.all([loadSection(section), loadPolys()]);
   if (route !== mine) return; // the visitor moved on meanwhile
-  const polys = allPolys.filter((p) => p.section === section);
+  const polys = allPolys.filter((p) => (p.sections || [p.section]).includes(section));
   const trouble = failed.length ? `Impossible de charger : ${failed.join(", ")}. Réessayez plus tard.` : "";
   if (!group) {
     shown = list;
