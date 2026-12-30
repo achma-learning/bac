@@ -20,6 +20,7 @@ _On branch `claude/fervent-bohr-qghxrp` (PR #9), not on `main` yet._
 - 15 official 2025 cadres de référence in `files/2bac/`, SM and SP, BIOF then Arabic: 2bac had none. ✅ verified (a5a4a86): every link opens a PDF, every cover read. `(a5a4a86)`
 - Poly builder `tools/poly/`: makes one offline exam book per subject, with sommaire, exam guide and exercises by domain. `(51e0118)`
 - `cadre.html?<key>`: stable address for printed QR codes, so paper copies survive a new edition of the cadres. `(51e0118)`
+- Poly Maths SM BIOF, 33 papers from 2010 to 2026 in two PDFs, with 24 official answer keys. ✅ verified (ba032b9): all links lead to the page they print. `(ba032b9)`
 - Page `#polys` and poly cards, read from `data/polys.json`. `(51e0118)`
 
 ### Changed
@@ -29,6 +30,9 @@ _On branch `claude/fervent-bohr-qghxrp` (PR #9), not on `main` yet._
 
 ### Fixed
 - Maths files listed as plain "Sujets 2008-2020" were not the original papers — caused by a teacher's rewritten version being labelled from its file name. `(c35c591)`
+
+### Broken
+- Several official files of 2013, 2015–2017, 2020 and 2022 print wrong maths symbols (`Î` for ∈, `□` for ℝ) — in the source documents; a key at the foot of the page explains them. `(ba032b9)`
 
 ---
 

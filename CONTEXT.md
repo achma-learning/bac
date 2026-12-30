@@ -1,5 +1,5 @@
 # Bac Maroc — AI Context File
-_Last synced: 2026-12-30 @ a998579_
+_Last synced: 2026-12-30 @ 86bc7fc_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** a free website where Moroccan high-school students find past exams, official programmes and lessons, sorted by stream and subject.
@@ -56,8 +56,8 @@ _Last synced: 2026-12-30 @ a998579_
 - **`skip` in `config.js`** hides zip files that are already stored in the repo.
 
 ## 7. Current State
-- **Last shipped (on branch `claude/fervent-bohr-qghxrp`, PR #9, not merged):** 2025 cadres for SM and SP, the 2bac-sp section, the new card-based site, the poly builder.
-- **Working on now:** the Maths SM poly, 33 sessions from 2010 to 2026, two versions. Last step: official answer keys for 2010–2018.
+- **Last shipped (on branch `claude/fervent-bohr-qghxrp`, PR #9, not merged):** 2025 cadres for SM and SP, the 2bac-sp section, the new card-based site, the poly builder, and the Maths SM poly: 33 sessions from 2010 to 2026, with the official answer key for 24 of them.
+- **Working on now:** nothing in progress; PR #9 waits for review and merge.
 - **Next up:** see `TRAJECTORY.md`.
 - **Other open work:** PR #8 (calculator link) edits `config.js` too and overlaps with a note already on `main`.
 

@@ -1,5 +1,5 @@
 # TRAJECTORY
-_Last synced: 2026-12-30 @ a998579 · built from: my requests (chat) + GitHub issues #1–#12_
+_Last synced: 2026-12-30 @ 86bc7fc · built from: my requests (chat) + GitHub issues #1–#12_
 
 ## 🎯 Final Goal
 A site where every 2bac student finds the national exams of their stream in one PDF per subject, usable offline, with the official cadre de référence. The exams are read by OCR (French, Arabic, English) to build a study guide per subject. The goal isn't to finish the whole exam: it is to get the highest grade in a limited time of 4 h, 3 h or 2 h, depending on the subject.
@@ -14,7 +14,7 @@ A site where every 2bac student finds the national exams of their stream in one 
 
 ### Now
 - [ ] **T001** — Poly of Maths SM BIOF, two versions — the pilot for all other subjects · `(#9, #10, chat)`
-  - [ ] Put the official answer keys of 2010–2018 inside
+  - [x] 33 papers from 2010 to 2026 and 24 official answer keys inside
   - [ ] Merge PR #9
 
 ### Next
