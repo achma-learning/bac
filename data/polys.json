@@ -1,35 +1,55 @@
 [
  {
-  "slug": "maths-sm",
+  "slug": "svt-sm",
   "section": "2bac-sm",
-  "module": "Maths",
-  "label": "SM",
-  "name": "Mathématiques",
+  "module": "SVT",
+  "label": "SM A",
+  "name": "Sciences de la vie et de la Terre",
   "option": "option française (BIOF)",
-  "sessions": 33,
-  "from": 2010,
+  "sessions": 21,
+  "from": 2016,
   "to": 2026,
-  "cadre": "cadre.html?maths-sm",
+  "cadre": "cadre.html?svt-sm",
   "versions": [
    {
     "name": "Sujets",
-    "file": "poly/2bac-sm/Maths-SM-BIOF_Sujets.pdf",
-    "pages": 164,
-    "size": 23365988
+    "file": "poly/2bac-sm/SVT-SM-BIOF_Sujets.pdf",
+    "pages": 109,
+    "size": 19745065
    },
    {
     "name": "Sujets + corrigés",
-    "file": "poly/2bac-sm/Maths-SM-BIOF_Sujets-Corriges.pdf",
-    "pages": 251,
-    "size": 33879433
+    "file": "poly/2bac-sm/SVT-SM-BIOF_Sujets-Corriges.pdf",
+    "pages": 184,
+    "size": 34222850
    }
-  ],
-  "solutions": {
-   "author": "Pr Badr Eddine El Fatihi",
-   "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf",
-   "from": 2015,
-   "to": 2020
-  }
+  ]
+ },
+ {
+  "slug": "pc-sp",
+  "section": "2bac-sp",
+  "module": "Physique-Chimie",
+  "label": "SP",
+  "name": "Physique-Chimie",
+  "option": "option française (BIOF)",
+  "sessions": 38,
+  "from": 2008,
+  "to": 2026,
+  "cadre": "cadre.html?pc-sp",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac-sp/Physique-Chimie-SP-BIOF_Sujets.pdf",
+    "pages": 271,
+    "size": 31477375
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac-sp/Physique-Chimie-SP-BIOF_Sujets-Corriges.pdf",
+    "pages": 378,
+    "size": 38852838
+   }
+  ]
  },
  {
   "slug": "pc-sm",
@@ -47,13 +67,157 @@
     "name": "Sujets",
     "file": "poly/2bac-sm/Physique-Chimie-SM-BIOF_Sujets.pdf",
     "pages": 319,
-    "size": 42483093
+    "size": 42484040
    },
    {
     "name": "Sujets + corrigés",
     "file": "poly/2bac-sm/Physique-Chimie-SM-BIOF_Sujets-Corriges.pdf",
-    "pages": 456,
-    "size": 58380071
+    "pages": 469,
+    "size": 60396462
+   }
+  ]
+ },
+ {
+  "slug": "anglais",
+  "section": "2bac-sm",
+  "module": "Anglais",
+  "label": "",
+  "name": "Anglais",
+  "option": "même examen pour toutes les filières scientifiques",
+  "sessions": 36,
+  "from": 2008,
+  "to": 2026,
+  "cadre": "cadre.html?anglais",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac/Anglais-Sciences_Sujets.pdf",
+    "pages": 182,
+    "size": 27741859
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac/Anglais-Sciences_Sujets-Corriges.pdf",
+    "pages": 218,
+    "size": 35639087
+   }
+  ],
+  "sections": [
+   "2bac-sm",
+   "2bac-sp"
+  ]
+ },
+ {
+  "slug": "philo",
+  "section": "2bac-sm",
+  "module": "Philosophie",
+  "label": "",
+  "name": "Philosophie",
+  "option": "même examen pour toutes les filières scientifiques",
+  "sessions": 32,
+  "from": 2009,
+  "to": 2025,
+  "cadre": "cadre.html?philo",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac/Philosophie-Sciences_Sujets.pdf",
+    "pages": 38,
+    "size": 9382190
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac/Philosophie-Sciences_Sujets-Corriges.pdf",
+    "pages": 183,
+    "size": 26451953
+   }
+  ],
+  "sections": [
+   "2bac-sm",
+   "2bac-sp"
+  ]
+ },
+ {
+  "slug": "maths-sm",
+  "section": "2bac-sm",
+  "module": "Maths",
+  "label": "SM",
+  "name": "Mathématiques",
+  "option": "option française (BIOF)",
+  "sessions": 34,
+  "from": 2010,
+  "to": 2026,
+  "cadre": "cadre.html?maths-sm",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac-sm/Maths-SM-BIOF_Sujets.pdf",
+    "pages": 168,
+    "size": 23883376
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac-sm/Maths-SM-BIOF_Sujets-Corriges.pdf",
+    "pages": 268,
+    "size": 35727012
+   }
+  ],
+  "solutions": {
+   "author": "Pr Badr Eddine El Fatihi",
+   "url": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FMaths%2FNationaux%2Fcorrectione%20exam%20maths%202015-2021.pdf",
+   "from": 2015,
+   "to": 2020
+  }
+ },
+ {
+  "slug": "svt-sp",
+  "section": "2bac-sp",
+  "module": "SVT",
+  "label": "SP",
+  "name": "Sciences de la vie et de la Terre",
+  "option": "option française (BIOF)",
+  "sessions": 22,
+  "from": 2016,
+  "to": 2026,
+  "cadre": "cadre.html?svt-sp",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac-sp/SVT-SP-BIOF_Sujets.pdf",
+    "pages": 147,
+    "size": 23667068
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac-sp/SVT-SP-BIOF_Sujets-Corriges.pdf",
+    "pages": 227,
+    "size": 33689219
+   }
+  ]
+ },
+ {
+  "slug": "maths-sx",
+  "section": "2bac-sp",
+  "module": "Maths",
+  "label": "SP et SVT",
+  "name": "Mathématiques",
+  "option": "option française (BIOF)",
+  "sessions": 20,
+  "from": 2016,
+  "to": 2026,
+  "cadre": "cadre.html?maths-sx",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac-sp/Maths-Sciences-experimentales-BIOF_Sujets.pdf",
+    "pages": 87,
+    "size": 11935797
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac-sp/Maths-Sciences-experimentales-BIOF_Sujets-Corriges.pdf",
+    "pages": 131,
+    "size": 18850789
    }
   ]
  }
