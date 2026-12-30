@@ -1,5 +1,5 @@
 "use strict";
-const TITLES = { "1bac": "1re année du bac", "2bac-sm": "2e année du bac, sciences maths", "concours": "Concours d'accès" };
+const TITLES = { "1bac": "1re année du bac", "2bac-sm": "2e année du bac, sciences maths", "2bac-sp": "2e année du bac, sciences physiques", "concours": "Concours d'accès" };
 const AUDIO = /\.(m4a|mp3|ogg|opus|wav|flac)$/i;
 // Files Internet Archive adds to every item.
 const SYSTEM = /(_(meta|files|reviews)\.xml|_meta\.sqlite|_archive\.torrent|^__ia_thumb\.jpg)$/i;

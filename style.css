@@ -18,7 +18,7 @@ td a { display:block; padding:3px 0; color:var(--accent); }
 #hint:empty { display:none; }
 .note { margin:4px 0 0; white-space:pre-line; overflow-wrap:anywhere; }
 .note a { color:var(--accent); }
-nav { display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; }
+nav { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:12px; }
 nav a { padding:14px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:inherit; text-decoration:none; }
 nav a:hover { border-color:var(--accent); }
 nav a[aria-current] { background:var(--accent); border-color:var(--accent); color:var(--on); }
