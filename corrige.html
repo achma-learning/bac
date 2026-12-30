@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solution détaillée</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Solution détaillée</h1>
+<p id="text">Ouverture de la solution…</p>
+<p><a href="index.html">Retour au site</a></p>
+<script>
+// Stable addresses for the links and QR codes printed in the polys: corrige.html?maths-sm-2019N.
+// data/solutions.json says where each one leads; tools/poly/build.py writes it.
+const text = document.getElementById("text");
+const key = location.search.slice(1).split("&")[0];
+fetch("data/solutions.json").then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`)))).then((links) => {
+  if (Object.hasOwn(links, key)) location.replace(links[key]);
+  else text.textContent = "Cette solution n'est pas disponible.";
+}).catch(() => { text.textContent = "Impossible d'ouvrir la solution. Réessayez plus tard."; });
+</script>
+</body>
+</html>

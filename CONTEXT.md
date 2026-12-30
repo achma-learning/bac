@@ -1,5 +1,5 @@
 # Bac Maroc — AI Context File
-_Last synced: 2026-12-30 @ 86bc7fc_
+_Last synced: 2026-12-30 @ f015283_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** a free website where Moroccan high-school students find past exams, official programmes and lessons, sorted by stream and subject.
@@ -7,12 +7,12 @@ _Last synced: 2026-12-30 @ 86bc7fc_
 - **Who uses it:** the public. The site is at https://achma-learning.github.io/bac/, so a wrong year or a wrong stream misleads a real student.
 - **Vibe:** small personal project with no build step, growing toward "help students get the highest grade", not just "a list of files".
 
-**Words you will meet:** *2bac* = final year · *SM* = sciences maths (A and B) · *SP* = sciences physiques · *BIOF* = taught in French · *normale / rattrapage* (N / R) = main and retake sessions · *cadre de référence* = the official exam programme with the weight of each chapter · *éléments de réponse* = the official answer key · *poly* = our printable exam book.
+**Words you will meet:** *2bac* = final year · *SM* = sciences maths (A and B) · *SP* = sciences physiques · *BIOF* = taught in French · *normale / rattrapage* (N / R) = main and retake sessions · *cadre de référence* = the official exam programme with the weight of each chapter · *éléments de réponse* = the official answer key · *poly* = our printable exam book: all the exams of a subject in one PDF. The site never says "poly"; it says "Examens nationaux / régionaux" or "tous les examens".
 
 ## 2. How To Run It
 - **Setup once:** nothing to install for the website.
 - **Run dev:** `python3 -m http.server`, then open http://localhost:8000. Opening `index.html` directly does not work, because the page fetches JSON files.
-- **Build a poly:** `python3 tools/poly/build.py maths-sm.json /tmp/poly-cache` (needs the tools listed in §3). It writes `poly/…pdf` and `data/polys.json`.
+- **Build a poly:** `python3 tools/poly/build.py maths-sm.json /tmp/poly-cache` (needs the tools listed in §3). It writes `poly/…pdf`, `data/polys.json` and `data/solutions.json`.
 - **Deploy:** GitHub Pages serves the site; there is no workflow in the repo. The live site shows what is on `main`. _Pages settings themselves: not yet figured out (no access)._
 - **Required env vars:** none.
 
@@ -26,13 +26,14 @@ _Last synced: 2026-12-30 @ 86bc7fc_
 - `index.html` — **open this first.** Empty shell; it loads the three scripts below in order.
 - `config.js` — the content: which files, zips and notes belong to each section. Most content changes happen only here.
 - `organize.js` — decides where each file goes (kind, subject, title, year, session) from its **name**. Order in `KNOWN` is the order on the page.
-- `app.js` — pages and cards. The address picks the page: `#`, `#2bac-sm`, `#2bac-sm/maths`, `#polys`.
+- `app.js` — pages and cards. The address picks the page: `#`, `#2bac-sm`, `#2bac-sm/maths`, `#examens` (the PDFs of all exams, grouped by year; `#polys` still leads there).
 - `style.css` — one stylesheet, light and dark.
 - `cadre.html` — stable addresses for printed QR codes, such as `cadre.html?maths-sm`.
+- `corrige.html` — the same for teachers' solutions, such as `corrige.html?maths-sm-2019N`. It reads `data/solutions.json`.
 - `data/supports-lycee-maroc-2023.json` — index of the archive.org zip, made by `tools/build_catalog.py`.
-- `data/polys.json` — the poly cards. Written by the builder; don't edit by hand.
+- `data/polys.json`, `data/solutions.json` — the poly cards and the solution links. Written by the builder; don't edit by hand.
 - `files/2bac/Cadres de référence 2025/` — official 2025 programmes, SM and SP, BIOF and Arabic.
-- `tools/poly/maths-sm.json` — everything specific to one subject: guide text, sessions, sources, page of each exercise.
+- `tools/poly/maths-sm.json` — everything specific to one subject: guide text, sessions, sources, page of each exercise, page of each solution.
 - `tools/poly/build.py`, `poly.css`, `render.js` — turn that JSON into two PDFs.
 
 ## 5. Rules For Editing This Code
@@ -41,12 +42,12 @@ _Last synced: 2026-12-30 @ 86bc7fc_
 - Name files by the existing patterns, or `organize.js` will misplace them: `(PC) 2022 N c.pdf`, `Cadre 2025 - Maths - SM - BIOF.pdf`.
 - A new file in the repo also needs its line in `config.js`, with its real size.
 - **Open every document before publishing it.** Check stream, year, session, page order and readable symbols. Web titles are often wrong.
-- Include documents of the ministry (papers, official keys). Link to corrigés written by teachers; don't copy them.
+- Include documents of the ministry (papers, official keys). Link to corrigés written by teachers; don't copy them into our PDFs without their permission.
 - In a poly JSON, the points of a session must add up to 20 (23.5 in 2020, where one exercise is a choice).
 - Wait 10 seconds between AlloSchool requests (its robots.txt); `build.py` already does.
 
 ## 6. Fragile Bits & Landmines
-- **Printed QR codes point to `cadre.html?<key>`.** Never rename that page or its keys. For a new edition, change only the paths inside it.
+- **Printed QR codes point to `cadre.html?<key>` and `corrige.html?<key>`.** Never rename these pages or their keys. If a file moves, change where the key leads.
 - **The poly has fixed page numbers.** Page counts are computed before rendering, and `render.js` stops the build if a page overflows. Fix the content or the CSS; don't remove the check.
 - **Symbols misprinted at the source:** several official files show `Î` for ∈ or `□` for ℝ. It is in the documents, not in our code. A `legend` on the session explains it. The wrong symbols differ from copy to copy, so look before reusing a legend.
 - **Page lists such as `[[1,null],[3,"L"]…]`** in a session repair scans that hold two pages per sheet or are out of order (rattrapage 2026).
@@ -56,8 +57,8 @@ _Last synced: 2026-12-30 @ 86bc7fc_
 - **`skip` in `config.js`** hides zip files that are already stored in the repo.
 
 ## 7. Current State
-- **Last shipped (on branch `claude/fervent-bohr-qghxrp`, PR #9, not merged):** 2025 cadres for SM and SP, the 2bac-sp section, the new card-based site, the poly builder, and the Maths SM poly: 33 sessions from 2010 to 2026, with the official answer key for 24 of them.
-- **Working on now:** nothing in progress; PR #9 waits for review and merge.
+- **Last shipped (PR #9, live):** card-based site, 2bac-sp section, 2025 cadres for SM and SP, poly builder, and the Maths SM poly: 33 sessions from 2010 to 2026, with the official answer key for 24 of them.
+- **Working on now:** links to Pr El Fatihi's full solutions for Maths SM 2015–2020, and the page "Examens nationaux / régionaux" (it was "Polys").
 - **Next up:** see `TRAJECTORY.md`.
 - **Other open work:** PR #8 (calculator link) edits `config.js` too and overlaps with a note already on `main`.
 

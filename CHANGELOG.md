@@ -13,7 +13,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ---
 
 ## [Unreleased]
-_On branch `claude/fervent-bohr-qghxrp` (PR #9), not on `main` yet._
+_On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
+
+### Added
+- Maths SM 2015–2020: a sheet per session with a link and QR code to Pr El Fatihi's full solution, because official keys mostly give points and hints. ✅ verified (e1829a5): 18 QR codes decoded. `(e1829a5)`
+- `corrige.html?<key>` and `data/solutions.json`: stable addresses for these links, so printed copies survive if the file moves. `(e1829a5)`
+
+### Changed
+- The page "Polys" is now "Examens nationaux / régionaux" (`#examens`), grouped by year, a clearer name for students. `#polys` still works. `(e1829a5)`
+
+### Fixed
+- Symbol key at the foot of some exam pages did not explain `ò`, `å` and `Û` — ∫, Σ and ⇔ were missing from the list. `(e1829a5)`
+
+---
+
+## 2026-12-30 — card-based site and first exam book
+_Merged in PR #9 (`f015283`). Entries moved here from `[Unreleased]`._
 
 ### Added
 - Section `2bac-sp` (sciences physiques): this stream had no place on the site. `(a5a4a86)`

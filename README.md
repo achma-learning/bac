@@ -10,14 +10,14 @@
 
 A free website for students of the 1re and 2e année du bac, mostly in sciences. Each subject has one page with its official programme (*cadre de référence*), its national exams and its lessons. Entrance exams (*concours*) are sorted by school.
 
-What makes it different is the **poly**: every national exam of a subject in one PDF that works offline. You get:
+What makes it different is the **exam book**: every national exam of a subject in one PDF that works offline. You get:
 
 - a clickable table of contents, and a button back to it on every page
 - a one-page guide: time, points per chapter, what keeps coming back
 - the exercises sorted by chapter, with their page numbers
 - two versions: papers only, to train like on exam day, or papers with the official answers
 
-The first poly is Maths for sciences maths (BIOF). The site itself is in French, with some files in Arabic and English.
+The first book is Maths for sciences maths (BIOF). The site itself is in French, with some files in Arabic and English.
 
 ## Install & run
 
@@ -36,7 +36,7 @@ Then open http://localhost:8000. It is plain HTML, CSS and JavaScript, with no b
 Say you are in 2bac sciences maths and you want to revise complex numbers:
 
 1. Open **2bac SM → Maths**.
-2. In the poly card, open **Sujets**.
+2. In the card *Mathématiques : tous les examens*, open **Sujets**.
 3. Tap **Exercices par domaine**, then an exercise under *Nombres complexes*.
 4. Tap **Sommaire** at the top of any page to go back.
 
@@ -59,7 +59,7 @@ If the files are in a zip on Internet Archive, build an index of it from a local
 python3 tools/build_catalog.py my-item my-file.zip > data/my-item.json
 ```
 
-## Build a poly
+## Build an exam book
 
 The text and sources of a subject are in `tools/poly/<subject>.json`. You need Python 3 with `pypdf`, `Pillow`, `reportlab` and `qrcode`, Node with Playwright, and the Inter font.
 
@@ -67,11 +67,11 @@ The text and sources of a subject are in `tools/poly/<subject>.json`. You need P
 python3 tools/poly/build.py maths-sm.json /tmp/poly-cache
 ```
 
-This writes the two PDFs in `poly/` and their card on the site.
+This writes the two PDFs in `poly/` and their card on the page *Examens nationaux / régionaux*.
 
 ## What's new
 
-**December 2026** — card-based site, 2025 official programmes for sciences maths and sciences physiques, and the first poly. [Full changelog →](./CHANGELOG.md)
+**December 2026** — card-based site, 2025 official programmes for sciences maths and sciences physiques, and the first exam book. [Full changelog →](./CHANGELOG.md)
 
 ## Why I built this
 
@@ -79,7 +79,7 @@ The goal isn't to finish the whole exam. It is to get the highest grade in the t
 
 ## About the documents
 
-Exam papers, official answers and programmes come from the Moroccan ministry of education. Corrections written by teachers belong to them, so the polys link to those instead of copying them. This site is not affiliated with the ministry.
+Exam papers, official answers and programmes come from the Moroccan ministry of education. Corrections written by teachers belong to them, so the books link to those instead of copying them. This site is not affiliated with the ministry.
 
 Found a mistake or a missing exam? [Open an issue](https://github.com/achma-learning/bac/issues).
 
