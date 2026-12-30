@@ -1,0 +1,1352 @@
+{
+ "lang": "ar",
+ "slug": "philo",
+ "name": "Philosophie",
+ "title": "الفلسفة",
+ "short": "الفلسفة",
+ "module": "Philosophie",
+ "label": "",
+ "stream": "الثانية باكالوريا",
+ "sections": [
+  "2bac-sm",
+  "2bac-sp"
+ ],
+ "section": "2bac-sm",
+ "filiere": "كل مسالك الشعب العلمية والتقنية",
+ "option": "نفس الامتحان لكل الشعب العلمية",
+ "card_option": "même examen pour toutes les filières scientifiques",
+ "file": "2bac/Philosophie-Sciences",
+ "source": "Kresco، tawjih.pro، akiracours.com",
+ "years": [
+  2025,
+  2009
+ ],
+ "one_exercise_per_domain": true,
+ "choice_always": true,
+ "choice_note": "موضوع واحد من ثلاثة",
+ "marking": [
+  [
+   "الفهم",
+   "تحديد الموضوع، وصياغة الإشكال وأسئلته",
+   4
+  ],
+  [
+   "التحليل",
+   "الأطروحة، والمفاهيم والعلاقات بينها، والحجاج",
+   5
+  ],
+  [
+   "المناقشة",
+   "قيمة الأطروحة وحدودها، ومواقف أخرى",
+   5
+  ],
+  [
+   "التركيب",
+   "خلاصة التحليل والمناقشة، ورأي شخصي مدعم",
+   3
+  ],
+  [
+   "الجوانب الشكلية",
+   "تماسك العرض، وسلامة اللغة، ووضوح الخط",
+   3
+  ]
+ ],
+ "guide": {
+  "facts": [
+   [
+    "المدة",
+    "ساعتان"
+   ],
+   [
+    "المعامل",
+    "2"
+   ],
+   [
+    "النقطة",
+    "على 20"
+   ],
+   [
+    "المطلوب",
+    "موضوع واحد من ثلاثة"
+   ]
+  ],
+  "goal": "الهدف ليس الكمال، بل جمع النقط",
+  "rule": "<b>كل جزء من الكتابة له نقطه في الإطار المرجعي.</b> لا تصرف وقتك كله على التحليل: خاتمة من بضعة أسطر، بخط واضح، قد تعطيك نقطا أكثر من صفحة إضافية.",
+  "passes": [
+   [
+    "1. اختر وصمم",
+    "20 دقيقة",
+    "اختر المفهوم الذي تعرفه أكثر، لا الموضوع الذي يبدو سهلا. سجل: الإشكال، الأطروحة، فيلسوفان، مثال واحد."
+   ],
+   [
+    "2. حرر",
+    "85 دقيقة",
+    "الفهم 15 دقيقة، التحليل 30، المناقشة 30، التركيب 10. حين ينتهي الوقت، انتقل إلى الجزء الموالي."
+   ],
+   [
+    "3. راجع",
+    "15 دقيقة",
+    "تأكد أن الأجزاء الأربعة موجودة، وأن بينها روابط. صحح اللغة، وارجع إلى السطر بين الفقرات."
+   ]
+  ],
+  "weights": [
+   {
+    "domain": "الفهم",
+    "weight": 20,
+    "points": "4",
+    "chapters": "المجال والموضوع 1 · الإشكال من خلال التقابل 2 · الأسئلة 1",
+    "why": "مقدمة قصيرة تحضر شكلها قبل الامتحان."
+   },
+   {
+    "domain": "التحليل",
+    "weight": 25,
+    "points": "5",
+    "chapters": "الأطروحة وعناصر الإشكال 2 · المفاهيم 2 · الحجاج 1",
+    "why": "عرّف كل مفهوم في جملة، ثم اشرح الأطروحة بمثال."
+   },
+   {
+    "domain": "المناقشة",
+    "weight": 25,
+    "points": "5",
+    "chapters": "قيمة الأطروحة وحدودها 3 · مواقف أخرى 2",
+    "why": "موقف مؤيد وموقف معارض يكفيان."
+   },
+   {
+    "domain": "التركيب",
+    "weight": 15,
+    "points": "3",
+    "chapters": "خلاصة التحليل والمناقشة 2 · رأي شخصي مبني 1",
+    "why": "سهل ومنسي: لا تخرج بدونه."
+   },
+   {
+    "domain": "الجوانب الشكلية",
+    "weight": 15,
+    "points": "3",
+    "chapters": "تماسك العرض 1 · سلامة اللغة 1 · وضوح الخط 1",
+    "why": "نقط لا تحتاج إلى حفظ."
+   }
+  ],
+  "skills": [
+   [
+    "السؤال",
+    "حدد التقابل",
+    "ما الذي يفترضه السؤال؟ وما نقيضه؟"
+   ],
+   [
+    "القولة",
+    "حدد الأطروحة",
+    "ثم اقرأ المطلب تحت القولة وأجب عنه"
+   ],
+   [
+    "النص",
+    "المادة أمامك",
+    "المفاهيم والحجج موجودة في النص، اشرحها"
+   ]
+  ],
+  "target": "النسب والنقط من الإطار المرجعي 2025، وتفصيلها من عناصر الإجابة الرسمية لنفس السنة. المدد نصائح: تدرب بالساعة وغيّرها حسب سرعتك.",
+  "findings": [
+   [
+    "ابدأ المراجعة بمجزوءة المعرفة",
+    "النظرية والتجربة، والحقيقة: على الأقل موضوع واحد منهما في 31 دورة من 32، وفي كل الدورات 14 منذ 2018."
+   ],
+   [
+    "ثم أضف مفهوما ثالثا",
+    "مع الغير أو الدولة، نجد موضوعا في كل الدورات 32. لا أحد يضمن الدورة القادمة، لكن هذا هو الترتيب الأفضل."
+   ],
+   [
+    "المفهوم الأكثر حضورا",
+    "النظرية والتجربة: 22 دورة من 32. ثم الغير 15، والحقيقة والدولة والشخص 12، والعدالة 11."
+   ],
+   [
+    "ثلاثة مواضيع، ثلاثة مفاهيم",
+    "في كل دورة، لكل موضوع مفهوم مختلف. لذلك لك دائما اختيار."
+   ],
+   [
+    "الأقل حضورا",
+    "الحرية 7 دورات، والواجب 5. راجعهما بعد الباقي، ولا تنسهما: كلاهما في البرنامج."
+   ],
+   [
+    "الشكل لا يتغير",
+    "سؤال مفتوح، ثم قولة مع مطلب، ثم نص للتحليل والمناقشة."
+   ]
+  ],
+  "tips": [
+   "جوابك مختلف عن الدرس؟ توجيهات التصحيح 2025 تطلب مراعاة المجهود الشخصي المبني، وتمنع وضع سقف للنقطة.",
+   "نسيت اسم الفيلسوف؟ اكتب فكرته بدون اسم، ولا تخترع اسما.",
+   "لا تعرف موقفا معارضا؟ اطرح سؤالا: هل تصدق الأطروحة في كل الحالات؟ وأعط مثالا مضادا من الحياة.",
+   "لم تفهم النص كله؟ ابحث عن الجملة التي يدافع عنها الكاتب، وعن أدوات الربط: لأن، لكن، إذن.",
+   "لا تترك أي جزء فارغا: سطران في التركيب أفضل من لا شيء."
+  ],
+  "cadre": {
+   "title": "الإطار المرجعي 2025",
+   "text": "البرنامج الرسمي لهذا الامتحان.",
+   "url": "https://achma-learning.github.io/bac/cadre.html?philo"
+  }
+ },
+ "domain_pages": [
+  [
+   "النظرية والتجربة",
+   "الحقيقة"
+  ],
+  [
+   "الغير",
+   "الدولة"
+  ],
+  [
+   "الحق والعدالة",
+   "الشخص",
+   "الحرية",
+   "الواجب"
+  ]
+ ],
+ "domains_title": "المواضيع حسب المفهوم",
+ "sessions": [
+  {
+   "id": "2025N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2025-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "بمَ تكتسب النظرية طابعها العلمي؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحرية",
+     "points": 20,
+     "page": 1,
+     "topic": "«إذا فعل كل مواطن ما يحلو له فلن تكون هناك حرية أبدا»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "الحواس معيارا للحقيقة"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2025-scientifique-technique-originel-philosophie-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2024N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2024-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل تتحقق العدالة بالمساواة التامة بين الناس أم بإنصاف فئات منهم فحسب؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "«إنني عاجز عن تكوين معرفة أكيدة عن الغير لأنني لا أدري ما يدور بداخله»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "معيار صدق النظريات: التجربة أم الانسجام؟"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl7vcbp00xz8tiwy80jhfwv/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2024R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2024-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل السعي إلى الحقيقة منزه عن كل منفعة؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "«كل حديث عن سلطة خالية من العنف هو حديث عديم المعنى»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الحرية",
+     "points": 20,
+     "page": 1,
+     "topic": "حريتي وحرية الآخرين"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl7whlj01en8tiww4f7fmcl/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2023N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2023-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الواجب",
+     "points": 20,
+     "page": 1,
+     "topic": "هل الخوف من العقاب هو مصدر القيام بالواجب؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "«كل دولة تولد عن طريق العنف، ولا يمكن لسلطتها أن تدوم إلا بواسطة العنف»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "الحقيقة تطابق أحكامنا مع طبيعة الأشياء"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl7xbm601ns8tiwh5qiqxs7/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2023R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2023-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل الحق هو ما تقره القوانين الوضعية؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "«تتبوأ النظرية، في جميع مجالات المعرفة، مرتبة أعلى من التجربة»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الواجب",
+     "points": 20,
+     "page": 1,
+     "topic": "الفعل بدافع الواجب والفعل المطابق للواجب"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl7z3xf02c18tiwixhjl874/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2022N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2022-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل تتطابق غاية الدولة دائما مع غاية المواطنين؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "«لا شيء يدعونا إلى احترام الشخص وتقديره سوى سلطته وثروته المادية»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "أولوية النظريات على الملاحظات والتجارب"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl81sdz034k8tiwqztmyl23/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2022R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2022-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "هل تتعذر معرفة الغير معرفة موضوعية؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "«لا ينبغي الخلط بين الحقيقة ورأي الأغلبية»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "العدالة الشكلية والفروق بين الأفراد"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl83s3w03wb8tiwg5tdok5o/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2021N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2021-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل اللجوء إلى العنف ينفي عن الدولة صفة دولة الحق؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "«لم أسمع قط عن أي نظرية كبرى طرحت على أساس من التجربة فحسب، فالنظرية هي التي تأتي أولا»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "محبة الغير: القريب والغريب"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl853cr04eu8tiw9u0nn21q/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2021R",
+   "src": "https://app.akiracours.com/api/exam-papers/cmxl869xk04up8tiwx0bg857d/pdf?lang=ar",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل يمكن بناء النظرية العلمية بمعزل عن الوقائع؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "«إن خبرات الحواس لا تعطينا، أبدا، حقائق يقينية»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "هوية الشخص: الذاكرة أم الجسد؟"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl869xk04up8tiwx0bg857d/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2020N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2020-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل العقل أساس بناء النظرية العلمية؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "«لا نستطيع القول، أبدا، إن الرأي حقيقي»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "كرامة الشخص وقيمته المطلقة"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl88gnp05op8tiwq9zecj2f/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2020R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2020-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "هل التواصل هو أساس العلاقة مع الغير؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "«لا يوجد معيار آخر لعلمية النظرية سوى تطابقها التام مع الظواهر في الخارج»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "الفرد جزء من الدولة"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl898z005xo8tiwypdgspav/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2019N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2019-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل تنحصر غاية الدولة في ضمان أمن وطمأنينة الأفراد؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "«لا يعرف الإنسان الغير مثل معرفته للأشياء، وإنما يعرفه بوصفه شبيها له»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "الاعتماد المتبادل بين النظرية والوقائع"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-scientifique-technique-originel-philosophie-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2018N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2018-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل اللجوء إلى التجربة هو الذي يضمن علمية النظريات العلمية؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "«للدولة، على وجه العموم، غاية نبيلة هي إحلال القانون، في مجال التعامل بين الناس، محل القوة»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "العلاقة مع الغير والمصلحة الشخصية"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4g1i90098z5auoa3u7p8e/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2018R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2018-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل في اللجوء إلى الإنصاف إخلال بالعدالة؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "«من الواضح أن الإنسان وُجد ليفكر؛ وفي هذا كل كرامته وكل قيمته»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "الحواس مصدرا لمعرفة الحقيقة"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4j2st00ziz5auhwhv3drx/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2017N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2017-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل تشكل خدمة المواطنين غاية الدولة؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحرية",
+     "points": 20,
+     "page": 1,
+     "topic": "«لا يوجد شخص حر، ولا يمكن أن يوجد أبدا»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "البداهة معيار كل حقيقة"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4k288018dz5auw469eumk/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2017R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2017-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "هل الصداقة هي الوجه الوحيد للعلاقة مع الغير؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "«إن النظرية توجه العمل التجريبي من بداية تصوره حتى نهايته في المختبر»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "الدولة سلطة فعلية ومنظمة"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4n2ut01xlz5au7xfuzm7e/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2016N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2016-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل يمكن اعتبار التطابق مع الواقع معيارا وحيدا للحقيقة؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "«العدالة هي المساواة»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "الأنا: الذكريات والتجارب"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2016-scientifique-technique-originel-philosophie-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2016R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2016-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الواجب",
+     "points": 20,
+     "page": 1,
+     "topic": "هل يتعارض الواجب مع الحرية؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "«لا يتحقق وعيي بذاتي إلا بوجود الغير»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "حرية الفرد داخل الدولة وخارجها"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4sscn0319z5auzch7e6li/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2015N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2015-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل تتحقق العدالة بالمساواة الكاملة بين الناس؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "«عندما أرفض أن أعامل بوصفي شيئا، فإنني أؤكد ذاتي باعتباري شخصا»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل يمكن الاكتفاء بالتجربة؟"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4ujj503d2z5auagknwthe/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2015R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2015-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل يمكن بناء الحقيقة على أساس العقل وحده؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "«تُعلّمني نظرة الغير إليّ تفحّص مشاعري والحكم على أفعالي»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الواجب",
+     "points": 20,
+     "page": 1,
+     "topic": "الواجب الأخلاقي والإكراه الاجتماعي"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4xzeo047xz5aumu99weoc/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2014N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2014-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل يمكن لنظرية لا تؤكدها التجربة أن تكون علمية؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "«ليس الغير مستعصيا على المعرفة»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "المجتمع المدني وحالة الطبيعة"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4yf4r04dcz5auy9a898qe/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2014R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2014-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "لمَ لا ينبغي اعتبار الشخص وسيلة؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "«حيث لا يوجد قانون يخضع له الناس جميعا لا توجد عدالة»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل نستطيع الوصول إلى الحقيقة؟"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm51c7g052fz5au9hcukgb7/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2013N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2013-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "هل يمكن معرفة الغير عن طريق المماثلة بيني وبينه؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحرية",
+     "points": 20,
+     "page": 1,
+     "topic": "«نحتاج للحرية كي تمنع الدولة من سوء استخدام سلطتها، كما نريد من الدولة أن تمنع سوء استخدام الحرية»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الحقيقة",
+     "points": 20,
+     "page": 1,
+     "topic": "الحواس والعقل في معرفة الحقائق"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm52pim05blz5auf78en9t5/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2013R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2013-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل يمكن اعتبار الحق معيارا للعدالة؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "«يؤدي الغير في حياة الفرد، دائما، دور النموذج أو الشريك أو الخصم»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "شروط التجربة العلمية"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm555n005zgz5auvqebzwiw/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2012N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2012-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الدولة",
+     "points": 20,
+     "page": 1,
+     "topic": "لمَ الدولة؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "«يمكن اختبار علمية نظرية ما بواسطة التجربة، غير أن طريق التجربة لا يقودنا إلى إبداع النظرية»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "الذاكرة وهوية الشخص"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm57k7g06mfz5aub1tp6lir/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2012R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2012-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "من أين يستمد الشخص قيمته؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحرية",
+     "points": 20,
+     "page": 1,
+     "topic": "«إلى جانب الضرورة تقف الحرية»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "الاستنباط الرياضي والملاحظة في العلم"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm58zvs06zez5auvsvxieq4/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2011N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2011-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "هل معرفتي بذاتي تمكنني فعلا من معرفة الغير؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "«على كل فرد، إن أراد أن يكون عادلا، أن يطلب من القاضي معاقبة من ظلمه لا بدافع الانتقام بل رغبة في الدفاع عن العدالة»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "الفكرة والحادثة في البحث التجريبي"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm5a3op078mz5aupv8yypkf/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2011R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2011-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحرية",
+     "points": 20,
+     "page": 1,
+     "topic": "هل تتنافى الحرية مع القوانين؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "«على الرغم من أن كل معرفتنا تبدأ مع التجربة فإنها مع ذلك لا تنبثق بأسرها من التجربة»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "دور الغير في الوعي بالذات"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm5d2iy0808z5au9pp532h7/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2010N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2010-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "هل يمكن الاعتراض على القانون باسم الحق؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "«لكي يكون المجرب جديرا بهذه الصفة، عليه أن يكون منظرا وممارسا في الوقت نفسه...»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "هوية الشخص: الجسد والذاكرة"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxp3q0fj03pkjiem77wi1ydd/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2010R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2010-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "ما الذي يجعل من نظرية ما نظرية علمية؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "«تعتبر الكائنات العاقلة أشخاصا، لأن طبيعتها تجعل منها غايات في ذاتها»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الواجب",
+     "points": 20,
+     "page": 1,
+     "topic": "احترام القاعدة الخلقية"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxp3u7zw04lzjiemoek6tilw/pdf?lang=ar&doc=key"
+   }
+  },
+  {
+   "id": "2009N",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2009-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الشخص",
+     "points": 20,
+     "page": 1,
+     "topic": "هل تنحصر هوية الشخص وقيمته في الجسد؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "الحق والعدالة",
+     "points": 20,
+     "page": 1,
+     "topic": "«يقتضي مبدأ العدالة تحقيق المساواة، إلا في الحالة التي تكون فيها اللامساواة مفيدة اجتماعيا»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "الخيال والفرضية في بناء النظرية"
+    }
+   ]
+  },
+  {
+   "id": "2009R",
+   "src": "https://kresco.ma/annales-bac/files/philosophie-2bac-2009-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "السؤال",
+     "domain": "الحرية",
+     "points": 20,
+     "page": 1,
+     "topic": "هل الخضوع للقوانين يلغي حرية الإنسان؟"
+    },
+    {
+     "n": 2,
+     "name": "القولة",
+     "domain": "النظرية والتجربة",
+     "points": 20,
+     "page": 1,
+     "topic": "«ليست النظرية معرفة، بل ما يتيح المعرفة...»"
+    },
+    {
+     "n": 3,
+     "name": "النص",
+     "domain": "الغير",
+     "points": 20,
+     "page": 1,
+     "topic": "الذات لا توجد بدون الغير"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxp3uqf404r0jiem0z0uz8fi/pdf?lang=ar&doc=key"
+   }
+  }
+ ],
+ "online": {
+  "2025N": {
+   "corrige": "https://www.alloschool.com/element/146061"
+  },
+  "2024N": {
+   "corrige": "https://www.alloschool.com/element/146025"
+  },
+  "2024R": {
+   "corrige": "https://www.alloschool.com/element/146043"
+  },
+  "2023N": {
+   "corrige": "https://www.alloschool.com/element/142705"
+  },
+  "2023R": {
+   "corrige": "https://www.alloschool.com/element/142723"
+  },
+  "2022N": {
+   "corrige": "https://www.alloschool.com/element/142678"
+  },
+  "2022R": {
+   "corrige": "https://www.alloschool.com/element/142687"
+  },
+  "2021N": {
+   "corrige": "https://www.alloschool.com/element/142741"
+  },
+  "2021R": {},
+  "2020N": {
+   "corrige": "https://www.alloschool.com/element/110105"
+  },
+  "2020R": {
+   "corrige": "https://www.alloschool.com/element/110134"
+  },
+  "2019N": {
+   "corrige": "https://www.alloschool.com/element/110143"
+  },
+  "2018N": {
+   "corrige": "https://www.alloschool.com/element/65600"
+  },
+  "2018R": {},
+  "2017N": {
+   "corrige": "https://www.alloschool.com/element/35369"
+  },
+  "2017R": {
+   "corrige": "https://www.alloschool.com/element/35387"
+  },
+  "2016N": {
+   "corrige": "https://www.alloschool.com/element/22235"
+  },
+  "2016R": {
+   "corrige": "https://www.alloschool.com/element/22257"
+  },
+  "2015N": {
+   "corrige": "https://www.alloschool.com/element/22191"
+  },
+  "2015R": {
+   "corrige": "https://www.alloschool.com/element/22213"
+  },
+  "2014N": {
+   "corrige": "https://www.alloschool.com/element/5560"
+  },
+  "2014R": {
+   "corrige": "https://www.alloschool.com/element/22169"
+  },
+  "2013N": {
+   "corrige": "https://www.alloschool.com/element/5556"
+  },
+  "2013R": {
+   "corrige": "https://www.alloschool.com/element/5558"
+  },
+  "2012N": {
+   "corrige": "https://www.alloschool.com/element/5552"
+  },
+  "2012R": {
+   "corrige": "https://www.alloschool.com/element/5554"
+  },
+  "2011N": {
+   "corrige": "https://www.alloschool.com/element/5548"
+  },
+  "2011R": {
+   "corrige": "https://www.alloschool.com/element/5550"
+  },
+  "2010N": {
+   "corrige": "https://www.alloschool.com/element/5544"
+  },
+  "2010R": {
+   "corrige": "https://www.alloschool.com/element/5546"
+  },
+  "2009N": {
+   "corrige": "https://www.alloschool.com/element/5540"
+  },
+  "2009R": {
+   "corrige": "https://www.alloschool.com/element/5542"
+  }
+ }
+}

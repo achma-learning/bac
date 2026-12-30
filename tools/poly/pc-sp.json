@@ -1,0 +1,1788 @@
+{
+ "slug": "pc-sp",
+ "name": "Physique-Chimie",
+ "short": "Physique-Chimie",
+ "module": "Physique-Chimie",
+ "label": "SP",
+ "stream": "2BAC SP",
+ "section": "2bac-sp",
+ "filiere": "Sciences physiques",
+ "option": "option française (BIOF)",
+ "file": "2bac-sp/Physique-Chimie-SP-BIOF",
+ "source": "Kresco, BacGuide, tawjih.pro et akiracours.com",
+ "years": [
+  2026,
+  2008
+ ],
+ "included_in": "l’exercice d’ondes",
+ "one_exercise_per_domain": true,
+ "guide": {
+  "facts": [
+   [
+    "Durée",
+    "3 h"
+   ],
+   [
+    "Coefficient",
+    "7"
+   ],
+   [
+    "Note",
+    "sur 20"
+   ],
+   [
+    "Exercices",
+    "4 ou 5 : chimie d’abord"
+   ]
+  ],
+  "goal": "le but n’est pas de tout finir",
+  "rule": "<b>1 point = 9 min en moyenne.</b> Une question à 0,25 point mérite donc 2 min, à 0,5 point 4 min 30, à 1 point 9 min. Au-delà, passez à la suivante : vos minutes rapportent plus ailleurs.",
+  "passes": [
+   [
+    "1. Récolter",
+    "10 min de lecture + 1 h 15",
+    "Dans chaque exercice, faites tout ce que vous savez faire tout de suite. Laissez de la place et sautez le reste sans hésiter."
+   ],
+   [
+    "2. Construire",
+    "1 h",
+    "Revenez aux questions que vous savez démarrer, en commençant par celles qui valent le plus."
+   ],
+   [
+    "3. Grappiller",
+    "25 min + 10 min de relecture",
+    "Sur ce qui reste, écrivez une loi, une formule, une étape. Puis relisez les réponses faciles : un point perdu y coûte cher."
+   ]
+  ],
+  "weights": [
+   {
+    "domain": "Chimie",
+    "weight": 33,
+    "points": "7",
+    "chapters": "Transformations rapides et lentes (6 %) ; non totales (10 %) ; sens d’évolution (10 %) ; contrôle de l’évolution (7 %)",
+    "why": "Le plus de points et le plus prévisible : acide-base, puis pile ou électrolyse."
+   },
+   {
+    "domain": "Ondes et nucléaire",
+    "weight": 19,
+    "points": "2,5 à 5,5",
+    "chapters": "Ondes mécaniques et lumineuses (11 %) ; décroissance, noyaux, masse et énergie (8 %)",
+    "why": "Exercices courts, peu de formules, questions souvent indépendantes."
+   },
+   {
+    "domain": "Électricité",
+    "weight": 21,
+    "points": "3,5 à 5,5",
+    "chapters": "RC et RL ; oscillations RLC et LC ; modulation d’amplitude",
+    "why": "Équation différentielle et lecture de courbe : la méthode change peu."
+   },
+   {
+    "domain": "Mécanique",
+    "weight": 27,
+    "points": "2,75 à 5,5",
+    "chapters": "Lois de Newton ; chutes, mouvements plans ; satellites ; oscillateurs ; énergie",
+    "why": "Plus variée : bilan des forces, loi de Newton, puis avancez."
+   }
+  ],
+  "skills": [
+   [
+    "10 pts",
+    "Utiliser ses connaissances",
+    "lois, définitions, formules, unités"
+   ],
+   [
+    "3 pts",
+    "Partie expérimentale",
+    "montage, protocole, mesures"
+   ],
+   [
+    "7 pts",
+    "Résoudre un problème",
+    "organiser, calculer, exploiter"
+   ]
+  ],
+  "target": "Selon le cadre (50 %, 15 %, 35 %) : on peut viser 13/20 sans résoudre un seul problème. Points par domaine : sujets de 2021 à 2026. Les rangs et les durées sont des repères : adaptez-les en vous chronométrant.",
+  "findings": [
+   [
+    "Une solution acide ou basique, toujours",
+    "Dans les 16 sujets de 2019 à 2026 : tableau d’avancement, taux final, constante d’acidité, dosage."
+   ],
+   [
+    "Souvent une pile ou une électrolyse",
+    "16 sujets sur 22 depuis 2016. Sinon, un suivi temporel ou un ester."
+   ],
+   [
+    "Un condensateur ou une bobine",
+    "Établir l’équation différentielle, vérifier la solution, lire la constante de temps sur la courbe."
+   ],
+   [
+    "Modulation d’amplitude",
+    "Dans 13 sujets sur 22 depuis 2016, dont les 4 sujets de 2025 et 2026."
+   ],
+   [
+    "Un oscillateur mécanique",
+    "Dans 14 sujets sur 22 depuis 2016, dont les 4 sujets de 2025 et 2026."
+   ],
+   [
+    "Ondes ou nucléaire",
+    "Un seul des deux dans les sujets de 2023, 2025 et 2026 ; les deux en 2020, 2021, 2022 et 2024. Révisez les deux."
+   ]
+  ],
+  "tips": [
+   "Écrivez la loi et la formule littérale, même sans résultat : les clés officielles notent souvent « Méthode ; valeur » à part, 0,25 + 0,25.",
+   "Une valeur vous manque ? Gardez la lettre et continuez. Un résultat donné par l’énoncé peut servir dans la suite.",
+   "Formule littérale avant l’application numérique, résultat avec son unité : les consignes le demandent.",
+   "Les exercices sont indépendants : changez d’exercice dès que vous bloquez. Calculatrice non programmable autorisée."
+  ],
+  "cadre": {
+   "title": "Cadre de référence 2025",
+   "text": "Le programme officiel de cette épreuve, objectif par objectif.",
+   "url": "https://achma-learning.github.io/bac/cadre.html?pc-sp"
+  }
+ },
+ "solutions": {
+  "about": "Pour chaque sujet, une solution complète en français, rédigée par Pr Youssef Ettaaj, s’ouvre en ligne.",
+  "sessions": {
+   "2026N": {
+    "url": "https://drive.google.com/file/d/1s9lU4lqkzR8SnpdM8Hh9s0aGoh4EILCg/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2026R": {
+    "url": "https://drive.google.com/file/d/1NqYfR9rl6hKEJvWgQ1IZvA1zUGeRuoj6/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2025N": {
+    "url": "https://drive.google.com/file/d/1UH2z0Ao8D5KP2k5wzEmGbLn-7uZX-vlf/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2025R": {
+    "url": "https://drive.google.com/file/d/1PvRZiBXbEKiDH633vAQLDcr_JH1CN5Wu/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2024N": {
+    "url": "https://drive.google.com/file/d/1Zkftqzul55VgNRvW85w34i51h1bbKrMY/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2024R": {
+    "url": "https://drive.google.com/file/d/14UYUwp_PG1G8NNDJLjhkeUEk1nxB4TnE/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2023N": {
+    "url": "https://drive.google.com/file/d/1_OKOr52o10mx1KiN4cGeBRwMxDRqMa-P/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2023R": {
+    "url": "https://drive.google.com/file/d/1NTzQ_kQ6Z1DlU0IV2q513lLfrtD5Kkb3/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2022N": {
+    "url": "https://drive.google.com/file/d/1uY1XQaSFECEEvg9by4kbewVmoLxnK8zn/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2022R": {
+    "url": "https://drive.google.com/file/d/1o8np8fPDT-dgPHSUyjjqH8RqxPF__r7Y/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2021N": {
+    "url": "https://drive.google.com/file/d/1upGTS7h4oDJ8Vm94TVj_3IoV4Rct2tqC/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2021R": {
+    "url": "https://drive.google.com/file/d/1RDPx-OxVTXnYO2e31FvJM74OtIlZUBFk/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2020N": {
+    "url": "https://drive.google.com/file/d/1gMH8MO3oXcSerHg9bbJe2qM47DCfhYpo/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2020R": {
+    "url": "https://drive.google.com/file/d/1D6t1reCGKgOBiptQ50HJQ6KcaJOSBtIs/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2019N": {
+    "url": "https://drive.google.com/file/d/1BN4StvypkXzAtJPsY406jDXFInOlmZiV/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2019R": {
+    "url": "https://drive.google.com/file/d/1mgY48oJHJyRCTcnYgtO7FsmcD100CftK/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2018N": {
+    "url": "https://drive.google.com/file/d/1Y-AUTAcY7exRNA5lqFZVBDDOVUOEL2iw/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2018R": {
+    "url": "https://drive.google.com/file/d/19pKIJR2ZxE58qD2QJpfRRnLCZMIlubFk/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2017N": {
+    "url": "https://drive.google.com/file/d/1TaAUd0GptTqaIq_ybu_1b2Au4ArlmgMK/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2017R": {
+    "url": "https://drive.google.com/file/d/1NU1xQpjFUjCGjmsB-zjIpQ9EnbyYitEH/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2016N": {
+    "url": "https://drive.google.com/file/d/1qViEhTPvRCISV3PIsMZcgNItZfueIsd1/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2016R": {
+    "url": "https://drive.google.com/file/d/1Jz3DHwG1QPhoOKDgCQJA7Q1wL2JddguW/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2015N": {
+    "url": "https://drive.google.com/file/d/14HGRH6E3Sb2LA4LruhhvdpTc-zR91GVU/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2015R": {
+    "url": "https://drive.google.com/file/d/1jvFe58u87ctuKRnXyDEN3YBNw2a93PhE/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2014N": {
+    "url": "https://drive.google.com/file/d/1EFnFVjbCIQBYSsIX4nFKFtdRm2UcRj9Z/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2014R": {
+    "url": "https://drive.google.com/file/d/1icD5PmJrGaRAAtui0-EnvhWAAOG0NHMR/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2013N": {
+    "url": "https://drive.google.com/file/d/1K1j880IeNLsB-1lkK2AC1hFJhAdDBhTq/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2013R": {
+    "url": "https://drive.google.com/file/d/1C4KBLDOG0wmlnDb0QcGLDRnvlM6qtK96/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2012N": {
+    "url": "https://drive.google.com/file/d/1_D848_Wm5Nt1ZZDB-JwYPZd7TpVuvyd9/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2012R": {
+    "url": "https://drive.google.com/file/d/1XbH2WOMVHgPqJFaXGXwVgfc9dKeDvtzt/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2011N": {
+    "url": "https://drive.google.com/file/d/19UP0Gnll_kL-nfGpotiAugonr7tC9IpN/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2011R": {
+    "url": "https://drive.google.com/file/d/1mQS1H8DGqj6isZRqhAs7Z3LMFJyT4B9d/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2010N": {
+    "url": "https://drive.google.com/file/d/1rX16SUVjHGNdZU5ZAaVFhu4PD9eBosnF/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2010R": {
+    "url": "https://drive.google.com/file/d/1FWKFNnF2ofHZBLmAY2Gir3oi5Sq0P2u4/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2009N": {
+    "url": "https://drive.google.com/file/d/12BJm4i3TCLjC59-OSgsV0xMjz4IcRDxj/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2009R": {
+    "url": "https://drive.google.com/file/d/1MZnh_TP5O8NX95wEBye2IAadMuriBrkL/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2008N": {
+    "url": "https://drive.google.com/file/d/1rad_mRqS07BENYE9kdP2QC3dZIprKCCI/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   },
+   "2008R": {
+    "url": "https://drive.google.com/file/d/1QCzV_7AZnx7nOC0F6opjGKOeL0YtORos/view",
+    "credit": "Pr Youssef Ettaaj\nBacGuide, en français"
+   }
+  }
+ },
+ "domain_pages": [
+  [
+   "Chimie"
+  ],
+  [
+   "Mécanique",
+   "Électricité"
+  ],
+  [
+   "Ondes",
+   "Transformations nucléaires"
+  ]
+ ],
+ "sessions": [
+  {
+   "id": "2026N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2026-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Acide butanoïque ; réaction avec le méthanol"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Désintégration du soufre 35"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Dipôle RL ; transmission et réception d’un signal"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 8,
+     "topic": "Saut sans parachute ; système oscillant"
+    }
+   ]
+  },
+  {
+   "id": "2026R",
+   "dpi": 125,
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2026-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Nickelage d’une lame ; réactions d’un acide"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Fission de l’uranium 235"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 6,
+     "topic": "Charge d’un condensateur ; réception d’un signal modulé"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 9,
+     "topic": "Chute verticale d’une balle ; système oscillant"
+    }
+   ]
+  },
+  {
+   "id": "2025N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2025-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Dosage de l’hydrogénosulfite ; suivi d’une estérification"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Désintégration du cadmium 107"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Condensateur dans un dipôle RL ; démodulation"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 5,
+     "topic": "Satellite artificiel ; oscillateur"
+    }
+   ]
+  },
+  {
+   "id": "2025R",
+   "dpi": 125,
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2025-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Acide éthanoïque ; hydrolyse basique d’un ester"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Diffraction d’une onde lumineuse"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Courant dans un circuit RL ; modulation d’amplitude"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 5,
+     "topic": "Skieur ; pendule de torsion"
+    }
+   ]
+  },
+  {
+   "id": "2024N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2024-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Vitamine C : suivi temporel et dosage"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Signal à la surface de l’eau"
+    },
+    {
+     "n": 3,
+     "domain": "Transformations nucléaires",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Désintégration de l’iridium 192"
+    },
+    {
+     "n": 4,
+     "domain": "Électricité",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Condensateur dans un dipôle RL ; dipôle RL"
+    },
+    {
+     "n": 5,
+     "domain": "Mécanique",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Chute d’une bille dans un liquide ; système mécanique"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2024-sciences-physiques-option-francais-physique-chimie-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2024R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2024-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Pile fer-zinc ; solution d’une base"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Propagation d’une onde mécanique"
+    },
+    {
+     "n": 3,
+     "domain": "Transformations nucléaires",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Désintégrations en chaîne"
+    },
+    {
+     "n": 4,
+     "domain": "Électricité",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Dipôle RC ; circuit RLC"
+    },
+    {
+     "n": 5,
+     "domain": "Mécanique",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Mouvement d’un corps solide"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2024-sciences-physiques-option-francais-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2023N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2023-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Réactions de l’acide éthanoïque"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Transformations du tritium"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Dipôle RL ; circuit LC ; modulation d’amplitude"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 5,
+     "topic": "Chute d’une balle ; balançoire"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl7xqvd01uw8tiwn4n0xsld/pdf?lang=fr&doc=key"
+   }
+  },
+  {
+   "id": "2023R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2023-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Électrolyse du bromure de zinc ; triméthylamine"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Ondes lumineuses"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.75,
+     "page": 4,
+     "topic": "Condensateur et dipôle RL ; démodulation"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.25,
+     "page": 5,
+     "topic": "Ballon dans le champ de pesanteur ; pendule élastique"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl7z1aj02aq8tiwzh0duzxn/pdf?lang=fr&doc=key"
+   }
+  },
+  {
+   "id": "2022N",
+   "src": "https://drive.usercontent.google.com/download?id=1jB-0te8sQeoKen87sR22Hyp8vMTy0sqK&export=download&confirm=t",
+   "dpi": 125,
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Chromage par électrolyse ; acide propanoïque"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Ondes sonores"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": null,
+     "page": 4,
+     "topic": "Désintégration de l’iode 131"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 5,
+     "topic": "Dipôle RC ; circuit RLC"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.0,
+     "page": 7,
+     "topic": "Chute d’une bille dans un liquide ; satellite"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl815gc02xm8tiw6en2sx5j/pdf?lang=fr&doc=key"
+   }
+  },
+  {
+   "id": "2022R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2022-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Électrolyse du chlorure d’or ; méthylamine"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Propagation d’une onde mécanique"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": null,
+     "page": 4,
+     "topic": "Datation au carbone 14"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 5,
+     "topic": "Dipôle RL ; circuit RLC ; démodulation"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.0,
+     "page": 7,
+     "topic": "Plan incliné ; oscillateur mécanique"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2022-sciences-physiques-option-francais-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2021N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2021-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Suivi cinétique ; dosage d’un acide carboxylique"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Propagation des ondes lumineuses"
+    },
+    {
+     "n": 3,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Désintégration du plutonium 238"
+    },
+    {
+     "n": 4,
+     "domain": "Électricité",
+     "points": 4.75,
+     "page": 5,
+     "topic": "Dipôle RC ; circuit LC ; modulation"
+    },
+    {
+     "n": 5,
+     "domain": "Mécanique",
+     "points": 2.75,
+     "page": 7,
+     "topic": "Parachutiste"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2021-sciences-physiques-option-francais-physique-chimie-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2021R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2021-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Acide méthanoïque ; pile nickel-argent"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Ondes sonores"
+    },
+    {
+     "n": 3,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Désintégration du phosphore 32"
+    },
+    {
+     "n": 4,
+     "domain": "Électricité",
+     "points": 5.5,
+     "page": 5,
+     "topic": "Dipôles RC et RL ; circuit RLC"
+    },
+    {
+     "n": 5,
+     "domain": "Mécanique",
+     "points": 3.0,
+     "page": 7,
+     "topic": "Solide dans le champ de pesanteur"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2021-sciences-physiques-option-francais-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2020N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2020-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Ammoniac ; pile argent-chrome"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Propagation des ondes"
+    },
+    {
+     "n": 3,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Désintégration du polonium 210"
+    },
+    {
+     "n": 4,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Dipôle RL ; oscillations RLC entretenues"
+    },
+    {
+     "n": 5,
+     "domain": "Mécanique",
+     "points": 2.5,
+     "page": 7,
+     "topic": "Chute d’une bille dans un liquide"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2020-sciences-physiques-option-francais-physique-chimie-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2020R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2020-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Éthanoate de sodium ; pile aluminium-zinc"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.75,
+     "page": 3,
+     "topic": "Ultrasons en médecine"
+    },
+    {
+     "n": 3,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Désintégration de l’uranium 234"
+    },
+    {
+     "n": 4,
+     "domain": "Électricité",
+     "points": 5.25,
+     "page": 5,
+     "topic": "Charge et décharge ; réception d’une onde"
+    },
+    {
+     "n": 5,
+     "domain": "Mécanique",
+     "points": 2.5,
+     "page": 7,
+     "topic": "Solide sur un plan horizontal"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2020-sciences-physiques-option-francais-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2019N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2019-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Électrolyse de l’iodure de zinc ; acide benzoïque"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Propagation d’une onde mécanique"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": null,
+     "page": 3,
+     "topic": "Désintégration du radon 222"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": "Charge et décharge d’un condensateur"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Centre d’inertie d’un système mécanique"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-sciences-physiques-option-francais-physique-chimie-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2019R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2019-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Pile nickel-cadmium ; aspirine"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Diffraction de la lumière"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Dipôle RL et circuit RLC ; modulation"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": "Solide dans le champ de pesanteur ; pendule de torsion"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-sciences-physiques-option-francais-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2018N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2018-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Électrolyse du bromure de plomb ; acide lactique"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Onde ultrasonore dans un liquide"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Capacité d’un condensateur ; circuit RLC"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": "Chute d’une bille ; énergie d’un oscillateur"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2018-sciences-physiques-option-francais-physique-chimie-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2018R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2018-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Pile zinc-cuivre ; hydrolyse d’un ester"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Désintégration du plutonium 241"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": "Dipôle RL ; réception d’une onde modulée"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 6.0,
+     "page": 5,
+     "topic": "Particule dans un champ magnétique ; pendule simple"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2018-sciences-physiques-option-francais-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2017N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2017-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Pile aluminium-cuivre ; acide butanoïque"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Onde à la surface de l’eau"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Dipôle RL ; modulation d’amplitude"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": "Skieur avec frottements ; pendule de torsion"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2017-sciences-physiques-option-francais-physique-chimie-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2017R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2017-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Argenture par électrolyse ; estérification"
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.0,
+     "page": 4,
+     "topic": "Diffraction d’une onde lumineuse"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": null,
+     "page": 4,
+     "topic": "Noyau du cobalt 60"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": "Dipôle RC ; circuit RLC"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": "Exoplanète ; énergie d’un oscillateur"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2017-sciences-physiques-option-francais-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2016N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2016-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Électrolyse du nitrate de plomb ; acide propanoïque"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 3.0,
+     "page": 4,
+     "topic": "Fusion nucléaire"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": "Dipôle RC ; oscillations RLC entretenues"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": "Particule dans un champ magnétique ; pendule simple"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2016-sciences-physiques-option-francais-physique-chimie-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2016R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2016-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Électrolyse du chlorure de magnésium ; ester"
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Désintégration du sodium 24"
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Dipôle RL ; réception d’une onde modulée"
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 5,
+     "topic": "Système mécanique oscillant"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2016-sciences-physiques-option-francais-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2015N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2015-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 1.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Transformations nucléaires",
+     "points": 1.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2015R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2015-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 1.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Transformations nucléaires",
+     "points": 1.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 5,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2014N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2014-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.0,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2014R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2014-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 6.0,
+     "page": 6,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2013N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2013-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 5,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 6.0,
+     "page": 6,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2013R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2013-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 5,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2012N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2012-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 5,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2012R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2012-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2011N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2011-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 3.0,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2011R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2011-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 2.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2010N",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2010-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 6.0,
+     "page": 5,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2010R",
+   "src": "https://drive.usercontent.google.com/download?id=1vP_a53p6rWOfPKCNWSY3vRyZqDi3o2Au&export=download&confirm=t",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2009N",
+   "src": "https://drive.usercontent.google.com/download?id=1glmb35kDtlIfVZDNCQQK-tv4kcMsJhax&export=download&confirm=t",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.0,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 5,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 6.0,
+     "page": 6,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2009R",
+   "src": "https://kresco.ma/annales-bac/files/physique-chimie-2bac-pc-2009-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 6,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2008N",
+   "src": "https://drive.usercontent.google.com/download?id=1g7u3i8fyotX2RzJrzREreTKR3rSIff6K&export=download&confirm=t",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Transformations nucléaires",
+     "points": 2.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 5.0,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 6.0,
+     "page": 5,
+     "topic": ""
+    }
+   ]
+  },
+  {
+   "id": "2008R",
+   "src": "https://drive.usercontent.google.com/download?id=1k0oDxT3-pPglTcpgRei_3znLnqDhzjBO&export=download&confirm=t",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Chimie",
+     "points": 7.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Ondes",
+     "points": 3.0,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Électricité",
+     "points": 4.5,
+     "page": 4,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Mécanique",
+     "points": 5.5,
+     "page": 5,
+     "topic": ""
+    }
+   ]
+  }
+ ],
+ "online": {
+  "2026N": {},
+  "2026R": {},
+  "2025N": {},
+  "2025R": {},
+  "2024N": {},
+  "2024R": {},
+  "2023N": {},
+  "2023R": {},
+  "2022N": {},
+  "2022R": {},
+  "2021N": {},
+  "2021R": {},
+  "2020N": {},
+  "2020R": {},
+  "2019N": {},
+  "2019R": {},
+  "2018N": {},
+  "2018R": {},
+  "2017N": {},
+  "2017R": {},
+  "2016N": {},
+  "2016R": {},
+  "2015N": {},
+  "2015R": {},
+  "2014N": {},
+  "2014R": {},
+  "2013N": {},
+  "2013R": {},
+  "2012N": {},
+  "2012R": {},
+  "2011N": {},
+  "2011R": {},
+  "2010N": {},
+  "2010R": {},
+  "2009N": {},
+  "2009R": {},
+  "2008N": {},
+  "2008R": {}
+ }
+}

@@ -4,11 +4,12 @@
  "short": "Maths",
  "module": "Maths",
  "label": "SM",
+ "stream": "2BAC SM",
  "section": "2bac-sm",
  "filiere": "Sciences mathématiques A et B",
  "option": "option française (BIOF)",
  "file": "2bac-sm/Maths-SM-BIOF",
- "source": "vmaths.fr (licence CC BY-NC-ND 4.0), AlloSchool, Kresco, MonBac et etaalime.com",
+ "source": "vmaths.fr (licence CC BY-NC-ND 4.0), AlloSchool, Kresco, MonBac, etaalime.com et akiracours.com",
  "years": [
   2026,
   2010
@@ -201,6 +202,7 @@
   }
  },
  "included_in": "l’exercice d’arithmétique",
+ "choice_note": "Exercice 1 ou exercice 2, au choix : comptez un seul des deux.",
  "sessions": [
   {
    "id": "2026N",
@@ -447,7 +449,10 @@
      "page": 5,
      "topic": "Fermat, équation modulo 221"
     }
-   ]
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl7uhzy00mf8tiwoovpqqii/pdf?lang=fr&doc=key"
+   }
   },
   {
    "id": "2024R",
@@ -862,7 +867,10 @@
      "page": 3,
      "topic": "f(x) = ln(1 + x)/(1 + x²), intégrales"
     }
-   ]
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl8c6aa06yx8tiw7s87xhwk/pdf?lang=fr&doc=key"
+   }
   },
   {
    "id": "2018N",
@@ -903,7 +911,10 @@
      "page": 5,
      "topic": ""
     }
-   ]
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4fqop005ez5auvb3a7zmx/pdf?lang=fr&doc=key"
+   }
   },
   {
    "id": "2018R",
@@ -1300,6 +1311,58 @@
      "topic": ""
     }
    ]
+  },
+  {
+   "id": "2014R",
+   "src": "https://app.akiracours.com/api/exam-papers/cmxm51u5q055tz5auf9f09cxo/pdf?lang=fr",
+   "legend": "Symboles mal imprimés dans ce document d’origine : lettre arabe خ = ∈ ; \" = ∀ ; £ = ℂ, ou ≤ entre deux expressions ; ¥ = ℕ ou ∞ ; ¹ = ≠ ; ® = → ; p = π ; □ = ℕ, ℤ ou ℝ ; a = α pour la suite de l’exercice 5.",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Probabilités",
+     "points": 2.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Arithmétique",
+     "points": 1.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Structures algébriques",
+     "points": 3.75,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 4,
+     "domain": "Nombres complexes",
+     "points": 3.25,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 5,
+     "domain": "Analyse",
+     "points": 7.5,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 6,
+     "domain": "Analyse",
+     "points": 2.5,
+     "page": 4,
+     "topic": ""
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm51u5q055tz5auf9f09cxo/pdf?lang=ar&doc=key"
+   }
   },
   {
    "id": "2013N",
@@ -1812,6 +1875,7 @@
   },
   "2026R": {
    "corrige": "https://monbac.ma/sciences-mathematiques/mathematiques/2026-session-rattrapage/corrige"
-  }
+  },
+  "2014R": {}
  }
 }

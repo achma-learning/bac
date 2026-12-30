@@ -1,0 +1,1419 @@
+{
+ "lang": "en",
+ "slug": "anglais",
+ "name": "Anglais",
+ "title": "English",
+ "short": "English",
+ "module": "Anglais",
+ "label": "",
+ "stream": "2BAC",
+ "sections": [
+  "2bac-sm",
+  "2bac-sp"
+ ],
+ "section": "2bac-sm",
+ "filiere": "All science and technical streams",
+ "option": "same exam for SM, SP and SVT",
+ "card_option": "même examen pour toutes les filières scientifiques",
+ "file": "2bac/Anglais-Sciences",
+ "source": "Kresco, archive.org (supports-lycee-maroc-2023), AlloSchool and akiracours.com",
+ "years": [
+  2026,
+  2008
+ ],
+ "out_of": 40,
+ "one_exercise_per_domain": true,
+ "domains_title": "Texts and topics",
+ "guide": {
+  "facts": [
+   [
+    "Time",
+    "2 h"
+   ],
+   [
+    "Coefficient",
+    "2"
+   ],
+   [
+    "Marks",
+    "out of 40, then divided by 2"
+   ],
+   [
+    "Words to write",
+    "50 to 100 for the free task"
+   ]
+  ],
+  "goal": "the aim is not to finish everything",
+  "rule": "<b>1 point = 3 min.</b> A question worth 2 points deserves 6 minutes. After that, leave it and go on: your minutes earn more elsewhere. Points are out of 40, so 2 points on the paper are 1 point of your mark.",
+  "passes": [
+   [
+    "1. Collect",
+    "5 min reading + 60 min",
+    "Read the questions first, then the text. Answer all you can in Comprehension and Language. Leave hard items at once."
+   ],
+   [
+    "2. Build",
+    "40 min",
+    "Writing. Task 1 first: it is short and gives you the opening. Then Task 2: list 3 ideas, then write 3 short paragraphs."
+   ],
+   [
+    "3. Pick up",
+    "10 min + 5 min checking",
+    "Go back to empty items. Never leave a “choose” or “match” item blank. Then check verbs, -s and capital letters."
+   ]
+  ],
+  "weights": [
+   {
+    "domain": "Comprehension",
+    "weight": 37.5,
+    "points": "15",
+    "chapters": "True or false, questions, sentence completion, same meaning, what a word refers to",
+    "why": "The answers are in the text, and language mistakes cost nothing here."
+   },
+   {
+    "domain": "Language",
+    "weight": 37.5,
+    "points": "15",
+    "chapters": "Grammar 7 points, vocabulary 4 points, functions 4 points",
+    "why": "Short items: you know or you do not. Do not stay on one."
+   },
+   {
+    "domain": "Writing",
+    "weight": 25,
+    "points": "10",
+    "chapters": "Task 1: complete a paragraph (4 points). Task 2: email or article (6 points)",
+    "why": "Never empty: being on the topic is worth half of the points."
+   }
+  ],
+  "skills": [
+   [
+    "5 pts",
+    "Writing: on the topic",
+    "2 in Task 1, 3 in Task 2"
+   ],
+   [
+    "3 pts",
+    "Writing: vocabulary",
+    "right words, not always the same ones"
+   ],
+   [
+    "2 pts",
+    "Writing: grammar, spelling",
+    "1 in each task"
+   ]
+  ],
+  "target": "Writing marks: official keys 2017 to 2024. The order and the times are advice: practise with a watch and adapt them.",
+  "findings": [
+   [
+    "Same questions in Comprehension",
+    "In 18 papers from 2017 to 2026: “refer to” 18 times, true or false 17 times, same meaning 17 times."
+   ],
+   [
+    "Same questions in Language",
+    "In the same 18 papers: rewrite the sentences 18 times, functions or exchanges 18 times, word form 17 times."
+   ],
+   [
+    "Two writing tasks since 2016",
+    "Task 1 often starts with “First,”. Go on with “Second,” and “Finally,” and give one reason each time."
+   ],
+   [
+    "Task 2: an article or an email",
+    "From 2016 to 2026: article 10 times, email 8 times, a story once, a blog post once."
+   ],
+   [
+    "Moroccan stories in the text",
+    "7 of the 14 texts from 2019 to 2026 are about Moroccan people or projects."
+   ],
+   [
+    "What scores 0 in Writing",
+    "No text, the topic simply copied, another language, or another topic. This is in the official programme."
+   ]
+  ],
+  "tips": [
+   "True or false: choose, then justify with a quote from the text. The justification counts only if the choice is right (0.5 + 0.5).",
+   "Word in the text you do not know? Read the sentence before and after. The paragraph number is given.",
+   "Rewriting: learn passive, reported speech, wish, if, although and in spite of. They come back all the time.",
+   "No idea in Writing? Give reasons, one example, then your opinion. Do not write your name in an email."
+  ],
+  "cadre": {
+   "title": "Cadre de référence 2025",
+   "text": "The official exam programme, in English.",
+   "url": "https://achma-learning.github.io/bac/cadre.html?anglais"
+  }
+ },
+ "domain_pages": [
+  [
+   "Reading: what the texts are about"
+  ],
+  [
+   "Writing: the topics so far",
+   "Language"
+  ]
+ ],
+ "sessions": [
+  {
+   "id": "2026N",
+   "src": "https://kresco.ma/annales-bac/files/anglais-2bac-2026-normale.pdf",
+   "dpi": 140,
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Morocco’s aerospace industry"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 6,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 9,
+     "topic": "The business I want to start · Email: problems students face in school clubs"
+    }
+   ]
+  },
+  {
+   "id": "2025N",
+   "src": "https://kresco.ma/annales-bac/files/anglais-2bac-2025-normale.pdf",
+   "pages": [
+    [
+     1,
+     null
+    ],
+    [
+     2,
+     null
+    ],
+    [
+     3,
+     null
+    ],
+    [
+     5,
+     null
+    ],
+    [
+     6,
+     null
+    ]
+   ],
+   "dpi": 140,
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Biodome: cooking gas made from farm waste"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Why respect teachers · Blog post: what makes my country special"
+    }
+   ]
+  },
+  {
+   "id": "2024N",
+   "src": "https://kresco.ma/annales-bac/files/anglais-2bac-2024-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Sadio Mané, a footballer who helps his village"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "My favourite pet · Email: why you moved to a new neighbourhood"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-91/upload-87592/0001-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2024R",
+   "src": "https://kresco.ma/annales-bac/files/anglais-2bac-2024-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Water scarcity in Malawi"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Why meet people from other cultures · Email: advice on choosing a sport"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-91/upload-87614/0001-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2023N",
+   "src": "https://kresco.ma/annales-bac/files/anglais-2bac-2023-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Moroccan women scientists"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Benefits of cameras at school · Article: problems of big cities"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-91/upload-85334/0001-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2023R",
+   "src": "https://kresco.ma/annales-bac/files/anglais-2bac-2023-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "James Harrison, 60 years of giving blood"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Protecting children from online games · A funny story"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-91/upload-85356/0001-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2022N",
+   "src": "https://kresco.ma/annales-bac/files/anglais-2bac-2022-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Othman, a Moroccan traveller across Africa"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Women’s Day at school · Article: why green areas are disappearing"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-91/upload-84768/0001-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2022R",
+   "src": "https://kresco.ma/annales-bac/files/anglais-2bac-2022-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Rachid Yazami and the lithium battery"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "What to change at school · Article: travel with friends or family"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl839k803oz8tiw2vb3xcq4/pdf?lang=fr&doc=key"
+   }
+  },
+  {
+   "id": "2021N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202021%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "A smart suitcase for visually-impaired people"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Why tourists visit Morocco · Article: technology makes life easier"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202021%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2021R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202021%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Harvesting fog for water in Dar Si Hmad"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "A clean and beautiful school · Article: problems caused by Covid-19"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202021%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2020N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202020%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Greta Thunberg and climate change"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Leaving the countryside for the city · Article: a clean neighbourhood"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202020%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2020R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202020%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Testing medicines on animals"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "My worst experience · Email: which project for young people"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202020%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2019N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202019%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Two Moroccan women who build schools"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "How I prepare for exams · Article: causes of violence in schools"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202019%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2019R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202019%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Sophia, the humanoid robot"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "The person I like most · Article: benefits of travelling"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202019%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2018N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202018%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "A flying car"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "The birthday gift I want · Email: what I do when I feel bored"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202018%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2018R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202018%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Mobile libraries around the world"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Why people learn English · Email: which school club to join"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202018%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2017N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202017%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Selfies"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Improving my school · Email: reply to an English friend"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202017%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2017R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202017%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "A hospital on a train in India"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Al Quaraouiyine University · Article: how to stay healthy"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202017%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2016N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202016%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "CardioPad, a medical invention"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "My favourite sport · Email: sons who play video games too much"
+    }
+   ]
+  },
+  {
+   "id": "2016R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202016%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Gandhi and Martin Luther King"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "The most important invention · Article: the best city of the year"
+    }
+   ]
+  },
+  {
+   "id": "2015N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202015%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Rajae, living with a disability"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "Email: advantages of Facebook"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202015%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2015R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202015%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "The Ebola disease"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "Email: a friend’s choice of studies, and yours"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202015%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2014N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202014%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Young people against drugs and tobacco"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "Letter to the editor: are teenagers irresponsible?"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202014%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2014R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202014%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Brain drain"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "Article: advantages and disadvantages of bicycles"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202014%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2013N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202013%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "How billionaires started"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "Email: relationship with your parents"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202013%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2013R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202013%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Lionel Messi"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "Report: the Marathon des Sables"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202013%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2012N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202012%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Ruth becomes a nurse"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "Email: why skilled workers emigrate"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202012%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2012R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202012%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "A carpet weaver from Oued Zem"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "Article: should parents limit the internet?"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202012%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2011N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202011%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Cell phones"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "Email: a good Moroccan city to live in"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202011%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2011R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202011%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Literacy programmes in Morocco"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 5,
+     "topic": "Article: how to protect the environment"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202011%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2010N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202010%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Halima, a child maid in Casablanca"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Email: what I do in my free time"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202010%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2010R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202010%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Barbara wants to be an actress"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Article: why students leave school early"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202010%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2009N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202009%20N.pdf",
+   "note": "partly retyped copy",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Othmane, a street child"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 3,
+     "topic": "Article: the dangers of drugs"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202009%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2009R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202009%20R.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Geetha: girls’ education in a village"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 3,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Article: a project by a local NGO"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202009%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2008N",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202008%20N.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 15,
+     "page": 1,
+     "topic": "Rachida, a woman from a rural village"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 4,
+     "topic": "Letter: a celebration in Morocco"
+    }
+   ]
+  },
+  {
+   "id": "2008R",
+   "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FAnglais%2Fseparated%2F%28ANG%29%202008%20R.pdf",
+   "note": "retyped copy",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Comprehension",
+     "domain": "Reading: what the texts are about",
+     "points": 10,
+     "page": 1,
+     "topic": "Thomas Edison"
+    },
+    {
+     "n": 2,
+     "name": "Language",
+     "domain": "Language",
+     "points": 15,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "name": "Writing",
+     "domain": "Writing: the topics so far",
+     "points": 10,
+     "page": 3,
+     "topic": "Story: how literacy classes changed someone’s life"
+    }
+   ]
+  }
+ ],
+ "online": {
+  "2026N": {},
+  "2025N": {
+   "corrige": "https://www.alloschool.com/element/145987"
+  },
+  "2024N": {
+   "corrige": "https://www.alloschool.com/element/145943"
+  },
+  "2024R": {
+   "corrige": "https://www.alloschool.com/element/145965"
+  },
+  "2023N": {
+   "corrige": "https://www.alloschool.com/element/142519"
+  },
+  "2023R": {
+   "corrige": "https://www.alloschool.com/element/142541"
+  },
+  "2022N": {
+   "corrige": "https://www.alloschool.com/element/137005"
+  },
+  "2022R": {},
+  "2021N": {},
+  "2021R": {},
+  "2020N": {},
+  "2020R": {},
+  "2019N": {},
+  "2019R": {},
+  "2018N": {},
+  "2018R": {},
+  "2017N": {},
+  "2017R": {},
+  "2016N": {
+   "corrige": "https://www.alloschool.com/element/21607"
+  },
+  "2016R": {
+   "corrige": "https://www.alloschool.com/element/89866"
+  },
+  "2015N": {},
+  "2015R": {},
+  "2014N": {},
+  "2014R": {},
+  "2013N": {},
+  "2013R": {},
+  "2012N": {},
+  "2012R": {},
+  "2011N": {},
+  "2011R": {},
+  "2010N": {},
+  "2010R": {},
+  "2009N": {},
+  "2009R": {},
+  "2008N": {
+   "corrige": "https://www.alloschool.com/element/21255"
+  },
+  "2008R": {
+   "corrige": "https://www.alloschool.com/element/21277"
+  }
+ }
+}
