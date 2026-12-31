@@ -13,9 +13,10 @@ const { chromium } = require("playwright");
       if (b - a > room) throw new Error("block taller than a page: " + el.textContent.slice(0, 60));
       if (!now.length) top = a;
       if (b - top > room) {
-        const last = now.at(-1), model = (e) => e.classList.contains("model");
-        const heads = /^H[34]$/.test(last?.tagName) || (last?.tagName === "P" && !model(last) && (el.tagName !== "P" || model(el)));
-        const title = heads ? [now.pop()] : []; // a title goes with what follows it
+        const model = (e) => e.classList.contains("model"), title = []; // a title goes with what follows it
+        const last = now.at(-1);
+        if (last?.tagName === "P" && !model(last) && (el.tagName !== "P" || model(el))) title.unshift(now.pop());
+        while (/^H[34]$/.test(now.at(-1)?.tagName)) title.unshift(now.pop());
         out.push(now);
         now = title;
         top = title.length ? title[0].getBoundingClientRect().top : a;

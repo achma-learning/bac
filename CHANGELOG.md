@@ -16,6 +16,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
 ### Added
+- SVT SM and SVT SP: corrigés written for this site for the four papers without an official key, 2026 N and R of each stream, with the diagrams and the tables of crosses. SVT SP also gets the official key of 2020 N. All 21 and 22 papers now have their corrigé in the PDF, and a self-evaluation page. ✅ verified (ecff400): statistics computed by script, 0 broken links, 11 QR codes decoded. `(84b9368, ecff400)`
+
+### Fixed
+- In our corrigés, the title of an exercise could stay alone at the bottom of a page — the page cutter moved only the question title with its text, not the exercise title above it. `(84b9368)`
+
+---
+
+## 2026-12-31 — a corrigé for every Maths SM paper
+_Merged in PR #18 (`2857a4d`). Entries moved here from `[Unreleased]`._
+
+### Added
 - Maths SM: corrigés written for this site for the last six papers without an official key: 2014 N, 2019 N, 2025 N, 2025 R, 2026 N and 2026 R, with the graphs they ask for. All 34 papers now have their corrigé in the PDF, and a self-evaluation page. ✅ verified (ad010c3): results checked by computer, 0 broken links, 33 QR codes decoded. `(6ef44e6, ad010c3)`
 
 ### Fixed
