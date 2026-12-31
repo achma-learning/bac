@@ -1,0 +1,53 @@
+<h3>Exercice 1. Arithmétique<span class="pt">3 points</span></h3>
+<p><b>1.</b> $a_1=31$ est premier. $a_2=331$ : $\sqrt{331}<19$ et $331$ n’est divisible par aucun des nombres premiers $2,3,5,7,11,13,17$. Donc $a_2$ est premier.</p>
+<p><b>2.</b> Le nombre $a_n+2=33\ldots3$ s’écrit avec $n+1$ chiffres $3$, donc $3(a_n+2)=99\ldots9=10^{n+1}-1$. Ainsi $3a_n+6=10^{n+1}-1$, soit $3a_n+7=10^{n+1}$.</p>
+<p><b>3.</b> $31$ est premier et ne divise pas $10$, donc $10^{30}\equiv1\;[31]$ (théorème de Fermat). Alors $10^{30k+2}\equiv10^2=100=3\times31+7\equiv7\;[31]$.</p>
+<p><b>4.</b> Avec $n=30k+1$ : $3a_{30k+1}+7=10^{30k+2}\equiv7\;[31]$, donc $3a_{30k+1}\equiv0\;[31]$. Comme $31\wedge3=1$, le théorème de Gauss donne : $31$ divise $a_{30k+1}$.</p>
+<p><b>5.</b> Si $n\equiv1\;[30]$, alors $n=30k+1$ avec $k\in\mathbb{N}$, donc $31$ divise $a_n$. Pour tous entiers $x$ et $y$, $31$ divise $a_nx+31y$. Or $31$ ne divise pas $1$ : l’équation n’a pas de solution dans $\mathbb{Z}^2$.</p>
+<h3>Exercice 2. Structures algébriques<span class="pt">3,5 points</span></h3>
+<p><b>1.</b> $O=M(0,0)\in E$, donc $E\neq\emptyset$. De plus $M(a,b)-M(c,d)=M(a-c,b-d)\in E$. Donc $E$ est un sous-groupe de $(M_2(\mathbb{R}),+)$.</p>
+<p><b>2.</b> $J^2=\begin{pmatrix}1&2\\0&1\end{pmatrix}$. On a $J=M(1,0)\in E$. Si $J^2=M(a,b)$, alors $a=1$ et $b=0$, donc le coefficient $a-b$ vaut $1$ et non $2$. Donc $J^2\notin E$ : $E$ n’est pas stable pour $\times$.</p>
+<p><b>3. a)</b> $M(a,b)\times N=\begin{pmatrix}a&-b\\b&a\end{pmatrix}$, donc $M(a,b)*M(c,d)=\begin{pmatrix}a&-b\\b&a\end{pmatrix}\begin{pmatrix}c&c-d\\d&c+d\end{pmatrix}=\begin{pmatrix}ac-bd&(ac-bd)-(ad+bc)\\ad+bc&(ac-bd)+(ad+bc)\end{pmatrix}=M(ac-bd,ad+bc)$.</p>
+<p>Or $(a+ib)(c+id)=(ac-bd)+i(ad+bc)$. Donc $\varphi((a+ib)(c+id))=\varphi(a+ib)*\varphi(c+id)$ : $\varphi$ est un homomorphisme.</p>
+<p><b>b)</b> $M(a,b)=O$ si et seulement si $a=b=0$. Donc $M(a,b)\in E^*$ équivaut à $a+ib\in\mathbb{C}^*$, et $M(a,b)=\varphi(a+ib)$. Ainsi $\varphi(\mathbb{C}^*)=E^*$.</p>
+<p><b>c)</b> $(\mathbb{C}^*,\times)$ est un groupe commutatif. Son image $(E^*,*)$ par l’homomorphisme $\varphi$ est un groupe commutatif.</p>
+<p><b>4.</b> $A*(B+C)=A\times N\times(B+C)=A\times N\times B+A\times N\times C=A*B+A*C$.</p>
+<p><b>5.</b> $(E,+)$ est un groupe commutatif (sous-groupe de $(M_2(\mathbb{R}),+)$). $*$ est une loi interne sur $E$ : le produit de deux éléments de $E^*$ est dans $E^*$, et il vaut $O$ si l’un des deux est $O$. $(E^*,*)$ est un groupe commutatif. $*$ est distributive à gauche sur $+$, donc aussi à droite car elle est commutative sur $E$. Ainsi $(E,+,*)$ est un corps commutatif.</p>
+<h3>Exercice 3. Nombres complexes<span class="pt">3,5 points</span></h3>
+<p><b>1. a)</b> $\Delta=2e^{2i\theta}-4e^{2i\theta}=-2e^{2i\theta}=(\sqrt2\,ie^{i\theta})^2$.</p>
+<p><b>b)</b> $z=\frac{\sqrt2e^{i\theta}(1\pm i)}{2}$. Or $\frac{\sqrt2}{2}(1\pm i)=e^{\pm i\frac{\pi}{4}}$. Donc $z_1=e^{i(\theta+\frac{\pi}{4})}=\cos(\theta+\frac{\pi}{4})+i\sin(\theta+\frac{\pi}{4})$ et $z_2=e^{i(\theta-\frac{\pi}{4})}=\cos(\theta-\frac{\pi}{4})+i\sin(\theta-\frac{\pi}{4})$.</p>
+<p><b>2. a)</b> $z_1-z_2=\sqrt2\,ie^{i\theta}=i\,a$, où $a$ est l’affixe de $A$. Donc $\frac{z_1-z_2}{a}=i$ est un imaginaire pur : $(OA)\perp(T_1T_2)$.</p>
+<p><b>b)</b> L’affixe de $K$ est $\frac{z_1+z_2}{2}=\frac{\sqrt2}{2}e^{i\theta}=\frac12a$, donc $\overrightarrow{OK}=\frac12\overrightarrow{OA}$ : $O$, $K$ et $A$ sont alignés.</p>
+<p><b>c)</b> $(OA)$ passe par le milieu $K$ de $[T_1T_2]$ et elle est perpendiculaire à $(T_1T_2)$ : c’est la médiatrice de $[T_1T_2]$.</p>
+<p><b>3. a)</b> $z'=i(z-z_1)+z_1=iz+(1-i)z_1$. Or $(1-i)z_1=\sqrt2e^{-i\frac{\pi}{4}}e^{i(\theta+\frac{\pi}{4})}=\sqrt2e^{i\theta}$. Donc $z'=iz+\sqrt2e^{i\theta}$.</p>
+<p><b>b)</b> Pour $z=1$ : $b=\sqrt2e^{i\theta}+i$.</p>
+<p><b>c)</b> $b-a=i$ et l’affixe de $\overrightarrow{JI}$ est $1-(-1)=2$. Le quotient $\frac{i}{2}$ est un imaginaire pur : $(AB)\perp(IJ)$.</p>
+<p><b>4.</b> $\vec v$ a pour affixe $i$, donc $c=a-i=\sqrt2e^{i\theta}-i$.</p>
+<p><b>5.</b> $\frac{b+c}{2}=\sqrt2e^{i\theta}=a$ : $A$ est le milieu de $[BC]$.</p>
+<h3>Exercice 4. Analyse<span class="pt">8 points</span></h3>
+<h4>Partie I</h4>
+<p><b>1. a)</b> Sur $]0,+\infty[$, $f$ est continue comme quotient de fonctions continues. En $0$ : $x\ln x\to0$, donc $\lim_{x\to0^+}f(x)=0=f(0)$. $f$ est continue sur $[0,+\infty[$.</p>
+<p><b>b)</b> Pour $x>0$, $f(x)$ a le signe de $-\ln x$. Donc $f\geq0$ sur $[0,1]$ et $f\leq0$ sur $[1,+\infty[$, avec $f(0)=f(1)=0$.</p>
+<p><b>2. a)</b> $f\left(\frac1x\right)=\frac{\frac1x\ln x}{1+\frac{1}{x^2}}=\frac{x\ln x}{x^2+1}=-f(x)$.</p>
+<p><b>b)</b> $x\mapsto-x\ln x$ et $x\mapsto1+x^2$ sont dérivables sur $]0,+\infty[$ et $1+x^2\neq0$, donc $f$ y est dérivable.</p>
+<p><b>c)</b> $f$ est continue sur $[0,1]$, dérivable sur $]0,1[$ et $f(0)=f(1)=0$. D’après le théorème de Rolle, il existe $\alpha\in]0,1[$ tel que $f'(\alpha)=0$.</p>
+<p><b>d)</b> On dérive l’égalité $f\left(\frac1x\right)=-f(x)$ : $-\frac{1}{x^2}f'\left(\frac1x\right)=-f'(x)$, donc $f'\left(\frac1x\right)=x^2f'(x)$. Pour $x=\alpha$ : $f'\left(\frac1\alpha\right)=\alpha^2f'(\alpha)=0$.</p>
+<h4>Partie II</h4>
+<p><b>1. a)</b> Pour $t\geq1$ : $\frac{t^2}{1+t^2}=1-\frac{1}{1+t^2}$ et $1+t^2\geq2$, donc $0<\frac{1}{1+t^2}\leq\frac12$ et $\frac12\leq\frac{t^2}{1+t^2}\leq1$.</p>
+<p><b>b)</b> $F(x)=F(1)-\int_1^x\frac{t^2}{1+t^2}\times\frac{\ln t}{t}\,dt$. Pour $t\geq1$, $\frac{\ln t}{t}\geq0$, donc $\frac12\times\frac{\ln t}{t}\leq\frac{t^2}{1+t^2}\times\frac{\ln t}{t}\leq\frac{\ln t}{t}$. Comme $\int_1^x\frac{\ln t}{t}\,dt=\frac12(\ln x)^2$, on obtient $\frac14(\ln x)^2\leq F(1)-F(x)\leq\frac12(\ln x)^2$, d’où $F(1)-\frac12(\ln x)^2\leq F(x)\leq F(1)-\frac14(\ln x)^2$.</p>
+<p><b>c)</b> $F(1)-\frac14(\ln x)^2\to-\infty$, donc $\lim_{x\to+\infty}F(x)=-\infty$. De plus $\frac{(\ln x)^2}{x}\to0$, donc par encadrement $\lim_{x\to+\infty}\frac{F(x)}{x}=0$. $(C)$ admet une branche parabolique de direction l’axe des abscisses au voisinage de $+\infty$.</p>
+<p><b>2. a)</b> $f$ est continue sur $[0,+\infty[$ et $F$ est sa primitive qui s’annule en $0$. Donc $F$ est dérivable sur $[0,+\infty[$ et $F'(x)=f(x)$.</p>
+<p><b>b)</b> D’après I.1.b, $F$ est croissante sur $[0,1]$ et décroissante sur $[1,+\infty[$.</p>
+<h4>Partie III</h4>
+<p><b>1. a)</b> Soit $k(t)=-t\ln t$. $k'(t)=-\ln t-1$ est positif sur $\left]0,\frac1e\right]$ et négatif sur $\left[\frac1e,+\infty\right[$. Donc $k(t)\leq k\left(\frac1e\right)=\frac1e$.</p>
+<p><b>b)</b> $f(0)=0\leq\frac1e$. Pour $t>1$, $f(t)<0$. Pour $0<t\leq1$, $-t\ln t\geq0$ et $1+t^2\geq1$, donc $f(t)\leq-t\ln t\leq\frac1e$.</p>
+<p><b>c)</b> Pour $x>0$ : $F(x)=\int_0^xf(t)\,dt\leq\frac{x}{e}<x$.</p>
+<p><b>2. a)</b> $u_0\in]0,1[$. Supposons $u_n\in]0,1[$. $f$ est continue et strictement positive sur $]0,u_n]$, donc $u_{n+1}=F(u_n)>0$. De plus $F(u_n)<u_n<1$. Donc $u_{n+1}\in]0,1[$.</p>
+<p><b>b)</b> $u_{n+1}=F(u_n)<u_n$ d’après 1.c : la suite est strictement décroissante. Elle est minorée par $0$, donc convergente.</p>
+<p><b>c)</b> Soit $\ell$ sa limite : $0\leq\ell<1$. $F$ est continue, donc $F(\ell)=\ell$. Or $F(x)<x$ pour tout $x>0$. Donc $\ell=0$ : $\lim u_n=0$.</p>
+<h3>Exercice 5. Intégrale et somme<span class="pt">2 points</span></h3>
+<p><b>1.</b> $g$ est continue sur $]0,+\infty[$. En $0^+$, on pose $t=\frac1x$ : $g(x)=t^2e^{-t}\to0=g(0)$ quand $t\to+\infty$. $g$ est continue sur $[0,+\infty[$.</p>
+<p><b>2. a)</b> $L(x)=-\int_1^xg(t)\,dt$. $g$ étant continue sur $[0,+\infty[$, $L$ est dérivable, donc continue sur $[0,+\infty[$.</p>
+<p><b>b)</b> $t\mapsto e^{-\frac1t}$ a pour dérivée $\frac{1}{t^2}e^{-\frac1t}=g(t)$ sur $]0,+\infty[$. Donc $L(x)=\left[e^{-\frac1t}\right]_x^1=\frac1e-e^{-\frac1x}$.</p>
+<p><b>c)</b> $\lim_{x\to0^+}L(x)=\frac1e$. $L$ étant continue en $0$, $L(0)=\frac1e$.</p>
+<p><b>3.</b> $s_n$ est une somme de Riemann de la fonction $g$, continue sur $[0,1]$. Donc $(s_n)$ converge vers $\int_0^1g(t)\,dt=L(0)=\frac1e$.</p>

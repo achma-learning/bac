@@ -1,5 +1,5 @@
 # Bac Maroc — AI Context File
-_Last synced: 2026-12-31 @ 73655dc_
+_Last synced: 2026-12-31 @ ad010c3_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** a free website where Moroccan high-school students find past exams, official programmes and lessons, sorted by stream and subject.
@@ -20,7 +20,7 @@ _Last synced: 2026-12-31 @ 73655dc_
 
 ## 3. Tech Stack
 - **Website:** plain HTML, CSS and browser JavaScript. No framework, no package manager. One library, copied into the repo: PDF.js 6.5 in `lib/pdfjs/`, used only by the reader page.
-- **Poly builder:** Python 3 with `pypdf`, `Pillow`, `qrcode`, `latex2mathml`; Poppler (`pdftoppm`, `pdftocairo`); Node with Playwright (Chromium) to print HTML; the fonts Inter and Noto Sans Arabic; `jbig2dec` for some scans. No version is pinned. Last built with Python 3.13, Node 22, pypdf 6.21.
+- **Poly builder:** Python 3 with `pypdf`, `Pillow`, `qrcode`, `latex2mathml`; Poppler (`pdftoppm`, `pdftocairo`); Node with Playwright (Chromium) to print HTML; the fonts Inter, Noto Sans Arabic and TeX Gyre Termes Math (Debian: `fonts-texgyre-math`); `jbig2dec` for some scans. No version is pinned. Last built with Python 3.13, Node 22, pypdf 6.21.
 - **What kind of project:** static website plus an offline PDF generator.
 - **External services:** Internet Archive (hosts the zip `supports-lycee-maroc-2023`; the site links to files inside it). Teachers' corrigés are linked on BacGuide (free, complete for Physique-Chimie), AlloSchool and MonBac (only partly free; the books say so).
 
@@ -67,6 +67,7 @@ _Last synced: 2026-12-31 @ 73655dc_
 - **Archive `Maths nationnal 2008-2021.pdf` is not official:** a teacher retyped and reworded the papers, and it stops at 2020.
 - **Links in a PDF open in the same tab in browsers' own readers**, and no PDF setting changes that. This is why "Ouvrir" goes to `lire.html`. A downloaded PDF still behaves as its reader decides.
 - **`lib/pdfjs/*.js` were renamed from `.mjs`**, so that any simple server sends them with the right type.
+- **Look closely at printed formulas:** check brackets, matrices and primes on the page itself. `latex2mathml` leaves unknown commands as text (`\arg`), and `* { padding: 0 }` in `poly.css` also hits matrices.
 - **Scans can be rotated by a mark in the file:** the builder handles it. Pages can also be out of order (Français 2020: 1, 2, 3, 6, 4, 5, 7).
 - **`pypdf` cannot read every PDF:** `rewrite` on a session repairs the file first (2012 normale of Physique-Chimie). `dpi` turns heavy scans into light grey images.
 - **GitHub refuses files over 100 MB**, and a Pages site should stay under 1 GB. The site is around 660 MB: check the size before adding more books. Each rebuild also adds the whole PDF to the git history, so finish all the corrigés of a book before rebuilding it, and keep the old "Sujets" file when its content did not change.
@@ -74,9 +75,9 @@ _Last synced: 2026-12-31 @ 73655dc_
 - **`skip` in `config.js`** hides zip files that are already stored in the repo.
 
 ## 7. Current State
-- **Last shipped (PR #16, live):** eight exam books for 2bac and 43 regional exams of Marrakech-Safi for 1bac.
-- **Built, waiting for the merge:** the Français 1bac book, corrigés inside the PDF for all papers of Français, Anglais, Philosophie and Maths sciences expérimentales, the pages Cadres and Sources.
-- **Order of work:** corrigés inside the PDF for the other books (Maths SM, SVT, Physique-Chimie), the other 1bac books, Sciences de l'ingénieur for SM B, then the SVT stream. OCR and high-yield guides come after.
+- **Last shipped (PR #17, live):** the Français 1bac book, corrigés inside the PDF for four books, the pages Cadres and Sources.
+- **Built, waiting for the merge:** Maths SM with a corrigé inside for all 34 papers.
+- **Order of work:** corrigés inside the PDF for the other books (SVT, then Physique-Chimie), the other 1bac books, Sciences de l'ingénieur for SM B, then the SVT stream. OCR and high-yield guides come after.
 - **Still missing:** Marrakech-Safi 2023 and 2026 (all subjects) and 2019 (Français, Histoire-Géographie); national Philosophie 2026; several 2025 and 2026 rattrapages; official keys of Physique-Chimie SP 2008 to 2013.
 - **Next up:** see `TRAJECTORY.md`.
 - **Other open work:** PR #8 (calculator link) edits `config.js` too and overlaps with a note already on `main`.

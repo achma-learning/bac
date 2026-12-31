@@ -16,6 +16,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
 ### Added
+- Maths SM: corrigés written for this site for the last six papers without an official key: 2014 N, 2019 N, 2025 N, 2025 R, 2026 N and 2026 R, with the graphs they ask for. All 34 papers now have their corrigé in the PDF, and a self-evaluation page. ✅ verified (ad010c3): results checked by computer, 0 broken links, 33 QR codes decoded. `(6ef44e6, ad010c3)`
+
+### Fixed
+- In our corrigés, matrix columns touched each other and brackets did not grow around fractions — the page style removed the spacing, and the font had no large brackets. They now use TeX Gyre Termes Math. Maths sciences expérimentales 2025 N and 2026 N were rebuilt. `(6ef44e6, ad010c3)`
+
+---
+
+## 2026-12-31 — corrigés inside the PDF, Cadres and Sources
+_Merged in PR #17 (`2b2b100`). Entries moved here from `[Unreleased]`._
+
+### Added
 - Français 1bac exam book (Marrakech-Safi), two versions: 9 papers from 2016 to 2025, all with their corrigé inside. Papers of 2019 and 2026 exist online only as retyped copies, so they are linked. ✅ verified (56f8e26): 0 broken links, QR codes decoded, every page looked at. `(56f8e26)`
 - Corrigés written for this site when no official key was found, marked "non officiel" on every page: Français 2016 and 2024, Anglais 2008 N and R, 2016 N and R, 2025 N, 2026 N, Maths sciences expérimentales 2025 N and 2026 N. Maths results were checked by computer. `(1056cd1, 56f8e26)`
 - A self-evaluation page after every paper in the "Sujets + corrigés" version, with the QR code of an online solution if there is one. In the books rebuilt so far: Français, Anglais, Philosophie, Maths sciences expérimentales, Physique-Chimie SP. `(1056cd1, 56f8e26)`
