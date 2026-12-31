@@ -15,25 +15,25 @@ A site where every 2bac student finds the national exams of their stream in one 
 _One task after the other, in this order._
 
 ### Now
-- [ ] **T027** — Corrigé inside the PDF for every paper. Order: official key, else our own, marked "non officiel". Keep the self-evaluation page with the QR code. Philosophie: official keys only. Complete: Français 1bac, Anglais, Philosophie, Maths SM, SVT SM, SVT SP, Maths sciences expérimentales, Physique-Chimie SP. Left: Physique-Chimie SM (8 papers) — "all subject have correction in their pdf" · `(8599690, #10, chat)`
-- [ ] **T024** — 1bac Marrakech-Safi, one book per subject, guide in its language: Français is built; then Arabe, Histoire-Géographie, Éducation islamique · `(56f8e26, #10, chat)`
 - [ ] **T002** — Last 2bac SM book: Sciences de l'ingénieur (SM B) · `(#10, #3, chat)`
+- [ ] **T003** — Sciences expérimentales BIOF, SVT stream: Physique-Chimie and SVT books, and a page for the stream. Papers and programmes are ready · `(#10, chat)`
+- [ ] **T031** — Physique-Chimie: detailed step-by-step corrigés inside the PDF, also for papers that have an official key (it gives only short answers). Write our own; the BacGuide ones belong to Pr Youssef Ettaaj, so copying them needs their permission. Until then they stay linked — "include the correction detailer into file" · `(#10, chat)`
 
 ### Next
-- [ ] **T031** — Physique-Chimie: detailed step-by-step corrigés inside the PDF, also for papers that have an official key (it gives only short answers). Write our own; the BacGuide ones belong to Pr Youssef Ettaaj, so copying them needs their permission. Until then they stay linked — "include the correction detailer into file" · `(#10, chat)`
-- [ ] **T003** — Sciences expérimentales BIOF, SVT stream: Physique-Chimie and SVT books, and a page for the stream. Papers and programmes are ready · `(#10, chat)`
 - [ ] **T004** — OCR the exams in French, Arabic and English — base for the study guides · `(#11, chat)`
 - [ ] **T028** — OCR the cadres de référence of 2bac SM, 2bac SP and 1bac sciences: a text version with the weight of each chapter — needed to link questions to chapters · `(#11, chat)`
 - [ ] **T005** — High-yield guide per subject, like https://achma-learning.github.io/qe/high-yield.html: rank, merged questions with model answers, traps, quiz. Method in #12. First: Français 1bac · `(#12, chat)`
 - [ ] **T026** — Concours: gather the papers of BacGuide and Moutamadris, by school. The links are on the Sources page · `(73655dc, chat)`
 - [ ] **T025** — More useful links and YouTube channels, on the Sources page · `(73655dc, chat)`
 - [ ] **T006** — Find the missing papers: Marrakech-Safi 2023 and 2026, Philosophie 2026, Anglais and Maths rattrapage 2026 · `(#3, #10)`
+- [ ] **T008** — Replace `(Pc) 2015 N c (bad quality).pdf` with a clean copy — hard to read · `(#3)`
 
 ### Later
-- [ ] **T008** — Replace `(Pc) 2015 N c (bad quality).pdf` with a clean copy — hard to read · start when: Physique-Chimie SM is rebuilt for T027 · `(#3)`
 - [ ] **T009** — Decide whether to keep the 2021 cadres of other 1bac streams, now that the 2025 ones are on the site · start when: I say so · `(#4)`
 
 ## ✔️ Done (latest 10)
+- [x] **T024** — 1bac Marrakech-Safi, one book per subject, guide in its language: Français, Arabe, Histoire-Géographie, Éducation islamique · `(839e7fb, #10, chat)`
+- [x] **T027** — Corrigé inside the PDF for every paper: official key, else our own, marked "non officiel". All 12 books — "all subject have correction in their pdf" · `(2bfa591, #10, chat)`
 - [x] **T029** — Page "Sources", for students and for AI agents — "add a section source" · `(73655dc, chat)`
 - [x] **T030** — Link to the Drive folder of the 2025 cadres, a backup on the site, and the cadres of all other streams · `(73655dc, #4, chat)`
 - [x] **T007** — 1bac cadres: 2025 edition. No newer one was found · `(73655dc, #4)`
@@ -42,8 +42,6 @@ _One task after the other, in this order._
 - [x] **T021** — Corrections open in a new tab, so the current PDF stays open · `(5730143, #14, chat)`
 - [x] **T019** — Link Pr El Fatihi's solutions for Maths SM 2015–2020 · `(e1829a5, #13, chat)`
 - [x] **T020** — Rename "Polys" to "Examens nationaux / régionaux", grouped by year · `(e1829a5, #13, chat)`
-- [x] **T001** — Poly of Maths SM BIOF, two versions, 33 papers and 24 official answer keys · `(f015283, #9, #10, chat)`
-- [x] **T010** — Easier site with card views — "website look too brute" · `(51e0118, chat)`
 
 ## ❌ Won't Do
 _Nothing rejected so far._

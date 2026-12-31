@@ -17,7 +17,7 @@ What makes it different is the **exam book**: every national exam of a subject i
 - the exercises sorted by chapter, with their page numbers
 - two versions: papers only, to train like on exam day, or papers with the official answers
 
-There are eight books so far: Maths, Physique-Chimie and SVT for sciences maths; Maths, Physique-Chimie and SVT for sciences physiques (all BIOF); and Anglais and Philosophie, shared by all science streams. Each guide is in the language of its exam. For the 1re année, the site has the regional exams of Marrakech-Safi since 2014.
+There are twelve books so far: Maths, Physique-Chimie and SVT for sciences maths; Maths, Physique-Chimie and SVT for sciences physiques (all BIOF); and Anglais and Philosophie, shared by all science streams. For the 1re année, there are four, with the regional exams of Marrakech-Safi: Français, Arabe, Histoire-Géographie and Éducation islamique. Each guide is in the language of its exam.
 
 The site itself is in French, with some files in Arabic and English.
 
