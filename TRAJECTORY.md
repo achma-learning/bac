@@ -1,5 +1,5 @@
 # TRAJECTORY
-_Last synced: 2026-12-31 @ b928f36 · built from: my requests (chat) + GitHub issues #1–#12_
+_Last synced: 2026-12-31 @ a8a9f9b · built from: my requests (chat) + GitHub issues #1–#12_
 
 ## 🎯 Final Goal
 A site where every 2bac student finds the national exams of their stream in one PDF per subject, usable offline, with the official cadre de référence. The exams are read by OCR (French, Arabic, English) to build a study guide per subject. The goal isn't to finish the whole exam: it is to get the highest grade in a limited time of 4 h, 3 h or 2 h, depending on the subject.
@@ -27,10 +27,11 @@ _One task after the other, in this order._
 - [ ] **T008** — Replace `(Pc) 2015 N c (bad quality).pdf` with a clean copy — hard to read · `(#3)`
 
 ### Later
-- [ ] **T032** — Older books made lighter: built and compared page by page, on the working branch, not published. Saves about 240 MB. If space is needed, I also want the cadres of streams we don't cover removed (61 MB at most), keeping the ones for 1bac, SM, SP and SVT and the Google Drive link — "no need to optimise the size" · start when: I say so, or space runs out · `(e307bb0, chat)`
-- [ ] **T009** — Decide whether to keep the 2021 cadres of other 1bac streams, now that the 2025 ones are on the site · start when: I say so · `(#4)`
+- [ ] **T032** — Older books made lighter, about 240 MB less: built and compared page by page, kept in commit `af0a672`, not published — "no need to optimise the size" · start when: I say so, or space runs out · `(af0a672, chat)`
 
 ## ✔️ Done (latest 10)
+- [x] **T033** — Remove the cadres of streams we don't cover, keep the main ones and the Google Drive link — "remove the irrelevant files of cadre reference" · `(a8a9f9b, chat)`
+- [x] **T009** — 2021 cadres of other 1bac streams: not on the site any more, the 2025 ones replaced them · `(73655dc, #4)`
 - [x] **T002** — Sciences de l'ingénieur (SM B), two versions, 32 papers · `(b928f36, #10, #3, chat)`
 - [x] **T003** — Sciences expérimentales BIOF, SVT stream: Physique-Chimie and SVT books, and a page for the stream · `(ef01553, #10, chat)`
 - [x] **T024** — 1bac Marrakech-Safi, one book per subject, guide in its language: Français, Arabe, Histoire-Géographie, Éducation islamique · `(839e7fb, #10, chat)`
@@ -39,8 +40,6 @@ _One task after the other, in this order._
 - [x] **T030** — Link to the Drive folder of the 2025 cadres, a backup on the site, and the cadres of all other streams · `(73655dc, #4, chat)`
 - [x] **T007** — 1bac cadres: 2025 edition. No newer one was found · `(73655dc, #4)`
 - [x] **T022** — Physique-Chimie SM BIOF, two versions · `(9039739, #15, #10, chat)`
-- [x] **T023** — Home page: QR code, share button, better on laptop and phone · `(1bac52d, #15, chat)`
-- [x] **T021** — Corrections open in a new tab, so the current PDF stays open · `(5730143, #14, chat)`
 
 ## ❌ Won't Do
 _Nothing rejected so far._

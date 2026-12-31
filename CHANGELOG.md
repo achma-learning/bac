@@ -15,6 +15,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
+### Changed
+- Page "Cadres": a card "Autres filières" leads to the Google Drive folder with all the 2025 programmes. `(a8a9f9b)`
+- `tools/poly/build.py` keeps the original file when the lighter one would lose a font, and never writes next to the files of this repository. `(af0a672)`
+
+### Removed
+- 52 cadres of streams this site does not cover (47 MB): économie, lettres, langues, STE and STM, agronomie, arts, bac professionnel. Before removing them, all 65 files copied from the Drive folder were found there again. The cadres of 1bac, SM, SP and SVT, and the two official notes, stay. `(a8a9f9b)`
+
+### Known issues
+- Twelve older books can be about 240 MB lighter with the same exam pages. They were built and compared, then set aside at the owner's request: restore the folder `poly/`, `data/polys.json` and the `"light"` lines of `tools/poly/*.json` from `af0a672`. `(af0a672, a8a9f9b)`
+
+---
+
+## 2026-12-31 — Sciences de l'ingénieur and the SVT stream
+_Merged in PR #22 (`e20dea5`). Entries moved here from `[Unreleased]`._
+
 ### Added
 - Sciences de l'ingénieur exam book (SM B), two versions: 32 papers from 2010 to 2025. 29 official keys, and corrigés written for this site for 2017 R, 2018 N and 2022 R, with the diagrams to complete. The 2013 N key leaves four questions blank: they are answered on an extra page. ✅ verified (b928f36): 0 broken links, every page rendered without error. `(bc03217, b928f36)`
 - 2bac SVT: a page for the stream, and two exam books of 22 papers each, from 2016 to 2026. Physique-Chimie has 18 official keys and 4 corrigés written for this site; SVT has 20 and 2. Maths, Anglais and Philosophie are the same exams as for the other streams. ✅ verified (ef01553): 0 broken links, QR codes decoded, each new corrigé compared with its paper. `(e307bb0, 38272be, ef01553)`
