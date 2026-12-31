@@ -255,5 +255,86 @@
    }
   ],
   "inside": 20
+ },
+ {
+  "slug": "arabe-1bac",
+  "section": "1bac",
+  "module": "Arabe",
+  "label": "",
+  "name": "Arabe",
+  "option": "examen régional de Marrakech-Safi",
+  "sessions": 13,
+  "from": 2014,
+  "to": 2025,
+  "cadre": "cadre.html?1bac-arabe",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/1bac/Arabe-Marrakech-Safi_Sujets.pdf",
+    "pages": 56,
+    "size": 14760236
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/1bac/Arabe-Marrakech-Safi_Sujets-Corriges.pdf",
+    "pages": 88,
+    "size": 17735600
+   }
+  ],
+  "inside": 13
+ },
+ {
+  "slug": "hg-1bac",
+  "section": "1bac",
+  "module": "Histoire-Géographie",
+  "label": "",
+  "name": "Histoire-Géographie",
+  "option": "examen régional de Marrakech-Safi",
+  "sessions": 11,
+  "from": 2014,
+  "to": 2025,
+  "cadre": "cadre.html?1bac-hg",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/1bac/Histoire-Geographie-Marrakech-Safi_Sujets.pdf",
+    "pages": 28,
+    "size": 6237014
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/1bac/Histoire-Geographie-Marrakech-Safi_Sujets-Corriges.pdf",
+    "pages": 69,
+    "size": 11533697
+   }
+  ],
+  "inside": 11
+ },
+ {
+  "slug": "islam-1bac",
+  "section": "1bac",
+  "module": "Éducation islamique",
+  "label": "",
+  "name": "Éducation islamique",
+  "option": "examen régional de Marrakech-Safi",
+  "sessions": 10,
+  "from": 2016,
+  "to": 2025,
+  "cadre": "cadre.html?1bac-ei",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/1bac/Education-islamique-Marrakech-Safi_Sujets.pdf",
+    "pages": 41,
+    "size": 10210866
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/1bac/Education-islamique-Marrakech-Safi_Sujets-Corriges.pdf",
+    "pages": 68,
+    "size": 14484978
+   }
+  ],
+  "inside": 10
  }
 ]
