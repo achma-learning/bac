@@ -20,11 +20,11 @@
    {
     "name": "Sujets + corrigés",
     "file": "poly/2bac-sm/SVT-SM-BIOF_Sujets-Corriges.pdf",
-    "pages": 184,
-    "size": 34222850
+    "pages": 210,
+    "size": 34544868
    }
   ],
-  "inside": 19
+  "inside": 21
  },
  {
   "slug": "pc-sm",
@@ -74,11 +74,11 @@
    {
     "name": "Sujets + corrigés",
     "file": "poly/2bac-sp/SVT-SP-BIOF_Sujets-Corriges.pdf",
-    "pages": 227,
-    "size": 33689219
+    "pages": 257,
+    "size": 34583951
    }
   ],
-  "inside": 19
+  "inside": 22
  },
  {
   "slug": "francais-1bac",
