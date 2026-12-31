@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This project does not use version numbers or tags (it is a website, live from `main`), so it does not follow Semantic Versioning: sections are dated instead.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This project does not use version numbers (it is a website, live from `main`), so it does not follow Semantic Versioning: sections and releases are dated instead.
 
 **How to read this:**
 - Newest first. Dates are commit dates. The whole history is here; search it (`Ctrl+F`) for an error message, a file name or a feature.
@@ -14,6 +14,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
+
+### Added
+- First release, `stable-2026-12-31`: a zip of the whole site, to come back to after future changes. `(d23ebc1)`
+- `.github/workflows/archive-release.yml` copies the zip of a release to the Internet Archive. It needs the secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY`; without them it only says so. Not run yet with the keys. `(d23ebc1)`
+
+### Changed
+- `tools/poly/build.py` keeps the original file when the lighter one would lose a font, and never writes next to the files of this repository. `(af0a672)`
+
+### Known issues
+- Twelve older books can be about 240 MB lighter with the same exam pages. They were built and compared, then set aside: restore the folder `poly/`, `data/polys.json` and the `"light"` lines of `tools/poly/*.json` from `af0a672`. `(af0a672)`
+
+---
+
+## 2026-12-31 — Sciences de l'ingénieur and the SVT stream
+_Merged in PR #22 (`e20dea5`). Entries moved here from `[Unreleased]`._
 
 ### Added
 - Sciences de l'ingénieur exam book (SM B), two versions: 32 papers from 2010 to 2025. 29 official keys, and corrigés written for this site for 2017 R, 2018 N and 2022 R, with the diagrams to complete. The 2013 N key leaves four questions blank: they are answered on an extra page. ✅ verified (b928f36): 0 broken links, every page rendered without error. `(bc03217, b928f36)`

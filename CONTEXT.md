@@ -70,14 +70,14 @@ _Last synced: 2026-12-31 @ ad010c3_
 - **Look closely at printed formulas:** check brackets, matrices and primes on the page itself. `latex2mathml` leaves unknown commands as text (`\arg`), and `* { padding: 0 }` in `poly.css` also hits matrices.
 - **Scans can be rotated by a mark in the file:** the builder handles it. Pages can also be out of order (Français 2020: 1, 2, 3, 6, 4, 5, 7).
 - **`pypdf` cannot read every PDF:** `rewrite` on a session repairs the file first (2012 normale of Physique-Chimie). `dpi` turns heavy scans into light grey images.
-- **GitHub refuses files over 100 MB**, and a Pages site should stay under 1 GB. The site is around 870 MB: check the size before adding more books. Each rebuild also adds the whole PDF to the git history, so finish all the corrigés of a book before rebuilding it, and keep the old "Sujets" file when its content did not change.
+- **GitHub refuses files over 100 MB**, and a Pages site should stay under 1 GB. The site is around 912 MB (1 MB = 10⁶ bytes): check the size before adding more books. Each rebuild also adds the whole PDF to the git history, so finish all the corrigés of a book before rebuilding it, and keep the old "Sujets" file when its content did not change.
 - **`.nojekyll`** is empty on purpose; keep it.
 - **`skip` in `config.js`** hides zip files that are already stored in the repo.
 
 ## 7. Current State
-- **Last shipped (PR #21, live):** the 1bac books Arabe, Histoire-Géographie and Éducation islamique, and Physique-Chimie SM complete.
-- **Built, waiting for the merge:** Sciences de l'ingénieur (SM B), and the SVT stream (its page, Physique-Chimie and SVT). All 15 books have a corrigé for every paper.
-- **Order of work:** make the older books lighter, then detailed Physique-Chimie corrigés, high-yield guides and OCR.
+- **Last shipped (PR #22, live):** Sciences de l'ingénieur (SM B), and the SVT stream. All 15 books have a corrigé for every paper.
+- **Stable version:** release `stable-2026-12-31`, with a zip of the whole site. `archive-release.yml` copies a release to the Internet Archive once the two IA secrets exist.
+- **Order of work:** the owner finds the site mostly complete. Next ideas: a high-yield guide (Français 1bac first), a teacher's review of our corrigés, detailed Physique-Chimie corrigés.
 - **Still missing:** Marrakech-Safi 2023 and 2026 (all subjects) and 2019 (Français, Histoire-Géographie); national Philosophie 2026; several 2025 and 2026 rattrapages; official keys of Physique-Chimie SP 2008 to 2013.
 - **Next up:** see `TRAJECTORY.md`.
 - **Other open work:** PR #8 (calculator link) edits `config.js` too and overlaps with a note already on `main`.
