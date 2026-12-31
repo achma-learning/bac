@@ -16,6 +16,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
 ### Added
+- Six exam books, two versions each: SVT SM A (21 papers), Anglais (36), Philosophie (32), Maths for sciences expérimentales (20), Physique-Chimie SP (38), SVT SP (22). Guides are in the language of the exam. ✅ verified (4e03daf): 0 broken links, QR codes decoded, no blank page. `(9f1a144, 3d59d99, 4e03daf)`
+- 1bac: 43 regional exams of Marrakech-Safi, 2014 to 2025, in Français, Arabe, Histoire-Géographie and Éducation islamique, with 35 official keys. ✅ verified (a2beb56): region, year and session read on each paper. `(a2beb56)`
+- Maths SM: the 2014 rattrapage, so all 34 sessions since 2010 are there, and official keys for 2014 R, 2018 N, 2019 R and 2024 N. `(3d59d99)`
+- Links: the YouTube channel Math & Phys, and Moutamadris for entrance exams. `(6a503ca)`
+
+### Changed
+- Physique-Chimie SM: every session now links to a full solution in French by Pr Youssef Ettaaj, on BacGuide. Before, most were in Arabic. `(3d59d99)`
+- `tools/poly/build.py` prints in French, English or Arabic (`texts.py`), and an exam can belong to several streams (`sections`). `(9f1a144)`
+- "Examens nationaux / régionaux" has a group for the exams shared by all science streams. `(6a503ca)`
+
+### Fixed
+- Physique-Chimie SM 2025 and 2026 linked to MonBac corrections that are mostly behind a payment — only the first pages are free, which was missed. They now lead to free ones. Books that still link to MonBac say it is partly paid. `(9f1a144, 3d59d99)`
+- Correction links to Google Drive were credited to AlloSchool. `(9f1a144)`
+
+---
+
+## 2026-12-30 — Physique-Chimie SM and sharing
+_Merged in PR #15 (`5abd9e8`). Entries moved here from `[Unreleased]`._
+
+### Added
 - Physique-Chimie SM exam book, two versions: 38 papers from 2008 to 2026, 28 official answer keys. Every paper has a correction: the official key, a link with QR code to a full solution, or both. ✅ verified (9039739): 0 broken links, 34 QR codes decoded, every paper totals 20 points. `(9039739)`
 - Home page: QR code of the site and a "Partager" button (the phone's share menu, or a copied link). ✅ verified (1bac52d) `(1bac52d)`
 

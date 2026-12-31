@@ -1,0 +1,991 @@
+{
+ "slug": "maths-sx",
+ "name": "Mathématiques",
+ "short": "Maths",
+ "module": "Maths",
+ "label": "SP et SVT",
+ "stream": "2BAC PC et SVT",
+ "section": "2bac-sp",
+ "filiere": "Sciences expérimentales : SP et SVT",
+ "option": "option française (BIOF)",
+ "file": "2bac-sp/Maths-Sciences-experimentales-BIOF",
+ "source": "Kresco, tawjih.pro et akiracours.com",
+ "years": [
+  2026,
+  2016
+ ],
+ "one_exercise_per_domain": true,
+ "guide": {
+  "facts": [
+   [
+    "Durée",
+    "3 h"
+   ],
+   [
+    "Coefficient",
+    "7"
+   ],
+   [
+    "Note",
+    "sur 20"
+   ],
+   [
+    "Structure",
+    "3 ou 4 exercices + un problème"
+   ]
+  ],
+  "goal": "le but n’est pas de tout finir",
+  "rule": "<b>1 point = 9 min en moyenne.</b> Une question à 0,25 point mérite donc 2 min, à 0,5 point 4 min 30, à 1 point 9 min. Au-delà, passez à la suivante : vos minutes rapportent plus ailleurs.",
+  "passes": [
+   [
+    "1. Récolter",
+    "10 min de lecture + 1 h 15",
+    "Les petits exercices d’abord : espace, complexes, probabilités, soit 9 points au même modèle chaque année. Puis limites et dérivée du problème."
+   ],
+   [
+    "2. Construire",
+    "1 h",
+    "Le reste du problème : variations, courbe, intégrale. La suite de la fin est souvent faisable sans le reste."
+   ],
+   [
+    "3. Grappiller",
+    "25 min + 10 min de relecture",
+    "Sur ce qui reste, écrivez une formule, une étape, une conclusion. Puis relisez les calculs faciles : une erreur y coûte cher."
+   ]
+  ],
+  "weights": [
+   {
+    "domain": "Géométrie dans l’espace",
+    "weight": 15,
+    "points": "3",
+    "chapters": "Produit vectoriel, équation d’un plan, sphère, distance d’un point à un plan",
+    "why": "Toujours la même suite de questions."
+   },
+   {
+    "domain": "Nombres complexes",
+    "weight": "",
+    "points": "3 à 5",
+    "chapters": "Équation, forme trigonométrique, rotation, homothétie, triangles",
+    "why": "30 % du cadre avec les probabilités. Beaucoup de « vérifier que »."
+   },
+   {
+    "domain": "Probabilités",
+    "weight": "",
+    "points": "2 à 3",
+    "chapters": "Dénombrement, indépendance, loi d’une variable aléatoire",
+    "why": "Court : comptez d’abord tous les tirages possibles."
+   },
+   {
+    "domain": "Analyse",
+    "weight": 55,
+    "points": "11",
+    "chapters": "Limites, dérivée, étude de fonction, réciproque, intégrale, suites",
+    "why": "Le plus de points. Prenez d’abord limites, dérivée, tableau et courbe."
+   }
+  ],
+  "skills": [
+   [
+    "10 pts",
+    "Application directe",
+    "une définition, une formule, une règle"
+   ],
+   [
+    "7 pts",
+    "Situation habituelle",
+    "trouver soi-même quel résultat utiliser"
+   ],
+   [
+    "3 pts",
+    "Situation inhabituelle",
+    "combiner plusieurs résultats"
+   ]
+  ],
+  "target": "Selon le cadre (50 %, 35 %, 15 %) : on peut viser 17/20 sans aucune question inhabituelle. Les rangs et les durées sont des repères : adaptez-les en vous chronométrant.",
+  "findings": [
+   [
+    "Une sphère, toujours",
+    "Dans les 16 exercices de géométrie de 2016 à 2026 : plan, distance au centre, puis cercle ou point de contact."
+   ],
+   [
+    "Une urne, toujours",
+    "Dans les 16 exercices de probabilités. Lisez bien : tirage simultané, ou successif avec ou sans remise."
+   ],
+   [
+    "Une rotation",
+    "Dans 16 des 20 exercices de nombres complexes. Et souvent une équation du second degré au début."
+   ],
+   [
+    "Une suite et une intégrale",
+    "Dans les 20 sujets, en exercice ou à la fin du problème. Récurrence, monotonie, convergence, limite."
+   ],
+   [
+    "ln ou exponentielle",
+    "La fonction du problème utilise l’une des deux, ou les deux. Apprenez leurs limites de référence."
+   ],
+   [
+    "2020 et 2021 : une exception",
+    "Pas d’espace ni de probabilités ces deux années-là. Depuis 2022, les deux sont à chaque sujet."
+   ]
+  ],
+  "tips": [
+   "Beaucoup de questions disent « Montrer que » : si vous bloquez, admettez le résultat et utilisez-le dans la suite.",
+   "Pas de variations ? Le tableau ou la courbe est parfois donné dans l’énoncé : lisez-y le signe.",
+   "Concluez toujours : asymptote et son équation, suite croissante et majorée donc convergente.",
+   "Exercices indépendants : changez dès que vous bloquez. Calculatrice non programmable autorisée, pas de couleur rouge."
+  ],
+  "cadre": {
+   "title": "Cadre de référence 2025",
+   "text": "Le programme officiel de cette épreuve, chapitre par chapitre.",
+   "url": "https://achma-learning.github.io/bac/cadre.html?maths-sx"
+  }
+ },
+ "domain_pages": [
+  [
+   "Géométrie dans l’espace",
+   "Nombres complexes",
+   "Probabilités"
+  ],
+  [
+   "Suites numériques",
+   "Fonctions et intégrales"
+  ]
+ ],
+ "sessions": [
+  {
+   "id": "2026N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2026-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Forme trigonométrique ; translation ; losange"
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Urne de 11 boules, 3 à la fois ; loi de X"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 11.0,
+     "page": 5,
+     "topic": "Exponentielle et ln ; aire ; réciproque ; suite",
+     "name": "Problème"
+    }
+   ],
+   "dpi": 140
+  },
+  {
+   "id": "2025N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2025-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.5,
+     "page": 2,
+     "topic": "Équation ; homothétie ; points alignés"
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Urne de 6 boules, 2 à la fois ; indépendance ; loi de X"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 11.0,
+     "page": 3,
+     "topic": "ln ; intégrale ; réciproque ; suite",
+     "name": "Problème"
+    }
+   ],
+   "dpi": 140
+  },
+  {
+   "id": "2024N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2024-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Suites numériques",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Suite homographique"
+    },
+    {
+     "n": 2,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 4.0,
+     "page": 3,
+     "topic": "Points du plan ; rotation"
+    },
+    {
+     "n": 4,
+     "domain": "Probabilités",
+     "points": 2.0,
+     "page": 3,
+     "topic": "Urne de 7 boules numérotées ; indépendance"
+    },
+    {
+     "n": 5,
+     "domain": "Fonctions et intégrales",
+     "points": 8.0,
+     "page": 4,
+     "topic": "ln et exponentielle ; aire ; réciproque",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2024-sciences-physiques-option-francais-mathematiques-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2024R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2024-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 4.0,
+     "page": 2,
+     "topic": "Équation ; points du plan"
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 2.0,
+     "page": 3,
+     "topic": "Urne de 8 boules"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 11.0,
+     "page": 3,
+     "topic": "ln ; aire ; réciproque ; suite",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2024-sciences-physiques-option-francais-mathematiques-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2023N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2023-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Points du plan ; rotation"
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Deux urnes ; loi de X"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 11.0,
+     "page": 3,
+     "topic": "ln ; aire ; suite",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2023-sciences-physiques-option-francais-mathematiques-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2023R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2023-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Suites numériques",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Suite homographique"
+    },
+    {
+     "n": 2,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Puissance d’un complexe ; rotation"
+    },
+    {
+     "n": 4,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Urne de 6 boules, 2 à la fois ; épreuves répétées"
+    },
+    {
+     "n": 5,
+     "domain": "Fonctions et intégrales",
+     "points": 8.0,
+     "page": 4,
+     "topic": "Fonction en deux morceaux ; aire",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxl7yzqz029n8tiw0cjzb98j/pdf?lang=fr&doc=key"
+   }
+  },
+  {
+   "id": "2022N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2022-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Translation et rotation"
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Urne de 10 boules"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Primitive et intégrale par parties"
+    },
+    {
+     "n": 5,
+     "domain": "Fonctions et intégrales",
+     "points": 8.5,
+     "page": 3,
+     "topic": "Exponentielle ; réciproque ; suite",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2022-sciences-physiques-option-francais-mathematiques-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2022R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2022-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Suites numériques",
+     "points": 2.5,
+     "page": 2,
+     "topic": "Suite récurrente"
+    },
+    {
+     "n": 2,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Points du plan ; rotation"
+    },
+    {
+     "n": 4,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Urne de 12 boules ; indépendance ; loi de X"
+    },
+    {
+     "n": 5,
+     "domain": "Fonctions et intégrales",
+     "points": 8.5,
+     "page": 3,
+     "topic": "ln ; intégrale ; aire",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2022-sciences-physiques-option-francais-mathematiques-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2021N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2021-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Fonctions et intégrales",
+     "points": 2.0,
+     "page": 2,
+     "topic": "Équations avec l’exponentielle"
+    },
+    {
+     "n": 2,
+     "domain": "Suites numériques",
+     "points": 4.0,
+     "page": 2,
+     "topic": "Suite homographique"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Équation ; homothétie ; rotation"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 9.0,
+     "page": 3,
+     "topic": "ln ; intégrale ; réciproque",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2021-sciences-physiques-option-francais-mathematiques-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2021R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2021-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Suites numériques",
+     "points": 4.0,
+     "page": 2,
+     "topic": "Suite homographique"
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Équation ; rotation ; homothétie"
+    },
+    {
+     "n": 3,
+     "domain": "Fonctions et intégrales",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Fonction x + ln x"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 8.0,
+     "page": 3,
+     "topic": "Exponentielle ; intégrale ; réciproque",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2021-sciences-physiques-option-francais-mathematiques-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2020N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2020-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Suites numériques",
+     "points": 4.0,
+     "page": 2,
+     "topic": "Suite homographique"
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Équation ; rotation"
+    },
+    {
+     "n": 3,
+     "domain": "Fonctions et intégrales",
+     "points": 4.0,
+     "page": 3,
+     "topic": "ln ; intégrale"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 7.0,
+     "page": 3,
+     "topic": "Exponentielle ; réciproque",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2020-sciences-physiques-option-francais-mathematiques-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2020R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2020-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Suites numériques",
+     "points": 2.0,
+     "page": 2,
+     "topic": "Suite homographique"
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Équation ; rotation"
+    },
+    {
+     "n": 3,
+     "domain": "Fonctions et intégrales",
+     "points": 4.0,
+     "page": 3,
+     "topic": "Exponentielle ; intégrale"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 9.0,
+     "page": 3,
+     "topic": "Exponentielle ; suite",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2020-sciences-physiques-option-francais-mathematiques-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2019N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2019-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Équation ; rotation"
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Urne de 10 boules, 3 à la fois"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 11.0,
+     "page": 3,
+     "topic": "ln ; intégrale ; aire ; suite",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-sciences-physiques-option-francais-mathematiques-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2019R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2019-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Équation ; rotation"
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Urne de 6 boules, 3 avec remise"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 11.0,
+     "page": 3,
+     "topic": "Exponentielle ; aire ; suite",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-sciences-physiques-option-francais-mathematiques-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2018N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2018-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Équation ; rotation"
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Urne de 9 boules ; loi de X"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 11.0,
+     "page": 3,
+     "topic": "Exponentielle ; aire ; suite",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2018-sciences-physiques-option-francais-mathematiques-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2018R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2018-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Équation ; rotation"
+    },
+    {
+     "n": 3,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Urne de 12 boules ; indépendance"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 2.0,
+     "page": 3,
+     "topic": "Primitive et intégrale par parties"
+    },
+    {
+     "n": 5,
+     "domain": "Fonctions et intégrales",
+     "points": 9.0,
+     "page": 3,
+     "topic": "ln ; suite",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2018-sciences-physiques-option-francais-mathematiques-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2017N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2017-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Urne de 8 boules numérotées ; loi de X"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Forme trigonométrique"
+    },
+    {
+     "n": 4,
+     "domain": "Fonctions et intégrales",
+     "points": 11.0,
+     "page": 3,
+     "topic": "ln ; intégrale ; aire ; suite",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2017-sciences-physiques-option-francais-mathematiques-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2017R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2017-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 2,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Urne de 10 boules ; loi de X"
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Équation ; rotation"
+    },
+    {
+     "n": 4,
+     "domain": "Suites numériques",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Suite affine"
+    },
+    {
+     "n": 5,
+     "domain": "Fonctions et intégrales",
+     "points": 8.5,
+     "page": 4,
+     "topic": "Exponentielle ; intégrale ; aire",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2017-sciences-physiques-option-francais-mathematiques-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2016N",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2016-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Suites numériques",
+     "points": 2.5,
+     "page": 2,
+     "topic": "Suite homographique"
+    },
+    {
+     "n": 2,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Équation ; rotation"
+    },
+    {
+     "n": 4,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Urne de 10 boules ; loi de X"
+    },
+    {
+     "n": 5,
+     "domain": "Fonctions et intégrales",
+     "points": 8.5,
+     "page": 4,
+     "topic": "Exponentielle ; aire",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4r9ud02o7z5aulfrwwtf7/pdf?lang=fr&doc=key"
+   }
+  },
+  {
+   "id": "2016R",
+   "src": "https://kresco.ma/annales-bac/files/maths-2bac-pc-svt-2016-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "domain": "Suites numériques",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Suite affine"
+    },
+    {
+     "n": 2,
+     "domain": "Géométrie dans l’espace",
+     "points": 3.0,
+     "page": 2,
+     "topic": ""
+    },
+    {
+     "n": 3,
+     "domain": "Nombres complexes",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Équation ; rotation"
+    },
+    {
+     "n": 4,
+     "domain": "Probabilités",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Urne de 10 boules numérotées ; loi de X"
+    },
+    {
+     "n": 5,
+     "domain": "Fonctions et intégrales",
+     "points": 8.0,
+     "page": 4,
+     "topic": "ln ; intégrale ; aire",
+     "name": "Problème"
+    }
+   ],
+   "key": {
+    "src": "https://app.akiracours.com/api/exam-papers/cmxm4u1vg039lz5auugs6rb9r/pdf?lang=fr&doc=key"
+   }
+  }
+ ],
+ "online": {
+  "2026N": {
+   "corrige": "https://monbac.ma/sciences-physiques/mathematiques/2026-session-normale/corrige"
+  },
+  "2025N": {},
+  "2024N": {},
+  "2024R": {},
+  "2023N": {},
+  "2023R": {},
+  "2022N": {},
+  "2022R": {},
+  "2021N": {},
+  "2021R": {},
+  "2020N": {},
+  "2020R": {},
+  "2019N": {},
+  "2019R": {},
+  "2018N": {},
+  "2018R": {},
+  "2017N": {},
+  "2017R": {},
+  "2016N": {},
+  "2016R": {}
+ }
+}

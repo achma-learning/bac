@@ -1,0 +1,1157 @@
+{
+ "slug": "svt-sp",
+ "name": "Sciences de la vie et de la Terre",
+ "short": "SVT",
+ "module": "SVT",
+ "label": "SP",
+ "stream": "2BAC SP",
+ "section": "2bac-sp",
+ "filiere": "Sciences physiques",
+ "option": "option française (BIOF)",
+ "file": "2bac-sp/SVT-SP-BIOF",
+ "source": "Kresco, tawjih.pro et AlloSchool",
+ "years": [
+  2026,
+  2016
+ ],
+ "choice_note": "Exercice 4 ou exercice 5, au choix : comptez un seul des deux.",
+ "guide": {
+  "facts": [
+   [
+    "Durée",
+    "3 h"
+   ],
+   [
+    "Coefficient",
+    "5"
+   ],
+   [
+    "Note",
+    "sur 20"
+   ],
+   [
+    "Structure",
+    "partie I (5 pts) + 3 ou 4 exercices (15 pts)"
+   ]
+  ],
+  "goal": "le but n’est pas de tout finir",
+  "rule": "<b>1 point = 9 min en moyenne.</b> Une question à 0,25 point mérite donc 2 min, à 0,5 point 4 min 30, à 1 point 9 min. Au-delà, passez à la suivante : vos minutes rapportent plus ailleurs.",
+  "passes": [
+   [
+    "1. Récolter",
+    "10 min de lecture + 1 h 15",
+    "La partie I d’abord, en 25 min : 5 points sans document. Puis, dans chaque exercice, les questions « décrivez » et « comparez »."
+   ],
+   [
+    "2. Construire",
+    "1 h",
+    "Les questions à méthode : séquence de l’ARNm et des acides aminés, échiquier de croisement, carte factorielle."
+   ],
+   [
+    "3. Grappiller",
+    "25 min + 10 min de relecture",
+    "Les questions « expliquez » : reliez les documents avec « donc ». Une hypothèse claire et une justification valent déjà des points."
+   ]
+  ],
+  "weights": [
+   {
+    "domain": "Partie I : restitution",
+    "weight": 25,
+    "points": "5",
+    "chapters": "Définir, citer, QCM, vrai ou faux",
+    "why": "Du cours pur : les points les plus rapides."
+   },
+   {
+    "domain": "Information génétique",
+    "weight": 25,
+    "points": "5 à 8",
+    "chapters": "Du gène à la protéine ; méiose ; lois de Mendel",
+    "why": "La plus fréquente, et toujours la même méthode."
+   },
+   {
+    "domain": "Matière organique et énergie",
+    "weight": 25,
+    "points": "5 à 6",
+    "chapters": "Respiration, fermentation, muscle, ATP",
+    "why": "Lire des courbes, puis relier à la mitochondrie."
+   },
+   {
+    "domain": "Déchets et environnement",
+    "weight": 25,
+    "points": "4 à 6",
+    "chapters": "Ordures, eaux, air, énergie nucléaire",
+    "why": "Beaucoup de lecture, mais peu de cours à savoir."
+   },
+   {
+    "domain": "Chaînes de montagnes",
+    "weight": 25,
+    "points": "5",
+    "chapters": "Subduction, collision, métamorphisme, granite",
+    "why": "Un schéma ou un trajet température-pression revient souvent."
+   }
+  ],
+  "skills": [
+   [
+    "5 pts",
+    "Restitution",
+    "dans la partie I"
+   ],
+   [
+    "15 pts",
+    "Raisonnement",
+    "avec les documents, dans la partie II"
+   ],
+   [
+    "À apporter",
+    "Matériel",
+    "calculatrice non programmable, règle, papier millimétré"
+   ]
+  ],
+  "target": "Quatre domaines de 5 points : la partie I porte sur l’un d’eux, la partie II sur les trois autres. Points par domaine : sujets de 2021 à 2026. Les rangs et les durées sont des repères : adaptez-les en vous chronométrant.",
+  "findings": [
+   [
+    "La génétique, presque toujours",
+    "Dans la partie II de 21 sujets sur 22, pour 5 points ou plus : une maladie et sa protéine, puis un croisement."
+   ],
+   [
+    "La partie I change de domaine",
+    "De 2016 à 2026 : énergie 8 fois, géologie 6, environnement 6, génétique 1, au choix 1."
+   ],
+   [
+    "De l’ADN à la protéine",
+    "ARNm, tableau du code génétique, acides aminés, puis lien entre mutation, protéine et maladie."
+   ],
+   [
+    "Une histoire de mitochondrie",
+    "En énergie, on compare souvent un muscle sain et un muscle malade ou fatigué : dioxygène, lactate, ATP."
+   ],
+   [
+    "Des lieux du Maroc",
+    "Moulouya, Souss, Sebou, Triffa, Jorf Lasfar : comparez les mesures aux normes, puis proposez deux solutions."
+   ],
+   [
+    "La géologie peut manquer",
+    "Pas de géologie en 2021 ni en 2024. Elle est revenue en 2025 et 2026."
+   ]
+  ],
+  "tips": [
+   "Écrivez chaque étape : les clés officielles donnent 0,25 point pour l’ARNm, puis pour les acides aminés, puis pour la conclusion.",
+   "Pas d’explication ? Décrivez le document : hausse, baisse, valeurs avec leurs unités. C’est noté à part.",
+   "« Proposez une hypothèse » est une question à part : une phrase claire suffit.",
+   "Croisement : donnez toujours dominance, liaison ou indépendance, puis génotypes, gamètes et échiquier."
+  ],
+  "cadre": {
+   "title": "Cadre de référence 2025",
+   "text": "Le programme officiel de cette épreuve, objectif par objectif.",
+   "url": "https://achma-learning.github.io/bac/cadre.html?svt-sp"
+  }
+ },
+ "domain_pages": [
+  [
+   "Restitution des connaissances",
+   "Matière organique et énergie"
+  ],
+  [
+   "Information génétique et transmission"
+  ],
+  [
+   "Déchets, pollution et environnement",
+   "Chaînes de montagnes et géologie"
+  ]
+ ],
+ "sessions": [
+  {
+   "id": "2026N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2026-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Konzo : manioc et respiration cellulaire",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Expériences de Mendel, Griffith et Hershey",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 9,
+     "topic": "Pergélisol et réchauffement climatique",
+     "name": "Exercice 3"
+    }
+   ],
+   "note": "page de garde absente",
+   "dpi": 140
+  },
+  {
+   "id": "2026R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2026-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Déficit immunitaire des enfants bulles",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Deux caractères du ver à soie",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 6,
+     "topic": "Rejets industriels de Jorf Lasfar",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 5.0,
+     "page": 9,
+     "topic": "Granites de l’Himalaya",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2025N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2025-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Chou puant : respiration et chaleur",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Adrénoleucodystrophie ; croisements de cobayes",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Eaux souterraines de la plaine de Triffa",
+     "name": "Exercice 3"
+    }
+   ],
+   "dpi": 140,
+   "key": {
+    "src": "https://www.alloschool.com/assets/documents/course-399/examen-national-svt-sciences-physiques-2025-normale-corrige.pdf"
+   }
+  },
+  {
+   "id": "2025R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2025-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Environnement",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Asthénozoospermie et métabolisme",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Syndrome de Marfan",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Deux caractères de la tomate",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Granite et métamorphisme des Vosges",
+     "name": "Exercice 4"
+    }
+   ],
+   "key": {
+    "src": "https://www.alloschool.com/assets/documents/course-399/examen-national-svt-sciences-physiques-2025-rattrapage-corrige.pdf"
+   }
+  },
+  {
+   "id": "2024N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2024-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Environnement",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Obésité et métabolisme énergétique",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 6.0,
+     "page": 3,
+     "topic": "Émail dentaire ; transmission de caractères",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Déchets, pollution et environnement",
+     "points": 4.0,
+     "page": 5,
+     "topic": "Réchauffement climatique et CO₂",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2024-sciences-physiques-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2024R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2024-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Entraînement et endurance",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 6.0,
+     "page": 3,
+     "topic": "Maladie neurodégénérative ; transmission de caractères",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Déchets, pollution et environnement",
+     "points": 4.0,
+     "page": 5,
+     "topic": "Margines des huileries d’olive",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2024-sciences-physiques-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2023N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2023-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Environnement",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Syndrome NARP et mitochondrie",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Hypercholestérolémie familiale",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Pelage du chat",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Massif de l’Arize",
+     "name": "Exercice 4"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2023-sciences-physiques-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2023R",
+   "src": "https://tawjih.pro/api/documents/file/bac-2023-sciences-physiques-option-francais-svt-rattrapage-sujet-tawjih-pro.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 2,
+     "topic": "Xeroderma pigmentosum",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Deux caractères de la drosophile",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Pollution par les plastiques",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Massif du Chenaillet",
+     "name": "Exercice 4"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2023-sciences-physiques-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2022N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2022-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Information génétique et transmission",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Anémie de Blackfan-Diamond ; transmission",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Riziculture et méthane",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Magmatisme des zones de subduction",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2022-sciences-physiques-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2022R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2022-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Myopathie et effort intense",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Mélanine et couleur des cheveux ; transmission",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Ordures ménagères et lixiviats",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2022-sciences-physiques-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2021N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2021-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 6.0,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Information génétique et transmission",
+     "points": 4.0,
+     "page": 2,
+     "topic": "Plumage du poulet",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 4.0,
+     "page": 3,
+     "topic": "Hémochromatose",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Déchets, pollution et environnement",
+     "points": 6.0,
+     "page": 4,
+     "topic": "Eaux usées de la région de Taza",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2021-sciences-physiques-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2021R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2021-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 6.0,
+     "page": 1,
+     "topic": "Environnement",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 6.0,
+     "page": 2,
+     "topic": "Effet du cyanure sur le muscle",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Maladie de Wilson",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Information génétique et transmission",
+     "points": 4.5,
+     "page": 4,
+     "topic": "Deux caractères du porc",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2021-sciences-physiques-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2020N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2020-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Environnement ou géologie, au choix",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 7.0,
+     "page": 3,
+     "topic": "Maladie pulmonaire et fonction musculaire",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 4.0,
+     "page": 5,
+     "topic": "Moustiques résistants aux insecticides",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Information génétique et transmission",
+     "points": 4.0,
+     "page": 6,
+     "topic": "Mutations de la drosophile",
+     "name": "Exercice 3"
+    }
+   ]
+  },
+  {
+   "id": "2020R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2020-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Renouvellement de l’ATP",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 4.0,
+     "page": 4,
+     "topic": "Cancer du poumon et gène EGFR",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Information génétique et transmission",
+     "points": 4.0,
+     "page": 5,
+     "topic": "Corolle du muflier",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Déchets, pollution et environnement",
+     "points": 4.0,
+     "page": 5,
+     "topic": "Trou d’ozone (au choix avec l’exercice 5)",
+     "name": "Exercice 4"
+    },
+    {
+     "n": 5,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 4.0,
+     "page": 7,
+     "topic": "Magmatisme des Andes (au choix avec l’exercice 4)",
+     "name": "Exercice 5"
+    }
+   ],
+   "choice": true,
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2020-sciences-physiques-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2019N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2019-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Performances en haute altitude",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Cancer du sein",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Lin résistant à deux champignons",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Pesticides de la plaine de Souss",
+     "name": "Exercice 4"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-sciences-physiques-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2019R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2019-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Environnement",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Deux souches de levure",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Pilosité des chiens mexicains",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Chaîne de l’Himalaya",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-sciences-physiques-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2018N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2018-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 2,
+     "topic": "Diabète Mody-2",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Pelage du lapin",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Rejets dans la Moulouya",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Les Alpes occidentales",
+     "name": "Exercice 4"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2018-sciences-physiques-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2018R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2018-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Génétique",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Vieillissement des muscles",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Traitement des ordures ménagères",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Chaîne d’Oman et ophiolite",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2018-sciences-physiques-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2017N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2017-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Information génétique et transmission",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Plumage de la caille japonaise",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Nitrates de la région de M’nasra",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Chaîne du Karakorum",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2017-sciences-physiques-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2017R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2017-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Entraînement et dopage",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 3.0,
+     "page": 4,
+     "topic": "Cycle cellulaire de la fève",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Information génétique et transmission",
+     "points": 2.0,
+     "page": 5,
+     "topic": "Plumage et yeux des pigeons",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Changements climatiques et COP22",
+     "name": "Exercice 4"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2017-sciences-physiques-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2016N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2016-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Fatigue musculaire et tabac",
+     "name": "Sujet 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Méiose ; croisements de drosophiles",
+     "name": "Sujet 2"
+    },
+    {
+     "n": 3,
+     "domain": "Déchets, pollution et environnement",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Pollution du fleuve Sebou",
+     "name": "Sujet 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2016-sciences-physiques-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   }
+  },
+  {
+   "id": "2016R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-pc-2016-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Environnement",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Mitochondrie et synthèse d’ATP",
+     "name": "Sujet 1"
+    },
+    {
+     "n": 2,
+     "domain": "Information génétique et transmission",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Bactéries résistantes ; diamants mandarins",
+     "name": "Sujet 2"
+    },
+    {
+     "n": 3,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Formation d’une chaîne alpine",
+     "name": "Sujet 3"
+    }
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2016-sciences-physiques-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   }
+  }
+ ],
+ "online": {
+  "2026N": {},
+  "2026R": {},
+  "2025N": {},
+  "2025R": {},
+  "2024N": {},
+  "2024R": {},
+  "2023N": {},
+  "2023R": {},
+  "2022N": {},
+  "2022R": {},
+  "2021N": {},
+  "2021R": {},
+  "2020N": {},
+  "2020R": {},
+  "2019N": {},
+  "2019R": {},
+  "2018N": {},
+  "2018R": {},
+  "2017N": {},
+  "2017R": {},
+  "2016N": {},
+  "2016R": {}
+ }
+}

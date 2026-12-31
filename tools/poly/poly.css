@@ -4,7 +4,7 @@ body { font: 9.4pt/1.4 Inter, "DejaVu Sans", sans-serif; color: #000; -webkit-pr
 a { color: inherit; text-decoration: none; }
 .page { position: relative; width: 210mm; height: 297mm; padding: 19mm 13mm 14mm; break-after: page; overflow: hidden; }
 .bar { position: absolute; top: 7mm; left: 13mm; right: 13mm; height: 7.5mm; display: flex; align-items: center; gap: 2mm; border-bottom: .3mm solid #000; padding-bottom: 1.6mm; }
-.bar .where { margin-left: auto; font-size: 8pt; } .bar .where b { font-size: 9pt; margin-right: 1.5mm; }
+.bar .where { margin-inline-start: auto; font-size: 8pt; } .bar .where b { font-size: 9pt; margin-inline-end: 1.5mm; }
 .btn { display: inline-flex; justify-content: space-between; gap: 2mm; border: .25mm solid #000; border-radius: 1.4mm; padding: .5mm 2.4mm; font-size: 7.8pt; font-weight: 600; white-space: nowrap; }
 .btn.dark { background: #e4e4e4; } .btn.web { border-style: dashed; font-weight: 500; }
 .foot { position: absolute; bottom: 5mm; left: 13mm; right: 13mm; display: flex; justify-content: space-between; font-size: 7pt; }
@@ -12,18 +12,18 @@ a { color: inherit; text-decoration: none; }
 h1 { font-size: 21pt; line-height: 1.15; } h1, .sub { text-align: center; } .kicker { text-align: center; font-size: 8pt; letter-spacing: .13em; }
 .sub { margin-top: 1mm; font-size: 9pt; }
 h2 { background: #e4e4e4; border-radius: 1mm; padding: 1.1mm 2.5mm; margin: 4mm 0 2mm; font-size: 10.5pt; }
-table { width: 100%; border-collapse: collapse; } td, th { padding: 1.25mm 1.5mm; border-top: .2mm solid #999; text-align: left; vertical-align: middle; } th { font-size: 7.6pt; border-top: 0; }
-.small { font-size: 7.6pt; line-height: 1.4; } .num { text-align: right; white-space: nowrap; }
+table { width: 100%; border-collapse: collapse; } td, th { padding: 1.25mm 1.5mm; border-top: .2mm solid #999; text-align: start; vertical-align: middle; } th { font-size: 7.6pt; border-top: 0; }
+.small { font-size: 7.6pt; line-height: 1.4; } .num { text-align: end; white-space: nowrap; }
 .cover { padding-top: 11mm; } .cover .head { display: flex; justify-content: space-between; border-bottom: .5mm solid #000; padding-bottom: 2mm; margin-bottom: 5mm; font-size: 8.4pt; }
 .toc { margin-top: 4mm; } .toc td { padding: 1.42mm 1mm; } .toc .y { font-size: 12.5pt; font-weight: 800; width: 15mm; } .toc .btn { width: 26mm; } .toc .c { width: 28mm; } .toc .btn.web { justify-content: center; }
 .front { display: flex; gap: 2mm; margin-top: 4mm; } .front .btn { flex: 1; padding: 1.4mm 3mm; font-size: 8.6pt; }
 .legend { margin-top: 3mm; border-top: .3mm solid #000; padding-top: 2mm; }
 .facts { text-align: center; font-size: 8.8pt; margin-top: 1.2mm; }
 .big { font-size: 13pt; font-weight: 800; }
-.skills { display: grid; grid-template-columns: 1fr 1fr 1fr; border: .25mm solid #000; border-radius: 1.4mm; overflow: hidden; } .skills div { padding: 1.2mm 2mm; font-size: 7.4pt; line-height: 1.3; } .skills div + div { border-left: .25mm solid #000; } .skills b { font-size: 8.6pt; }
+.skills { display: grid; grid-template-columns: 1fr 1fr 1fr; border: .25mm solid #000; border-radius: 1.4mm; overflow: hidden; } .skills div { padding: 1.2mm 2mm; font-size: 7.4pt; line-height: 1.3; } .skills div + div { border-inline-start: .25mm solid #000; } .skills b { font-size: 8.6pt; }
 .find { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm 5mm; } .find p { font-size: 8.3pt; line-height: 1.38; } .find b { display: block; font-size: 9pt; }
 .bottom { display: flex; gap: 5mm; align-items: flex-start; } .bottom > div:first-child { flex: 1; }
-ul { padding-left: 4mm; } li { font-size: 8.5pt; line-height: 1.4; margin-bottom: .9mm; }
+ul { padding-inline-start: 4mm; } li { font-size: 8.5pt; line-height: 1.4; margin-bottom: .9mm; }
 .qr { width: 46mm; margin-top: 4mm; border: .3mm solid #000; border-radius: 1.4mm; padding: 2mm; text-align: center; font-size: 7.4pt; line-height: 1.3; } .qr svg { width: 27mm; height: 27mm; display: block; margin: 1mm auto; } .qr b { font-size: 8.6pt; }
 .themes td { padding: .22mm 1.5mm; font-size: 8pt; line-height: 1.3; } .themes .btn { padding: 0 2mm; font-size: 7.4pt; } h2.t { margin: 2mm 0 .4mm; padding: .5mm 2.5mm; font-size: 9.6pt; } .themes .box { width: 6mm; } .themes .s { width: 27mm; font-weight: 600; } .themes .p { width: 17mm; } .themes .g { width: 20mm; }
 .box i { display: block; width: 3mm; height: 3mm; border: .25mm solid #000; border-radius: .5mm; }
@@ -31,5 +31,7 @@ ul { padding-left: 4mm; } li { font-size: 8.5pt; line-height: 1.4; margin-bottom
 .older { display: flex; flex-wrap: wrap; gap: 1mm; align-items: center; margin: 1.6mm 0 1mm; font-size: 7.6pt; } .older .btn { padding: 0 1.8mm; font-size: 7.2pt; font-weight: 500; }
 .symbols { position: absolute; left: 13mm; right: 13mm; bottom: 9.2mm; font-size: 6.6pt; line-height: 1.25; text-align: center; }
 .rule { font-size: 8.8pt; } .passes { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2mm; margin-top: 2mm; } .passes div { border: .25mm solid #000; border-radius: 1.4mm; padding: 1.4mm 2.4mm; font-size: 8pt; line-height: 1.36; } .passes b { font-size: 9.4pt; } .passes i { display: block; font-style: normal; font-size: 7.6pt; margin-bottom: .6mm; }
-.where-points td { padding: .9mm 1.5mm; } .where-points td:first-child { width: 7mm; } .where-points td:last-child { width: 58mm; padding-left: 4mm; } .where-points th:last-child { padding-left: 4mm; } .where-points .big { white-space: nowrap; font-size: 11.5pt; }
+.where-points td { padding: .9mm 1.5mm; } .where-points td:first-child { width: 7mm; } .where-points td:last-child { width: 58mm; padding-inline-start: 4mm; } .where-points th:last-child { padding-inline-start: 4mm; } .where-points .big { white-space: nowrap; font-size: 11.5pt; }
 .target { margin-top: 1.4mm; } #guide h1 { font-size: 18pt; } #guide h2 { margin: 2.6mm 0 1.4mm; padding: .8mm 2.5mm; font-size: 10pt; } #guide .find { gap: 1.6mm 5mm; } #guide .find p { font-size: 8pt; } #guide li { font-size: 8.2pt; margin-bottom: .6mm; } #guide .qr { margin-top: 3mm; }
+/* Arabic: a font made for it, a little larger, and no letter spacing, which would break the joined letters. */
+[dir=rtl] body { font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif; line-height: 1.6; } [dir=rtl] .kicker { letter-spacing: 0; font-size: 9pt; } [dir=rtl] h1 { line-height: 1.45; }

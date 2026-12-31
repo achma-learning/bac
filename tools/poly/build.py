@@ -6,6 +6,7 @@ Needs pypdf, Pillow, qrcode, pdftoppm (Poppler), node with Playwright, and the I
 Each subject makes two PDFs: "Sujets" and "Sujets + corrigés". Exam pages and the official
 "éléments de réponse" keep their original look; this script only adds the header, footer and
 links around them. Corrigés written by teachers are not copied: a sheet links to them.
+The pages it adds are in the language of the exam ("lang" in the data, words in texts.py).
 """
 import hashlib
 import html
@@ -23,22 +24,20 @@ import qrcode.image.svg
 from PIL import Image, ImageOps
 from pypdf import PdfReader, PdfWriter, Transformation
 
+from texts import TEXTS
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 MM = 72 / 25.4
 # Where an exam page goes: left, bottom, width, height in points.
 AREA = (9 * MM, 11 * MM, 192 * MM, 269 * MM)
 SITE = "https://achma-learning.github.io/bac/"
-KIND = {"N": "Normale", "R": "Rattrapage"}
+SITES = {"monbac": "MonBac.ma (en partie payant)", "alloschool": "AlloSchool", "drive.google": "BacGuide"}
 esc = html.escape
 
 
-def label(sid):
-    return f"{KIND[sid[4]]} {sid[:4]}"
-
-
-def points(n):
-    return "" if n is None else f"{n:g}".replace(".", ",") + (" pts" if n >= 2 else " pt")
+def site_name(url):
+    return next((name for part, name in SITES.items() if part in url), "")
 
 
 def qr(url):
@@ -111,6 +110,7 @@ def document(src, cache, plan=None, dpi=None, rewrite=False):
 
 
 def place(page, scan, legend=""):
+    scan.pop("/Annots", None)  # old links of the source file, some of them broken
     box = scan.mediabox
     left, bottom, width, height = AREA
     if legend:  # keep room for the line under the page
@@ -125,6 +125,8 @@ def place(page, scan, legend=""):
 class Poly:
     def __init__(self, data, scans, keys, with_answers):
         self.d, self.scans, self.keys, self.answers = data, scans, keys, with_answers
+        self.lang = data.get("lang", "fr")
+        self.t = TEXTS[self.lang]
         self.sessions = data["sessions"]
         self.solved = data.get("solutions", {}).get("sessions", {})
         self.pages, self.start, self.answer_page = [], {}, {}
@@ -136,6 +138,16 @@ class Poly:
                 self.answer_page[s["id"]] = n
                 n += len(keys.get(s["id"], [])) + self.has_sheet(s["id"])
         self.total = n - 1
+
+    def label(self, sid):
+        return f"{self.t[sid[4]]} {sid[:4]}"
+
+    def points(self, n):
+        return "" if n is None else f"{n:g}".replace(".", self.t["decimal"]) + " " + self.t["points" if n >= 2 else "point"]
+
+    def item(self, x):
+        """What the paper calls this part: "Exercice 2", or its own name."""
+        return x.get("name") or f'{self.t["exercise"]} {x["n"]}'
 
     def has_sheet(self, sid):
         """A sheet that links to a teacher's corrigé: when there is no official key, or a full solution exists."""
@@ -153,13 +165,13 @@ class Poly:
         n = len(self.pages) + 1
         if legend:
             body += f'<p class="symbols">{esc(legend)}</p>'
-        foot = f'<div class="foot"><span>2BAC SM · {esc(self.d["short"])} · {esc(self.d["option"])}</span><b>{n} / {self.total}</b></div>'
+        foot = f'<div class="foot"><span>{esc(self.d["stream"])} · {esc(self.d["short"])} · {esc(self.d["option"])}</span><b dir="ltr">{n} / {self.total}</b></div>'
         self.pages.append(f'<section class="page {cls}" id="{pid}">{body}{foot}</section>')
 
     def button(self, sid, what):
         """A button to a page of this PDF, or to a website when it is not included."""
         page = (self.start if what == "sujet" else self.answer_page).get(sid)
-        name = "Sujet" if what == "sujet" else "Corrigé"
+        name = self.t[what]
         if page:
             anchor = f"s{sid}" if what == "sujet" else f"c{sid}"
             return f'<a class="btn{"" if what == "sujet" else " dark"}" href="#{anchor}"><span>{name}</span><span>{page}</span></a>'
@@ -167,110 +179,114 @@ class Poly:
         return f'<a class="btn web" href="{esc(url)}">{name} ↗</a>' if url else "–"
 
     def cover(self):
-        d = self.d
+        d, t = self.d, self.t
         new, old = d["years"]
         rows = "".join(
             f'<tr><td class="y">{y}</td>' + "".join(f'<td class="c">{self.button(f"{y}{k}", w)}</td>' for k in "NR" for w in ("sujet", "corrige")) + "</tr>"
             for y in range(new, old - 1, -1))
         count = len(self.keys)
         solved = " " + esc(d["solutions"]["about"]) if self.solved else ""
-        inside = f"Après chaque sujet : les éléments de réponse officiels ({count} sessions) et, si une solution de professeur existe en ligne, une fiche avec son lien et son QR code.{solved}" if self.answers \
-            else f"Cette version contient les sujets seuls, pour travailler dans les conditions de l’examen. Les corrigés s’ouvrent en ligne.{solved}"
+        inside = (t["inside_all" if count else "inside_all_no_key"].format(n=count) if self.answers else t["inside"]) + solved
         self.add("sommaire", f'''
-<div class="head"><span>2e année du baccalauréat<br><b>{esc(d["filiere"])}</b></span><span style="text-align:right">Examen national unifié<br><b>{esc(d["option"])}</b></span></div>
-<p class="kicker">{"SUJETS ET CORRIGÉS" if self.answers else "RECUEIL DES SUJETS"}</p><h1>{esc(d["name"])}</h1>
-<p class="sub">{len(self.sessions)} sujets officiels, de {self.sessions[-1]["id"][:4]} à {self.sessions[0]["id"][:4]} · {self.total} pages</p>
-<div class="front"><a class="btn dark" href="#guide"><span>Guide de l’épreuve</span><span>2</span></a><a class="btn dark" href="#domaines"><span>Exercices par domaine</span><span>3</span></a></div>
-<table class="toc"><tr><th></th><th colspan="2">Session normale</th><th colspan="2">Session de rattrapage</th></tr>{rows}</table>
-<div class="legend small"><b>Bouton plein :</b> ouvre une page de ce PDF, sans connexion ; le nombre est la page. <b>Bouton en pointillés ↗ :</b> ouvre un site externe (corrigés de professeurs). Chaque page a un bouton « Sommaire ». {inside}<br>
-Sujets et éléments de réponse : Centre national des examens, documents d’origine. Copies : {esc(d["source"])}. Recueil d’étude gratuit, sans lien avec le ministère.</div>''', "cover")
+<div class="head"><span>{t["level"]}<br><b>{esc(d["filiere"])}</b></span><span style="text-align:end">{t["exam"]}<br><b>{esc(d["option"])}</b></span></div>
+<p class="kicker">{t["kicker_all" if self.answers else "kicker"]}</p><h1>{esc(d.get("title", d["name"]))}</h1>
+<p class="sub">{t["count"].format(n=len(self.sessions), a=self.sessions[-1]["id"][:4], b=self.sessions[0]["id"][:4], p=self.total)}</p>
+<div class="front"><a class="btn dark" href="#guide"><span>{t["guide_title"]}</span><span>2</span></a><a class="btn dark" href="#domaines"><span>{d.get("domains_title") or t["domains_title"]}</span><span>3</span></a></div>
+<table class="toc"><tr><th></th><th colspan="2">{t["normale"]}</th><th colspan="2">{t["rattrapage"]}</th></tr>{rows}</table>
+<div class="legend small">{t["legend"].format(inside=inside, source=esc(d["source"]))}</div>''', "cover")
 
     def guide(self):
         """One page on earning the most points in the time given, not on finishing the exam."""
-        g, d = self.d["guide"], self.d
-        facts = " · ".join(f"{esc(k)} : <b>{esc(v)}</b>" for k, v in g["facts"])
-        weights = "".join(f'<tr><td class="big">{i}</td><td><b>{esc(w["domain"])}</b><br><span class="small">{esc(w["chapters"])}</span></td><td class="big num">{w["weight"]} %</td><td class="big num">{w["points"]}</td><td class="small">{esc(w["why"])}</td></tr>' for i, w in enumerate(g["weights"], 1))
-        passes = "".join(f"<div><b>{esc(t)}</b><i>{esc(when)}</i>{esc(x)}</div>" for t, when, x in g["passes"])
-        skills = "".join(f'<div><b>{p} · {esc(t)}</b><br>{esc(x)}</div>' for p, t, x in g["skills"])
-        finds = "".join(f"<p><b>{esc(t)}</b>{esc(x)}</p>" for t, x in g["findings"])
+        g, d, t = self.d["guide"], self.d, self.t
+        facts = " · ".join(f"{esc(k)}{t['colon']}<b>{esc(v)}</b>" for k, v in g["facts"])
+        weights = "".join(f'<tr><td class="big">{i}</td><td><b>{esc(w["domain"])}</b><br><span class="small">{esc(w["chapters"])}</span></td><td class="big num">{str(w["weight"]) + " %" if w["weight"] else ""}</td><td class="big num">{w["points"]}</td><td class="small">{esc(w["why"])}</td></tr>' for i, w in enumerate(g["weights"], 1))
+        passes = "".join(f"<div><b>{esc(name)}</b><i>{esc(when)}</i>{esc(x)}</div>" for name, when, x in g["passes"])
+        skills = "".join(f'<div><b>{p} · {esc(name)}</b><br>{esc(x)}</div>' for p, name, x in g["skills"])
+        finds = "".join(f"<p><b>{esc(name)}</b>{esc(x)}</p>" for name, x in g["findings"])
         tips = "".join(f"<li>{esc(x)}</li>" for x in g["tips"])
         c = g["cadre"]
-        self.add("guide", self.bar([("Sommaire", "#sommaire"), ("Par domaine", "#domaines")], "Guide de l’épreuve") + f'''
-<h1>Le plus de points possible</h1><p class="sub">{esc(d["name"])} · {esc(d["filiere"])} · <b>{esc(g["goal"])}</b></p>
+        self.add("guide", self.bar([(t["sommaire"], "#sommaire"), (t["by_domain"], "#domaines")], t["guide_title"]) + f'''
+<h1>{t["most_points"]}</h1><p class="sub">{esc(d.get("title", d["name"]))} · {esc(d["filiere"])} · <b>{esc(g["goal"])}</b></p>
 <p class="facts">{facts}</p>
-<h2>Trois passages sur le sujet</h2>
+<h2>{t["passes"]}</h2>
 <p class="rule">{g["rule"]}</p><div class="passes">{passes}</div>
-<h2>Où sont les points, et par où commencer</h2>
-<table class="where-points"><tr><th></th><th>Domaine et chapitres</th><th class="num">Cadre</th><th class="num">Points</th><th>Pourquoi à ce rang</th></tr>{weights}</table>
+<h2>{t["where"]}</h2>
+<table class="where-points"><tr><th></th><th>{t["th_domain"]}</th><th class="num">{t["th_weight"]}</th><th class="num">{t["th_points"]}</th><th>{t["th_why"]}</th></tr>{weights}</table>
 <div class="skills">{skills}</div><p class="small target">{esc(g["target"])}</p>
-<h2>Ce qui revient dans les sujets</h2><div class="find">{finds}</div>
-<div class="bottom"><div><h2>Bloqué ? Prenez quand même des points</h2><ul>{tips}</ul></div>
-<a class="qr" href="{esc(c["url"])}"><b>{esc(c["title"])}</b>{qr(c["url"])}{esc(c["text"])}<br>Scannez ou cliquez.</a></div>''')
+<h2>{t["recurring"]}</h2><div class="find">{finds}</div>
+<div class="bottom"><div><h2>{t["stuck"]}</h2><ul>{tips}</ul></div>
+<a class="qr" href="{esc(c["url"])}"><b>{esc(c["title"])}</b>{qr(c["url"])}{esc(c["text"])}<br>{t["scan"]}</a></div>''')
 
     def domains(self):
+        t = self.t
         for k, names in enumerate(self.d["domain_pages"]):
             blocks = []
             for dom in names:
-                rows, older = "", ""
+                rows, older, years = "", "", []
                 for s in self.sessions:
                     for x in s["exercises"]:
                         if x["domain"] != dom:
                             continue
                         page = self.start[s["id"]] + x["page"] - 1
                         if x["topic"]:
-                            rows += (f'<tr><td class="box"><i></i></td><td class="s">{label(s["id"])}</td><td class="g">Exercice {x["n"]}</td><td>{esc(x["topic"])}</td>'
-                                     f'<td class="g num">{points(x["points"]) or "inclus"}</td><td class="p"><a class="btn" href="#p{page}"><span>p.</span><span>{page}</span></a></td></tr>')
+                            rows += (f'<tr><td class="box"><i></i></td><td class="s">{self.label(s["id"])}</td><td class="g">{esc(self.item(x))}</td><td>{esc(x["topic"])}</td>'
+                                     f'<td class="g num">{self.points(x["points"]) or t["included"]}</td><td class="p"><a class="btn" href="#p{page}"><span>{t["page"]}</span><span>{page}</span></a></td></tr>')
                         else:
-                            name = "" if self.d.get("one_exercise_per_domain") else f' · ex. {x["n"]}'
+                            name = "" if self.d.get("one_exercise_per_domain") else f' · {t["ex"]} {x["n"]}'
+                            years.append(int(s["id"][:4]))
                             older += f'<a class="btn" href="#p{page}"><span>{s["id"][:4]} {s["id"][4]}{name}</span><span>{page}</span></a>'
-                blocks.append(f'<h2 class="t">{esc(dom)}</h2><table class="themes">{rows}</table>' + (f'<div class="older"><b>{self.sessions[-1]["id"][:4]} à 2018</b>{older}</div>' if older else ""))
+                blocks.append(f'<h2 class="t">{esc(dom)}</h2><table class="themes">{rows}</table>' + (f'<div class="older"><b>{t["older"].format(a=min(years), b=max(years))}</b>{older}</div>' if older else ""))
+            included = t["included_note"].format(x=esc(self.d["included_in"])) if self.d.get("included_in") else ""
             last = k == len(self.d["domain_pages"]) - 1
-            self.add("domaines" if k == 0 else f"domaines{k + 1}", self.bar([("Sommaire", "#sommaire"), ("Guide", "#guide")], "Exercices par domaine", f'{k + 1}/{len(self.d["domain_pages"])}') + "".join(blocks)
-                     + (f'<p class="small" style="margin-top:3mm">Case à cocher : exercice travaillé. « Inclus » : points comptés avec {esc(self.d["included_in"])}. N : normale, R : rattrapage. Le nombre de chaque bouton est la page.</p>' if last else ""))
+            self.add("domaines" if k == 0 else f"domaines{k + 1}", self.bar([(t["sommaire"], "#sommaire"), (t["guide"], "#guide")], self.d.get("domains_title") or t["domains_title"], f'{k + 1}/{len(self.d["domain_pages"])}') + "".join(blocks)
+                     + (f'<p class="small" style="margin-top:3mm">{t["domains_note"].format(included=included)}</p>' if last else ""))
 
     def exam(self, s):
         sid, count = s["id"], len(self.scans[s["id"]])
         online = self.solution(sid) or self.d["online"].get(sid, {}).get("corrige")
         answer = f"#c{sid}" if self.answers else online
-        links = [("Sommaire", "#sommaire")] + ([("Corrigé" if self.answers else "Corrigé ↗", answer)] if answer else [])
+        t = self.t
+        links = [(t["sommaire"], "#sommaire")] + ([(t["corrige"] + ("" if self.answers else " ↗"), answer)] if answer else [])
         for i in range(count):
             n = len(self.pages) + 1
             note = f' · {esc(s["note"])}' if s.get("note") and i == 0 else ""
             anchor = f'<a id="p{n}"></a>'
             self.add(f"s{sid}" if i == 0 else f"x{n}", anchor + self.bar(
-                links, label(sid), f"Sujet · {i + 1}/{count}{note}"), legend=s.get("legend", ""))
+                links, self.label(sid), f'{t["sujet"]} · {i + 1}/{count}{note}'), legend=s.get("legend", ""))
 
     def key(self, s):
         """The official answer key, page by page."""
         sid, count = s["id"], len(self.keys[s["id"]])
         for i in range(count):
             n = len(self.pages) + 1
-            self.add(f"c{sid}" if i == 0 else f"x{n}", self.bar([("Sommaire", "#sommaire"), ("Sujet", f"#s{sid}")] + ([("Solution détaillée", f"#f{sid}")] if self.has_sheet(sid) else []), label(sid),
-                     f"Éléments de réponse officiels · {i + 1}/{count}"), legend=s["key"].get("legend", ""))
+            self.add(f"c{sid}" if i == 0 else f"x{n}", self.bar([(self.t["sommaire"], "#sommaire"), (self.t["sujet"], f"#s{sid}")] + ([(self.t["full"], f"#f{sid}")] if self.has_sheet(sid) else []), self.label(sid),
+                     f'{self.t["official_pages"]} · {i + 1}/{count}'), legend=s["key"].get("legend", ""))
 
     def answer(self, s):
-        sid = s["id"]
+        sid, t = s["id"], self.t
         official = sid in self.keys
         other = self.d["online"].get(sid, {}).get("corrige")
         url = self.solution(sid) or other
         if self.solution(sid):
-            title, credit = "Solution détaillée", esc(self.solved[sid]["credit"]).replace("\n", "<br>")
+            title, credit = t["full"], esc(self.solved[sid]["credit"]).replace("\n", "<br>")
         else:
-            title, credit = "Corrigé en ligne", "MonBac.ma" if url and "monbac" in url else "AlloSchool"
-        code = f'''<a class="qr" href="{esc(url)}"><b>{title}</b>{qr(url)}{credit}<br>Scannez ou cliquez.</a>''' if url else '<div class="qr"><b>Pas de corrigé trouvé</b><br>pour cette session.</div>'
-        second = f' Autre corrigé : <a href="{esc(other)}"><u>AlloSchool ↗</u></a>.' if self.solution(sid) and other and not official else ""
+            title, credit = t["online"], site_name(url or "")
+        code = f'''<a class="qr" href="{esc(url)}"><b>{title}</b>{qr(url)}{credit}<br>{t["scan"]}</a>''' if url else f'<div class="qr"><b>{t["no_answer"]}</b><br>{t["no_answer2"]}</div>'
+        second = t["other"].format(link=f'<a href="{esc(other)}"><u>{site_name(other)} ↗</u></a>') if self.solution(sid) and other and not official else ""
         parts = lambda x: [p for p in s["exercises"] if p["n"] == x["n"] and p["points"] is None]
         rows = "".join(
-            f'<tr><td><b>Exercice {x["n"]}</b></td><td>{esc(" et ".join([x["domain"]] + [p["domain"].lower() for p in parts(x)]))}<br><span class="small">{esc(x["topic"])}</span></td><td class="num">…… / {points(x["points"])}</td></tr>'
+            f'<tr><td><b>{esc(self.item(x))}</b></td><td>{esc(t["joined"].join([x["domain"]] + [p["domain"].lower() for p in parts(x)]))}<br><span class="small">{esc(x["topic"])}</span></td><td class="num">…… / {self.points(x["points"])}</td></tr>'
             for x in s["exercises"] if x["points"] is not None)
-        choice = "Exercice 1 ou exercice 2, au choix : comptez un seul des deux." if s.get("choice") else ""
-        buttons = [("Sommaire", "#sommaire"), ("Sujet", f"#s{sid}")] + ([("Éléments de réponse", f"#c{sid}")] if official else [])
-        self.add(f"f{sid}" if official else f"c{sid}", self.bar(buttons, label(sid), title) + f'''
-<h1 style="margin-top:6mm">{title}</h1><p class="sub">{esc(self.d["name"])} · {label(sid)}</p>
-<div class="cor"><div><table><tr><th></th><th>Domaine</th><th class="num">Mes points</th></tr>{rows}<tr><td colspan="2"><b>Total</b> <span class="small">{choice}</span></td><td class="num"><b>…… / 20</b></td></tr></table></div>
+        if self.d.get("marking"):  # one essay, marked by skill
+            rows = "".join(f'<tr><td><b>{esc(name)}</b></td><td class="small">{esc(what)}</td><td class="num">…… / {self.points(n)}</td></tr>' for name, what, n in self.d["marking"])
+        choice = esc(self.d.get("choice_note", "")) if s.get("choice") or self.d.get("choice_always") else ""
+        buttons = [(t["sommaire"], "#sommaire"), (t["sujet"], f"#s{sid}")] + ([(t["official"], f"#c{sid}")] if official else [])
+        self.add(f"f{sid}" if official else f"c{sid}", self.bar(buttons, self.label(sid), title) + f'''
+<h1 style="margin-top:6mm">{title}</h1><p class="sub">{esc(self.d.get("title", self.d["name"]))} · {self.label(sid)}</p>
+<div class="cor"><div><table><tr><th></th><th>{"" if self.d.get("marking") else t["domain"]}</th><th class="num">{t["my_points"]}</th></tr>{rows}<tr><td colspan="2"><b>{t["total"]}</b> <span class="small">{choice}</span></td><td class="num"><b>…… / {self.d.get("out_of", 20)}</b></td></tr></table></div>
 {code}</div>
-<h2 style="margin-top:9mm">Mes erreurs à retravailler</h2>{'<div class="line"></div>' * 11}
-<p class="small" style="margin-top:5mm">Le corrigé est l’œuvre de ses auteurs et reste sur leur site : ce n’est pas un corrigé officiel du ministère. Notez d’abord vos points question par question, puis cherchez pourquoi chaque point manque : résultat oublié, calcul ou rédaction.{second}</p>''')
+<h2 style="margin-top:9mm">{t["mistakes"]}</h2>{'<div class="line"></div>' * 11}
+<p class="small" style="margin-top:5mm">{t["mistakes_note"]}{second}</p>''')
 
     def build(self, out, work):
         self.cover()
@@ -285,9 +301,9 @@ Sujets et éléments de réponse : Centre national des examens, documents d’or
                     self.answer(s)
         assert len(self.pages) == self.total
         css = (HERE / "poly.css").read_text()
-        page = work / "poly.html"
-        page.write_text(f'<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><title>{esc(self.d["name"])}</title><style>{css}</style><body>{"".join(self.pages)}</body></html>')
-        frame = work / "frame.pdf"
+        page = work / f'{self.d["slug"]}.html'
+        page.write_text(f'<!DOCTYPE html><html lang="{self.lang}" dir="{self.t["dir"]}"><meta charset="utf-8"><title>{esc(self.d["name"])}</title><style>{css}</style><body>{"".join(self.pages)}</body></html>')
+        frame = work / f'{self.d["slug"]}-frame.pdf'
         subprocess.run(["node", HERE / "render.js", page, frame], check=True)
         w = PdfWriter(clone_from=frame)
         assert len(w.pages) == self.total, "a page was split in two"
@@ -296,15 +312,15 @@ Sujets et éléments de réponse : Centre national des examens, documents d’or
                 place(w.pages[self.start[s["id"]] - 1 + i], scan, s.get("legend"))
             for i, scan in enumerate(self.keys.get(s["id"], []) if self.answers else []):
                 place(w.pages[self.answer_page[s["id"]] - 1 + i], scan, s["key"].get("legend"))
-        w.add_outline_item("Sommaire", 0)
-        w.add_outline_item("Guide de l’épreuve", 1)
-        w.add_outline_item("Exercices par domaine", 2)
+        w.add_outline_item(self.t["sommaire"], 0)
+        w.add_outline_item(self.t["guide_title"], 1)
+        w.add_outline_item(self.d.get("domains_title") or self.t["domains_title"], 2)
         for s in self.sessions:
-            item = w.add_outline_item(label(s["id"]), self.start[s["id"]] - 1)
+            item = w.add_outline_item(self.label(s["id"]), self.start[s["id"]] - 1)
             if self.answers:
-                w.add_outline_item("Éléments de réponse" if s["id"] in self.keys else "Corrigé en ligne", self.answer_page[s["id"]] - 1, parent=item)
-        kind = "Sujets et corrigés" if self.answers else "Sujets"
-        w.add_metadata({"/Title": f'{self.d["name"]} 2BAC SM BIOF – {kind}', "/Subject": "Examens nationaux du baccalauréat marocain", "/Author": ""})
+                w.add_outline_item(self.t["official"] if s["id"] in self.keys else self.t["online"], self.answer_page[s["id"]] - 1, parent=item)
+        kind = self.t["pdf_all" if self.answers else "pdf"]
+        w.add_metadata({"/Title": f'{self.d["name"]} {self.d["stream"]} – {kind}', "/Subject": self.t["subject"], "/Author": ""})
         w.compress_identical_objects(remove_unreferenced=True)
         out.parent.mkdir(parents=True, exist_ok=True)
         w.write(out)
@@ -326,8 +342,10 @@ def main():
     index = ROOT / "data/polys.json"
     cards = json.loads(index.read_text()) if index.exists() else []
     ids = [s["id"][:4] for s in data["sessions"]]
-    card = {"slug": data["slug"], "section": data["section"], "module": data["module"], "label": data["label"], "name": data["name"], "option": data["option"],
+    card = {"slug": data["slug"], "section": data["section"], "module": data["module"], "label": data["label"], "name": data["name"], "option": data.get("card_option", data["option"]),
             "sessions": len(ids), "from": int(min(ids)), "to": int(max(ids)), "cadre": data["guide"]["cadre"]["url"].rsplit("/", 1)[-1], "versions": versions}
+    if data.get("sections"):  # one exam shared by several streams
+        card["sections"] = data["sections"]
     done = data.get("solutions")
     if done:
         if done.get("card"):
@@ -335,7 +353,7 @@ def main():
         target = ROOT / "data/solutions.json"
         links = json.loads(target.read_text()) if target.exists() else {}
         links = {k: v for k, v in links.items() if not k.startswith(data["slug"] + "-")}
-        links.update({f'{data["slug"]}-{sid}': s["url"] for sid, s in done["sessions"].items()})
+        links.update({f'{data["slug"]}-{sid}': s["url"] for sid, s in done.get("sessions", {}).items()})
         target.write_text(json.dumps(links, ensure_ascii=False, indent=1) + "\n")
     cards = [c for c in cards if c["slug"] != data["slug"]] + [card]
     index.write_text(json.dumps(cards, ensure_ascii=False, indent=1) + "\n")

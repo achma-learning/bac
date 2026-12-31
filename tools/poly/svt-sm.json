@@ -1,0 +1,1118 @@
+{
+ "slug": "svt-sm",
+ "name": "Sciences de la vie et de la Terre",
+ "short": "SVT",
+ "module": "SVT",
+ "label": "SM A",
+ "stream": "2BAC SM A",
+ "section": "2bac-sm",
+ "filiere": "Sciences mathématiques A",
+ "option": "option française (BIOF)",
+ "file": "2bac-sm/SVT-SM-BIOF",
+ "source": "Kresco, archive.org (supports-lycee-maroc-2023) et AlloSchool",
+ "years": [
+  2026,
+  2016
+ ],
+ "included_in": "l’exercice qui précède",
+ "guide": {
+  "facts": [
+   [
+    "Durée",
+    "2 h"
+   ],
+   [
+    "Coefficient",
+    "3"
+   ],
+   [
+    "Note",
+    "sur 20"
+   ],
+   [
+    "Structure",
+    "partie I (5 pts) + 2 à 4 exercices (15 pts)"
+   ]
+  ],
+  "goal": "le but n’est pas de tout finir",
+  "rule": "<b>1 point = 6 min en moyenne.</b> Une question à 0,25 point mérite donc 1 min 30, à 0,5 point 3 min, à 1 point 6 min. Au-delà, passez à la suivante : vos minutes rapportent plus ailleurs.",
+  "passes": [
+   [
+    "1. Récolter",
+    "5 min de lecture + 45 min",
+    "La partie I d’abord, en 20 min : 5 points sans calcul. Puis, dans chaque exercice, tout ce que vous savez faire tout de suite."
+   ],
+   [
+    "2. Construire",
+    "45 min",
+    "Les questions à méthode : arbre généalogique, échiquier de croisement, tableau de la moyenne et de l’écart-type."
+   ],
+   [
+    "3. Grappiller",
+    "20 min + 5 min de relecture",
+    "Sur ce qui reste : décrivez le document, donnez la loi ou la définition. Puis vérifiez les unités et les titres des graphiques."
+   ]
+  ],
+  "weights": [
+   {
+    "domain": "Partie I : restitution",
+    "weight": 25,
+    "points": "5",
+    "chapters": "Définir, citer, QCM, vrai ou faux",
+    "why": "Du cours pur : les points les plus rapides."
+   },
+   {
+    "domain": "Variation et biométrie",
+    "weight": "",
+    "points": "4 à 6",
+    "chapters": "Polygone, moyenne, écart-type, sélection",
+    "why": "Toujours la même méthode, calculatrice en main."
+   },
+   {
+    "domain": "Génétique humaine",
+    "weight": "",
+    "points": "2 à 5",
+    "chapters": "Arbre généalogique, caryotype, diagnostic",
+    "why": "Exercice court, toujours les mêmes questions."
+   },
+   {
+    "domain": "Reproduction et lois de l’hérédité",
+    "weight": "",
+    "points": "3 à 7",
+    "chapters": "Méiose, cycles, Mendel, carte factorielle",
+    "why": "Long, mais noté étape par étape."
+   },
+   {
+    "domain": "Génétique des populations",
+    "weight": "",
+    "points": "5",
+    "chapters": "Hardy-Weinberg, mutation, sélection, dérive",
+    "why": "Beaucoup à lire : comparez et calculez d’abord."
+   }
+  ],
+  "skills": [
+   [
+    "50 %",
+    "Transmission et génétique humaine",
+    "10 points sur 20, avec la partie I"
+   ],
+   [
+    "50 %",
+    "Variation et populations",
+    "10 points sur 20, avec la partie I"
+   ],
+   [
+    "À apporter",
+    "Matériel",
+    "calculatrice non programmable, règle, papier millimétré"
+   ]
+  ],
+  "target": "La partie I porte sur un seul des deux domaines : regardez lequel, l’autre vaut alors 10 points dans la partie II. Les rangs et les durées sont des repères : adaptez-les en vous chronométrant.",
+  "findings": [
+   [
+    "La biométrie, à chaque session",
+    "Dans les 15 sujets de 2019 à 2026 : en exercice dans 11 sujets, dans la partie I des 4 autres."
+   ],
+   [
+    "Un arbre généalogique",
+    "Dans 13 des 15 sujets de 2019 à 2026. Absent au rattrapage 2023 et à la normale 2026."
+   ],
+   [
+    "Un échiquier de croisement",
+    "Demandé presque partout, pour un croisement ou pour la probabilité d’une maladie."
+   ],
+   [
+    "La partie I ne change pas",
+    "Définir, citer, 4 questions à choix unique, puis en général 4 phrases vraies ou fausses."
+   ],
+   [
+    "Le cycle de développement",
+    "Champignon, algue, triton ou moustique : placez la méiose et la fécondation, puis donnez le type."
+   ],
+   [
+    "Un nouveau format en 2026",
+    "10 pages, un cadre et un barème par question. Trois exercices de 5 points."
+   ]
+  ],
+  "tips": [
+   "Écrivez chaque étape : les clés officielles comptent 0,25 point pour les phénotypes, les génotypes, les gamètes, puis l’échiquier.",
+   "Une définition approchée vaut des points : les clés disent « accepter toute définition correcte ».",
+   "Pas d’interprétation d’un graphique ? Décrivez-le : hausse, baisse, valeurs avec leurs unités.",
+   "Justifiez toujours, même en une phrase : la réponse et la justification sont notées à part."
+  ],
+  "cadre": {
+   "title": "Cadre de référence 2025",
+   "text": "Le programme officiel de cette épreuve, objectif par objectif.",
+   "url": "https://achma-learning.github.io/bac/cadre.html?svt-sm"
+  }
+ },
+ "domain_pages": [
+  [
+   "Restitution des connaissances",
+   "Reproduction sexuée et lois de l’hérédité"
+  ],
+  [
+   "Génétique humaine",
+   "Variation et biométrie",
+   "Génétique des populations"
+  ]
+ ],
+ "sessions": [
+  {
+   "id": "2026N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2026-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Génétique humaine et méiose",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Cycle d’un champignon ; deux caractères de la fève",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 5,
+     "topic": "Nombre de gousses de la fève, sélection",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": 5.0,
+     "page": 7,
+     "topic": "Drépanocytose et paludisme en Afrique",
+     "name": "Exercice 3"
+    }
+   ],
+   "note": "page de garde absente"
+  },
+  {
+   "id": "2026R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2026-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Méiose, cycles, carte factorielle",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Génétique humaine",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Syndrome de Marfan ; caryotypes",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 6,
+     "topic": "Masse des œufs de poules, sélection",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": 5.0,
+     "page": 7,
+     "topic": "Loups du parc de Yellowstone",
+     "name": "Exercice 3"
+    }
+   ]
+  },
+  {
+   "id": "2025N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2025-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Biométrie et sélection",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Cycle d’un champignon parasite ; drosophile",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique humaine",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Adrénomyéloneuropathie",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Poisson choquemort et pollution",
+     "name": "Exercice 3"
+    }
+   ],
+   "dpi": 140,
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-400/upload-87480/0001-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-87480/0002-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-87480/0003-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-87480/0004-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2024N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2024-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Méiose et caryotype",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Trois gènes de la drosophile, carte factorielle",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique humaine",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Favisme",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Nombre de fruits de la tomate",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-400/upload-87477/0001-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-87477/0002-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-87477/0003-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2024R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2024-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Biométrie et sélection",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Méiose d’un animal, étape par étape",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Trois caractères de la drosophile",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique humaine",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Maladies de Usher et de Gardner",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-400/upload-87479/0001-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-87479/0002-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-87479/0003-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2023N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2023-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Cycles de développement et méiose",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 3.25,
+     "page": 2,
+     "topic": "Deux caractères de l’orge",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique humaine",
+     "points": 1.75,
+     "page": 2,
+     "topic": "Incontinentia pigmenti",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Teneur en huile du maïs, sélection",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Génétique des populations",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Couleur du pelage des léopards",
+     "name": "Exercice 4"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-400/upload-85172/0001-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-85172/0002-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-85172/0003-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-85172/0004-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2023R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2023-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Anomalies chromosomiques et brassages",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Cycle et caractères des escargots",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Longueur des barbes de l’orge",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Éléphants sans défenses",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-400/upload-85174/0001-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-85174/0002-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-85174/0003-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-85174/0004-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2022N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2022-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Biométrie et sélection",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Génétique humaine",
+     "points": 3.25,
+     "page": 2,
+     "topic": "Mucoviscidose",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 11.75,
+     "page": 3,
+     "topic": "Moustiques : cycle, croisements, carte",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 4,
+     "topic": "Moustiques résistants aux insecticides",
+     "name": "Exercice 2"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-400/upload-84634/0001-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-84634/0002-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-84634/0003-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-84634/0004-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2022R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2022-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Génétique des populations",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 6.75,
+     "page": 2,
+     "topic": "Cycle et caractères de la tulipe",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique humaine",
+     "points": 3.25,
+     "page": 3,
+     "topic": "Hémochromatose",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Longueur des fleurs de tabac",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": [
+     "https://www.alloschool.com/assets/documents/course-400/upload-84635/0001-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-84635/0002-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-84635/0003-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-84635/0004-big.jpg",
+     "https://www.alloschool.com/assets/documents/course-400/upload-84635/0005-big.jpg"
+    ]
+   }
+  },
+  {
+   "id": "2021N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2021-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Méiose et fécondation",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Cycle d’une algue rouge",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 4.25,
+     "page": 3,
+     "topic": "Croisements de tomates, carte factorielle",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique humaine",
+     "points": 3.75,
+     "page": 3,
+     "topic": "Rétinoblastome",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Variation et biométrie",
+     "points": 4.0,
+     "page": 5,
+     "topic": "Poids des grains de blé, sélection",
+     "name": "Exercice 4"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202021%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2021R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2021-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Cycles, gènes liés, caryotype",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 2.0,
+     "page": 2,
+     "topic": "Cycle chromosomique du chat",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 4.75,
+     "page": 2,
+     "topic": "Pelage des souris",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique humaine",
+     "points": 3.25,
+     "page": 3,
+     "topic": "Maladie de Fabry",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Longueur de la tige florale, sélection",
+     "name": "Exercice 4"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202021%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2020N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2020-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Lois de Mendel et génétique humaine",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 5.75,
+     "page": 2,
+     "topic": "Pelage et queue du chat",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique humaine",
+     "points": 3.25,
+     "page": 2,
+     "topic": "Daltonisme et surdité-mutité",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Variation et biométrie",
+     "points": 6.0,
+     "page": 3,
+     "topic": "Hauteur au garrot des chevaux",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202020%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2020R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2020-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Cycles, brassages, anomalies",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Trois gènes de la drosophile",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique humaine",
+     "points": 4.0,
+     "page": 3,
+     "topic": "Drépanocytose",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Variation et biométrie",
+     "points": 6.0,
+     "page": 4,
+     "topic": "Diamètre de l’œil des poissons-chats",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202020%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2019N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2019-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Génétique des populations",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Génétique humaine",
+     "points": 3.0,
+     "page": 2,
+     "topic": "Diabète de type 1 ; translocation",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 12.0,
+     "page": 3,
+     "topic": "Tournesol : cycle et croisements",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Variation et biométrie",
+     "points": null,
+     "page": 4,
+     "topic": "Tournesol : étude biométrique",
+     "name": "Exercice 2"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202019%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2019R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2019-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Biométrie et sélection",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 7.0,
+     "page": 2,
+     "topic": "Cycle de l’algue Derbesia ; croisements de fleurs",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique humaine",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Myopathie de Duchenne",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Escargots des dunes",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202019%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2018N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2018-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Méiose, génétique humaine",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Cycle de la tavelure ; croisements de pommiers",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Longueur du corégone",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Lions du cratère de Ngorongoro",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202018%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2018R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2018-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Méiose et lois de Mendel",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Génétique humaine",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Cycle de l’Homme ; thalassémie",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Longueur des tiges florales, sélection",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Rats résistants à la warfarine",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202018%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2017N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2017-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Biométrie et sélection",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 7.5,
+     "page": 2,
+     "topic": "Cycle du triton ; drosophile",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique humaine",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Épithélioma adénoïde",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Pinsons des Galápagos ; zostérops",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202017%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2017R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2017-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Génétique humaine et méiose",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Carte de trois gènes de la tomate",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Variation et biométrie",
+     "points": 10.0,
+     "page": 3,
+     "topic": "Rostre de la punaise du savonnier",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 5,
+     "topic": "Punaise du savonnier : sélection naturelle",
+     "name": "Exercice 2"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202017%20R%20c.pdf"
+   }
+  },
+  {
+   "id": "2016N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2016-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Génétique des populations",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 6.0,
+     "page": 2,
+     "topic": "Cycle de la sélaginelle ; pois de senteur",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique humaine",
+     "points": 4.0,
+     "page": 3,
+     "topic": "Myopathie de Duchenne",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Longueur de la corolle, sélection",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202016%20N%20c.pdf"
+   }
+  },
+  {
+   "id": "2016R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-sma-2016-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5.0,
+     "page": 1,
+     "topic": "Génétique humaine et caryotype",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Reproduction sexuée et lois de l’hérédité",
+     "points": 5.0,
+     "page": 2,
+     "topic": "Cycle du fucus ; croisements",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Variation et biométrie",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Longueur des pinces du forficule",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": 5.0,
+     "page": 4,
+     "topic": "Moustiques et insecticides",
+     "name": "Exercice 3"
+    }
+   ],
+   "key": {
+    "src": "https://archive.org/download/supports-lycee-maroc-2023/Supports%20lyc%C3%A9e.zip/Supports%20lyc%C3%A9e%2FSupport%202BAC%20SM%2FSvt%2FSeparated%2F%28SVT%29%202016%20R%20c.pdf"
+   }
+  }
+ ],
+ "online": {
+  "2026N": {
+   "corrige": "https://monbac.ma/sciences-mathematiques/svt/2026-session-normale/corrige"
+  },
+  "2026R": {
+   "corrige": "https://monbac.ma/sciences-mathematiques/svt/2026-session-rattrapage/corrige"
+  },
+  "2025N": {
+   "corrige": "https://www.alloschool.com/element/145778"
+  },
+  "2024N": {
+   "corrige": "https://www.alloschool.com/element/145775"
+  },
+  "2024R": {
+   "corrige": "https://www.alloschool.com/element/145777"
+  },
+  "2023N": {
+   "corrige": "https://www.alloschool.com/element/142306"
+  },
+  "2023R": {
+   "corrige": "https://www.alloschool.com/element/142308"
+  },
+  "2022N": {
+   "corrige": "https://www.alloschool.com/element/136847"
+  },
+  "2022R": {
+   "corrige": "https://www.alloschool.com/element/136848"
+  },
+  "2021N": {},
+  "2021R": {},
+  "2020N": {},
+  "2020R": {},
+  "2019N": {},
+  "2019R": {},
+  "2018N": {},
+  "2018R": {},
+  "2017N": {},
+  "2017R": {},
+  "2016N": {},
+  "2016R": {}
+ }
+}

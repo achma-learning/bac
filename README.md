@@ -17,7 +17,9 @@ What makes it different is the **exam book**: every national exam of a subject i
 - the exercises sorted by chapter, with their page numbers
 - two versions: papers only, to train like on exam day, or papers with the official answers
 
-So far there are two books, for sciences maths (BIOF): Maths and Physique-Chimie. The site itself is in French, with some files in Arabic and English.
+There are eight books so far: Maths, Physique-Chimie and SVT for sciences maths; Maths, Physique-Chimie and SVT for sciences physiques (all BIOF); and Anglais and Philosophie, shared by all science streams. Each guide is in the language of its exam. For the 1re année, the site has the regional exams of Marrakech-Safi since 2014.
+
+The site itself is in French, with some files in Arabic and English.
 
 ## Install & run
 
@@ -61,7 +63,7 @@ python3 tools/build_catalog.py my-item my-file.zip > data/my-item.json
 
 ## Build an exam book
 
-The text and sources of a subject are in `tools/poly/<subject>.json`. You need Python 3 with `pypdf`, `Pillow` and `qrcode`, Poppler, Node with Playwright, and the Inter font.
+The text and sources of a subject are in `tools/poly/<subject>.json`. You need Python 3 with `pypdf`, `Pillow` and `qrcode`, Poppler, `jbig2dec`, Node with Playwright, and the fonts Inter and Noto Sans Arabic.
 
 ```bash
 python3 tools/poly/build.py maths-sm.json /tmp/poly-cache
