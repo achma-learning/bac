@@ -37,7 +37,7 @@ _Last synced: 2026-12-31 @ ad010c3_
 - `data/supports-lycee-maroc-2023.json` — index of the archive.org zip, made by `tools/build_catalog.py`.
 - `data/sources.json` — **read this before searching for a file.** The Sources page; the `agent` notes say which site allows robots, how its addresses are built and what is wrong there.
 - `data/polys.json`, `data/solutions.json` — the poly cards and the solution links. Written by the builder; don't edit by hand.
-- `files/2bac/Cadres de référence 2025/`, `files/1bac/Cadres de référence 2025/`, `files/cadres/` — official 2025 programmes of the streams of this site: 1bac sciences, SM, SP and SVT. The other streams are only in the Google Drive folder linked on the page Cadres (the owner's choice, to save space). 2025 is the newest edition; the 1bac ones have the content of 2022.
+- `files/2bac/Cadres de référence 2025/`, `files/1bac/Cadres de référence 2025/`, `files/cadres/` — official 2025 programmes: SM and SP, 1bac sciences, and all other streams. 2025 is the newest edition; the 1bac ones have the content of 2022.
 - `files/1bac/Examens régionaux Marrakech-Safi/` — regional exams of the first year, 2014 to 2025.
 - `tools/poly/texts.py` — the words the builder prints, in French, English and Arabic (right to left).
 - `tools/poly/corrections/<slug>/<session>.html` — our own corrigés, for papers without an official key. Simple HTML, formulas in LaTeX between `$`. `paginate.js` cuts them into pages.
@@ -70,12 +70,13 @@ _Last synced: 2026-12-31 @ ad010c3_
 - **Look closely at printed formulas:** check brackets, matrices and primes on the page itself. `latex2mathml` leaves unknown commands as text (`\arg`), and `* { padding: 0 }` in `poly.css` also hits matrices.
 - **Scans can be rotated by a mark in the file:** the builder handles it. Pages can also be out of order (Français 2020: 1, 2, 3, 6, 4, 5, 7).
 - **`pypdf` cannot read every PDF:** `rewrite` on a session repairs the file first (2012 normale of Physique-Chimie). `dpi` turns heavy scans into light grey images.
-- **GitHub refuses files over 100 MB**, and a Pages site should stay under 1 GB. The site is around 865 MB (1 MB = 10⁶ bytes): check the size before adding more books. Each rebuild also adds the whole PDF to the git history, so finish all the corrigés of a book before rebuilding it, and keep the old "Sujets" file when its content did not change.
+- **GitHub refuses files over 100 MB**, and a Pages site should stay under 1 GB. The site is around 912 MB (1 MB = 10⁶ bytes): check the size before adding more books. Each rebuild also adds the whole PDF to the git history, so finish all the corrigés of a book before rebuilding it, and keep the old "Sujets" file when its content did not change.
 - **`.nojekyll`** is empty on purpose; keep it.
 - **`skip` in `config.js`** hides zip files that are already stored in the repo.
 
 ## 7. Current State
 - **Last shipped (PR #22, live):** Sciences de l'ingénieur (SM B), and the SVT stream. All 15 books have a corrigé for every paper.
+- **Stable version:** release `stable-2026-12-31`, with a zip of the whole site. `archive-release.yml` copies a release to the Internet Archive once the two IA secrets exist.
 - **Order of work:** the owner finds the site mostly complete. Next ideas: a high-yield guide (Français 1bac first), a teacher's review of our corrigés, detailed Physique-Chimie corrigés.
 - **Still missing:** Marrakech-Safi 2023 and 2026 (all subjects) and 2019 (Français, Histoire-Géographie); national Philosophie 2026; several 2025 and 2026 rattrapages; official keys of Physique-Chimie SP 2008 to 2013.
 - **Next up:** see `TRAJECTORY.md`.

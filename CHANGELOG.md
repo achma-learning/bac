@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This project does not use version numbers or tags (it is a website, live from `main`), so it does not follow Semantic Versioning: sections are dated instead.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This project does not use version numbers (it is a website, live from `main`), so it does not follow Semantic Versioning: sections and releases are dated instead.
 
 **How to read this:**
 - Newest first. Dates are commit dates. The whole history is here; search it (`Ctrl+F`) for an error message, a file name or a feature.
@@ -15,15 +15,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
+### Added
+- First release, `stable-2026-12-31`: a zip of the whole site, to come back to after future changes. `(d23ebc1)`
+- `.github/workflows/archive-release.yml` copies the zip of a release to the Internet Archive. It needs the secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY`; without them it only says so. Not run yet with the keys. `(d23ebc1)`
+
 ### Changed
-- Page "Cadres": a card "Autres filières" leads to the Google Drive folder with all the 2025 programmes. `(a8a9f9b)`
 - `tools/poly/build.py` keeps the original file when the lighter one would lose a font, and never writes next to the files of this repository. `(af0a672)`
 
-### Removed
-- 52 cadres of streams this site does not cover (47 MB): économie, lettres, langues, STE and STM, agronomie, arts, bac professionnel. Before removing them, all 65 files copied from the Drive folder were found there again. The cadres of 1bac, SM, SP and SVT, and the two official notes, stay. `(a8a9f9b)`
-
 ### Known issues
-- Twelve older books can be about 240 MB lighter with the same exam pages. They were built and compared, then set aside at the owner's request: restore the folder `poly/`, `data/polys.json` and the `"light"` lines of `tools/poly/*.json` from `af0a672`. `(af0a672, a8a9f9b)`
+- Twelve older books can be about 240 MB lighter with the same exam pages. They were built and compared, then set aside: restore the folder `poly/`, `data/polys.json` and the `"light"` lines of `tools/poly/*.json` from `af0a672`. `(af0a672)`
 
 ---
 

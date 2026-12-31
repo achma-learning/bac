@@ -1,5 +1,5 @@
 # TRAJECTORY
-_Last synced: 2026-12-31 @ a8a9f9b · built from: my requests (chat) + GitHub issues #1–#12_
+_Last synced: 2026-12-31 @ d23ebc1 · built from: my requests (chat) + GitHub issues #1–#12_
 
 ## 🎯 Final Goal
 A site where every 2bac student finds the national exams of their stream in one PDF per subject, usable offline, with the official cadre de référence. The exams are read by OCR (French, Arabic, English) to build a study guide per subject. The goal isn't to finish the whole exam: it is to get the highest grade in a limited time of 4 h, 3 h or 2 h, depending on the subject.
@@ -15,6 +15,7 @@ A site where every 2bac student finds the national exams of their stream in one 
 _One task after the other, in this order._
 
 ### Now
+- [ ] **T035** — Copy the release to the Internet Archive: the workflow is ready, the two secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` are missing in this repository — "if possible upload it internet archive" · `(d23ebc1, chat)`
 - [ ] **T031** — Physique-Chimie: detailed step-by-step corrigés inside the PDF, also for papers that have an official key (it gives only short answers). Write our own; the BacGuide ones belong to Pr Youssef Ettaaj, so copying them needs their permission. Until then they stay linked — "include the correction detailer into file" · `(#10, chat)`
 - [ ] **T005** — High-yield guide per subject, like https://achma-learning.github.io/qe/high-yield.html: rank, merged questions with model answers, traps, quiz. Method in #12. First: Français 1bac · `(#12, chat)`
 
@@ -30,7 +31,7 @@ _One task after the other, in this order._
 - [ ] **T032** — Older books made lighter, about 240 MB less: built and compared page by page, kept in commit `af0a672`, not published — "no need to optimise the size" · start when: I say so, or space runs out · `(af0a672, chat)`
 
 ## ✔️ Done (latest 10)
-- [x] **T033** — Remove the cadres of streams we don't cover, keep the main ones and the Google Drive link — "remove the irrelevant files of cadre reference" · `(a8a9f9b, chat)`
+- [x] **T034** — Stable version: a release with a zip of the site — "add it a zip in release for future change" · `(d23ebc1, chat)`
 - [x] **T009** — 2021 cadres of other 1bac streams: not on the site any more, the 2025 ones replaced them · `(73655dc, #4)`
 - [x] **T002** — Sciences de l'ingénieur (SM B), two versions, 32 papers · `(b928f36, #10, #3, chat)`
 - [x] **T003** — Sciences expérimentales BIOF, SVT stream: Physique-Chimie and SVT books, and a page for the stream · `(ef01553, #10, chat)`
@@ -42,7 +43,7 @@ _One task after the other, in this order._
 - [x] **T022** — Physique-Chimie SM BIOF, two versions · `(9039739, #15, #10, chat)`
 
 ## ❌ Won't Do
-_Nothing rejected so far._
+- **T033** — Remove the cadres of streams we don't cover. I decided to keep them all — "just keep the cadre of reference" · `(chat)`
 
 ## ❓ Questions for me
 - "There is a slight bug in the PDF": which book and page, and what do you see?
