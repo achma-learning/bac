@@ -63,7 +63,7 @@ python3 tools/build_catalog.py my-item my-file.zip > data/my-item.json
 
 ## Build an exam book
 
-The text and sources of a subject are in `tools/poly/<subject>.json`. You need Python 3 with `pypdf`, `Pillow` and `qrcode`, Poppler, `jbig2dec`, Node with Playwright, and the fonts Inter and Noto Sans Arabic.
+The text and sources of a subject are in `tools/poly/<subject>.json`. You need Python 3 with `pypdf`, `Pillow`, `qrcode` and `latex2mathml`, Poppler, `jbig2dec`, Node with Playwright, and the fonts Inter and Noto Sans Arabic.
 
 ```bash
 python3 tools/poly/build.py maths-sm.json /tmp/poly-cache

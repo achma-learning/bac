@@ -1,0 +1,214 @@
+[
+ {
+  "title": "Examens et corrigés",
+  "about": "Où chercher un sujet ou un corrigé, du plus fiable au moins fiable.",
+  "items": [
+   {
+    "name": "Centre national des examens (ministère)",
+    "url": "https://www.men.gov.ma/",
+    "type": "officiel",
+    "text": "La source de tous les sujets, éléments de réponse et cadres de référence.",
+    "agent": "Not reachable from the cloud machine. Use the copies below and look for the ministry header."
+   },
+   {
+    "name": "Kresco, annales du bac",
+    "url": "https://kresco.ma/annales-bac",
+    "type": "copies officielles",
+    "text": "Sujets nationaux par filière, de 2008 à 2026.",
+    "agent": "Plain requests work. Files: https://kresco.ma/annales-bac/files/<module>-<year>-<normale|rattrapage>.pdf"
+   },
+   {
+    "name": "tawjih.pro",
+    "url": "https://tawjih.pro/",
+    "type": "copies officielles",
+    "text": "Sujets et éléments de réponse officiels, en français, en arabe et en anglais.",
+    "agent": "Robots allowed. Files: https://tawjih.pro/api/documents/file/bac-<year>-<stream>[-option-francais|-option-anglais]-<subject>-<normale|rattrapage>-<sujet|corrige>-tawjih-pro.pdf. A 403 means the file does not exist. The key of the Arabic option fits the French paper. Some files are mislabelled."
+   },
+   {
+    "name": "Akiracours",
+    "url": "https://akiracours.com/fr/examens",
+    "type": "copies officielles",
+    "text": "Examens nationaux et régionaux récents, avec leurs corrigés officiels.",
+    "agent": "Robots allowed. Regional exams by region, for example /fr/examens/regional-1bac/marrakech-safi."
+   },
+   {
+    "name": "BacGuide",
+    "url": "https://bacguide.ma/examens-nationaux",
+    "type": "corrigés de professeur",
+    "text": "Solutions détaillées gratuites en Physique-Chimie, SM, SP et SVT, de 2008 à 2026.",
+    "agent": "Plain requests work, files are on Google Drive. Teacher's work: link only."
+   },
+   {
+    "name": "AlloSchool",
+    "url": "https://www.alloschool.com/",
+    "type": "mixte",
+    "text": "Cours, exercices, examens et corrigés de toutes les matières.",
+    "agent": "Wait 10 s between requests (robots.txt). Element pages hold a direct PDF address. Most corrections are teachers' work, a few are the ministry's key: check the header."
+   },
+   {
+    "name": "Moutamadris, 2bac option française",
+    "url": "https://moutamadris.ma/%d8%a7%d9%85%d8%aa%d8%ad%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d9%83%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d8%ae%d9%8a%d8%a7%d8%b1-%d9%81%d8%b1%d9%86/",
+    "type": "copies officielles",
+    "text": "Examens nationaux BIOF avec corrigés.",
+    "agent": "Refuses robots (403). Do not get around it: ask the owner to download the file by hand."
+   },
+   {
+    "name": "Moutamadris, 2bac",
+    "url": "https://moutamadris.ma/examens-2bac/",
+    "type": "copies officielles",
+    "text": "Examens nationaux en arabe, toutes les filières, avec corrigés.",
+    "agent": "Refuses robots (403). Probably has the official keys of Physique-Chimie SP 2008 to 2013 that we lack."
+   },
+   {
+    "name": "Moutamadris, 1bac",
+    "url": "https://moutamadris.ma/examens-1bac/",
+    "type": "copies officielles",
+    "text": "Examens régionaux de toutes les régions.",
+    "agent": "Refuses robots (403)."
+   },
+   {
+    "name": "Prof Samad, français 1bac",
+    "url": "https://profsamad.com/examens-regionaux/",
+    "type": "copies retapées",
+    "text": "Examens régionaux de français de toutes les académies, de 2007 à 2026, et fiches sur les trois œuvres.",
+    "agent": "Robots welcome. Papers are retyped with the teacher's branding: link only."
+   },
+   {
+    "name": "Levelspace, français 1bac",
+    "url": "https://levelspace.ma/telechargements/1bac/francais/",
+    "type": "mixte",
+    "text": "Examens régionaux de français et corrigés proposés.",
+    "agent": "Plain requests work. Keys are sometimes from another region: compare with the paper."
+   },
+   {
+    "name": "MonBac",
+    "url": "https://monbac.ma/",
+    "type": "en partie payant",
+    "text": "Corrigés récents en ligne, en partie payants.",
+    "agent": "Link only."
+   },
+   {
+    "name": "Nos archives, sur Internet Archive",
+    "url": "https://archive.org/details/supports-lycee-maroc-1-2bac",
+    "type": "archives",
+    "text": "Les anciens recueils d'examens et supports de cours de ce site.",
+    "agent": "Owner's own item. A larger one: https://archive.org/details/supports-lycee-maroc-2023 (index in data/supports-lycee-maroc-2023.json)."
+   }
+  ]
+ },
+ {
+  "title": "Cadres de référence",
+  "about": "Les programmes officiels des examens. La dernière édition trouvée est celle de 2025.",
+  "items": [
+   {
+    "name": "Dossier complet 2025, sur Google Drive",
+    "url": "https://drive.google.com/drive/folders/1p464ov5zQ7A5_4qigMR-RT_auniXWxLQ",
+    "type": "copies officielles",
+    "text": "Tous les cadres 2025, du primaire au bac, avec les notes du ministère. Une copie est sur ce site, page Cadres.",
+    "agent": "List it with https://drive.google.com/embeddedfolderview?id=<folder>. Look for a new edition each year in February and March."
+   },
+   {
+    "name": "Taalim Press, examen régional 2025",
+    "url": "https://www.taalimpress.info/2025/03/2025_19.html",
+    "type": "liens officiels",
+    "text": "Les liens du ministère pour les cadres de l'examen régional.",
+    "agent": "Plain requests work."
+   },
+   {
+    "name": "Tawjihnet, examen national 2025",
+    "url": "https://www.tawjihnet.net/vb/posts/106287/",
+    "type": "copies officielles",
+    "text": "Les cadres de l'examen national, filière par filière.",
+    "agent": "Plain requests work, files are on Google Drive."
+   }
+  ]
+ },
+ {
+  "title": "Concours",
+  "about": "Anciens sujets et entraînement pour les écoles après le bac.",
+  "items": [
+   {
+    "name": "BacGuide, médecine, pharmacie et dentaire",
+    "url": "https://bacguide.ma/concours/medecine/",
+    "type": "sujets et QCM",
+    "text": "Anciens sujets en PDF et QCM."
+   },
+   {
+    "name": "BacGuide, ENSA",
+    "url": "https://bacguide.ma/concours/ensa/",
+    "type": "sujets et QCM",
+    "text": "Anciens sujets en PDF et QCM."
+   },
+   {
+    "name": "BacGuide, ENSAM",
+    "url": "https://bacguide.ma/concours/ensam/",
+    "type": "sujets et QCM",
+    "text": "Anciens sujets en PDF et QCM."
+   },
+   {
+    "name": "BacGuide, ENCG (TAFEM)",
+    "url": "https://bacguide.ma/concours/encg/",
+    "type": "sujets et QCM",
+    "text": "Anciens sujets en PDF et QCM."
+   },
+   {
+    "name": "BacGuide, ENSC Kénitra (chimie)",
+    "url": "https://bacguide.ma/concours/ensck/",
+    "type": "sujets et QCM",
+    "text": "Anciens sujets en PDF et QCM."
+   },
+   {
+    "name": "BacGuide, écoles d'architecture (ENA)",
+    "url": "https://bacguide.ma/concours/ena/",
+    "type": "sujets et QCM",
+    "text": "Anciens sujets en PDF et QCM."
+   },
+   {
+    "name": "BacGuide, ISPITS (infirmiers)",
+    "url": "https://bacguide.ma/concours/ispits/",
+    "type": "sujets et QCM",
+    "text": "Anciens sujets en PDF et QCM."
+   },
+   {
+    "name": "Moutamadris, exemples de concours",
+    "url": "https://moutamadris.ma/exemple-concours/",
+    "type": "sujets",
+    "text": "Sujets de concours de plusieurs écoles.",
+    "agent": "Refuses robots (403)."
+   },
+   {
+    "name": "Moutamadris, concours ENSAM",
+    "url": "https://moutamadris.ma/exemple-concours-ensam/",
+    "type": "sujets",
+    "text": "Sujets du concours d'accès à l'ENSAM.",
+    "agent": "Refuses robots (403)."
+   }
+  ]
+ },
+ {
+  "title": "Cours et vidéos",
+  "about": "Pour comprendre un chapitre avant de refaire les examens.",
+  "items": [
+   {
+    "name": "Math & Phys, sur YouTube",
+    "url": "https://www.youtube.com/@MathPhys/playlists",
+    "type": "vidéos",
+    "text": "Maths et physique, 1bac, 2bac et concours."
+   },
+   {
+    "name": "BacGuide, cours de 2bac",
+    "url": "https://bacguide.ma/cours-2bac",
+    "type": "cours",
+    "text": "Cours et exercices de Physique-Chimie.",
+    "agent": "Plain requests work."
+   },
+   {
+    "name": "AlloSchool, cours par filière",
+    "url": "https://www.alloschool.com/category/high-school",
+    "type": "cours",
+    "text": "Cours et exercices de tout le lycée.",
+    "agent": "Wait 10 s between requests."
+   }
+  ]
+ }
+]

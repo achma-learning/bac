@@ -1,0 +1,524 @@
+{
+ "slug": "francais-1bac",
+ "name": "Français",
+ "short": "Français",
+ "module": "Français",
+ "label": "",
+ "stream": "1re BAC",
+ "section": "1bac",
+ "filiere": "Filières scientifiques et techniques",
+ "option": "académie de Marrakech-Safi",
+ "card_option": "examen régional de Marrakech-Safi",
+ "file": "1bac/Francais-Marrakech-Safi",
+ "source": "AlloSchool et akiracours.com",
+ "years": [
+  2026,
+  2016
+ ],
+ "choice_note": "Une seule épreuve sur les trois, au choix.",
+ "texts": {
+  "level": "1re année du baccalauréat",
+  "exam": "Examen régional unifié",
+  "by_domain": "Par œuvre",
+  "domains_title": "Textes et sujets par œuvre",
+  "th_domain": "Partie de l’épreuve",
+  "domain": "Partie",
+  "subject": "Examens régionaux du baccalauréat marocain",
+  "legend": "<b>Bouton plein :</b> ouvre une page de ce PDF, sans connexion ; le nombre est la page. <b>Bouton en pointillés ↗ :</b> ouvre un site externe. Les sujets 2019 et 2026 n’ont été trouvés que recopiés par un professeur : ils sont en lien. Celui de 2023 n’a pas été trouvé. {inside}<br>Sujets et éléments de réponse : Académie régionale de Marrakech-Safi, documents d’origine. Copies : {source}. Recueil d’étude gratuit, sans lien avec le ministère."
+ },
+ "guide": {
+  "facts": [
+   [
+    "Durée",
+    "2 h"
+   ],
+   [
+    "Coefficient",
+    "4 (3 en économie)"
+   ],
+   [
+    "Note",
+    "sur 20"
+   ],
+   [
+    "Structure",
+    "étude de texte (10 pts) + production écrite (10 pts)"
+   ]
+  ],
+  "goal": "le but n’est pas la copie parfaite",
+  "rule": "<b>1 point = 6 min.</b> Chaque question de l’étude de texte vaut 1 point : après 6 min, passez à la suivante. Gardez 50 min pour la production : c’est la moitié de la note.",
+  "passes": [
+   [
+    "1. Récolter",
+    "10 min de lecture + 35 min",
+    "Les questions, puis le texte. D’abord le tableau, les choix multiples, le champ lexical, la figure de style."
+   ],
+   [
+    "2. Construire",
+    "50 min",
+    "La production : 5 min de plan, 45 min de rédaction, une quinzaine de lignes. Jamais à la fin."
+   ],
+   [
+    "3. Grappiller",
+    "15 min + 10 min de relecture",
+    "Les deux avis et les cases vides. Puis relisez accords, verbes et ponctuation."
+   ]
+  ],
+  "weights": [
+   {
+    "domain": "Situer le texte dans l’œuvre",
+    "weight": 10,
+    "points": "2",
+    "chapters": "Auteur, genre, siècle, événement avant ou après",
+    "why": "À savoir par cœur, pour trois œuvres."
+   },
+   {
+    "domain": "Analyser le texte",
+    "weight": 30,
+    "points": "6",
+    "chapters": "Champ lexical, figure de style, pronom, vrai ou faux",
+    "why": "La réponse est dans le texte ou les choix."
+   },
+   {
+    "domain": "Production : les idées",
+    "weight": 25,
+    "points": "5",
+    "chapters": "Respect du sujet 1 · organisation 2 · arguments et exemples 2",
+    "why": "Un plan appris avant l’examen suffit."
+   },
+   {
+    "domain": "Production : la langue",
+    "weight": 25,
+    "points": "5",
+    "chapters": "Correction 3 · expression de l’avis 1 · présentation 1",
+    "why": "Phrases courtes : moins de fautes."
+   },
+   {
+    "domain": "Donner son avis",
+    "weight": 10,
+    "points": "2",
+    "chapters": "Deux questions, une phrase ou deux chacune",
+    "why": "Toute réponse justifiée est acceptée."
+   }
+  ],
+  "skills": [
+   [
+    "4 pts",
+    "production avec des fautes",
+    "sujet 1, organisation 2, présentation 1"
+   ],
+   [
+    "0,25 pt",
+    "dire oui, non ou « en partie »",
+    "dans une question d’avis"
+   ],
+   [
+    "0,75 pt",
+    "la justification de cet avis",
+    "une raison tirée du texte"
+   ]
+  ],
+  "target": "Barème : corrigés officiels de 2017 à 2025, toujours la même grille. Ordre et durées : des conseils, à tester avec une montre.",
+  "findings": [
+   [
+    "Les mêmes questions chaque année",
+    "13 études de texte, 2016 à 2026 : tableau 13 fois, figure de style 13, deux avis 13, champ lexical 12, situer 11."
+   ],
+   [
+    "L’œuvre du texte",
+    "9 sessions normales à un seul texte : La Boîte à merveilles 4, Le Dernier Jour d’un condamné 4, Antigone 1."
+   ],
+   [
+    "Le tableau : 4 cases, 1 point",
+    "Sefrioui, roman autobiographique, 1954. Anouilh, tragédie moderne, XXe siècle. Hugo, roman à thèse, 1829. La 4e case change : Ismène, Thèbes, place de Grève…"
+   ],
+   [
+    "La figure de style",
+    "Réponses officielles : répétition, anaphore et hyperbole 2 fois chacune, antithèse, énumération, métaphore et personnification 1 fois."
+   ],
+   [
+    "Le champ lexical : 4 mots",
+    "0,25 point par mot. Déjà demandés : sentiments (2 fois), mort (2), sommeil (2), larmes, corps, vêtements, mariage, violence."
+   ],
+   [
+    "La production : un avis à défendre",
+    "Une quinzaine de lignes. Parents et enfants, école, amitié, pardon, travail, peine de mort."
+   ]
+  ],
+  "tips": [
+   "Vrai ou faux : répondez toujours. La réponse sans la justification rapporte déjà la moitié.",
+   "Figure de style : même début de phrase, anaphore ; exagération, hyperbole ; deux contraires, antithèse ; liste, énumération.",
+   "Production, plan de secours : sujet et avis ; raison et exemple ; autre raison et exemple ; conclusion.",
+   "Pas d’exemple ? Prenez-le dans l’une des trois œuvres. Révisez les trois : chacune est déjà tombée."
+  ],
+  "cadre": {
+   "title": "Cadre de référence 2025",
+   "text": "Le programme officiel du français en 1re année.",
+   "url": "https://achma-learning.github.io/bac/cadre.html?1bac-francais"
+  }
+ },
+ "domain_pages": [
+  [
+   "La Boîte à merveilles",
+   "Le Dernier Jour d’un condamné",
+   "Antigone",
+   "Production écrite : les sujets"
+  ]
+ ],
+ "sessions": [
+  {
+   "id": "2025N",
+   "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2025 N - Français - sujet.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Texte",
+     "domain": "Antigone",
+     "points": 10,
+     "page": 1,
+     "topic": "Antigone arrêtée par les gardes"
+    },
+    {
+     "n": 2,
+     "name": "Production",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 3,
+     "topic": "Parler de ses origines pour obtenir un avantage"
+    }
+   ],
+   "key": {
+    "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2025 N - Français - corrigé.pdf",
+    "pages": [
+     [
+      1,
+      "L"
+     ],
+     [
+      1,
+      "R"
+     ]
+    ],
+    "dpi": 150
+   }
+  },
+  {
+   "id": "2024N",
+   "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2024 N - Français - sujet.pdf",
+   "pages": [
+    [
+     1,
+     "L"
+    ],
+    [
+     1,
+     "R"
+    ],
+    [
+     2,
+     "L"
+    ]
+   ],
+   "dpi": 150,
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Texte",
+     "domain": "La Boîte à merveilles",
+     "points": 10,
+     "page": 1,
+     "topic": "Le cabochon de verre offert par Rahma"
+    },
+    {
+     "n": 2,
+     "name": "Production",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 3,
+     "topic": "Pardonner à qui nous a fait du mal"
+    }
+   ]
+  },
+  {
+   "id": "2022N",
+   "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2022 N - Français - sujet.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Texte",
+     "domain": "Le Dernier Jour d’un condamné",
+     "points": 10,
+     "page": 1,
+     "topic": "Les noms sur le mur et l’araignée"
+    },
+    {
+     "n": 2,
+     "name": "Production",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 3,
+     "topic": "Écrire sur les tables et les murs de l’école"
+    }
+   ],
+   "key": {
+    "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2022 N - Français - corrigé.pdf"
+   }
+  },
+  {
+   "id": "2021N",
+   "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2021 N - Français - sujet.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Texte",
+     "domain": "La Boîte à merveilles",
+     "points": 10,
+     "page": 1,
+     "topic": "Le jeu du mariage sur la terrasse"
+    },
+    {
+     "n": 2,
+     "name": "Production",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 3,
+     "topic": "Interdire aux enfants de jouer dans la rue"
+    }
+   ],
+   "key": {
+    "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2021 N - Français - corrigé.pdf"
+   }
+  },
+  {
+   "id": "2020N",
+   "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2020 N - Français - sujet.pdf",
+   "pages": [
+    [
+     1,
+     null
+    ],
+    [
+     2,
+     null
+    ],
+    [
+     3,
+     null
+    ],
+    [
+     5,
+     null
+    ],
+    [
+     6,
+     null
+    ],
+    [
+     4,
+     null
+    ],
+    [
+     7,
+     null
+    ]
+   ],
+   "note": "une épreuve sur trois",
+   "choice": true,
+   "key": {
+    "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2020 N - Français - corrigé.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Épreuve 1",
+     "domain": "La Boîte à merveilles",
+     "points": 10,
+     "page": 1,
+     "topic": "Lalla Aïcha raconte son malheur"
+    },
+    {
+     "n": 1,
+     "name": "Épreuve 1",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 2,
+     "topic": "Peut-on tout dire à un ami ?"
+    },
+    {
+     "n": 2,
+     "name": "Épreuve 2",
+     "domain": "Antigone",
+     "points": 10,
+     "page": 3,
+     "topic": "Hémon supplie Créon"
+    },
+    {
+     "n": 2,
+     "name": "Épreuve 2",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 5,
+     "topic": "Se sacrifier pour ceux qu’on aime"
+    },
+    {
+     "n": 3,
+     "name": "Épreuve 3",
+     "domain": "Le Dernier Jour d’un condamné",
+     "points": 10,
+     "page": 5,
+     "topic": "Le ferrage des forçats"
+    },
+    {
+     "n": 3,
+     "name": "Épreuve 3",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 7,
+     "topic": "La peine de mort fait-elle baisser les crimes ?"
+    }
+   ]
+  },
+  {
+   "id": "2018N",
+   "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2018 N - Français - sujet.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Texte",
+     "domain": "La Boîte à merveilles",
+     "points": 10,
+     "page": 1,
+     "topic": "La disparition de Zineb"
+    },
+    {
+     "n": 2,
+     "name": "Production",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 3,
+     "topic": "Les parents qui attendent devant l’école"
+    }
+   ],
+   "key": {
+    "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2018 N - Français - corrigé.pdf",
+    "pages": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2017N",
+   "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2017 N - Français - sujet.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Texte",
+     "domain": "La Boîte à merveilles",
+     "points": 10,
+     "page": 1,
+     "topic": "Le matin de l’Achoura"
+    },
+    {
+     "n": 2,
+     "name": "Production",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 3,
+     "topic": "Se lever tard, est-ce être paresseux ?"
+    }
+   ],
+   "key": {
+    "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2017 N - Français - corrigé.pdf",
+    "pages": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2017R",
+   "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2017 R - Français - sujet.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Texte",
+     "domain": "Antigone",
+     "points": 10,
+     "page": 1,
+     "topic": "Créon seul avec son page"
+    },
+    {
+     "n": 2,
+     "name": "Production",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 3,
+     "topic": "Devenir adulte et ses responsabilités"
+    }
+   ],
+   "key": {
+    "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2017 R - Français - corrigé.pdf",
+    "pages": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2016N",
+   "src": "files/1bac/Examens régionaux Marrakech-Safi/Régional 2016 N - Français - sujet.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Texte",
+     "domain": "Le Dernier Jour d’un condamné",
+     "points": 10,
+     "page": 1,
+     "topic": "L’huissier annonce l’exécution"
+    },
+    {
+     "n": 2,
+     "name": "Production",
+     "domain": "Production écrite : les sujets",
+     "points": 10,
+     "page": 3,
+     "topic": "Ce roman nous rend-il contre la peine de mort ?"
+    }
+   ]
+  }
+ ],
+ "online": {
+  "2026N": {
+   "sujet": "https://profsamad.com/academie-marrakech-safi-examen-regional-2026/"
+  },
+  "2019N": {
+   "sujet": "https://profsamad.com/archive/examens-regionaux/examen-regional-academie-de-marrakech-safi-session-de-juin-2019/",
+   "corrige": "https://profsamad.com/archive/examens-regionaux/examen-regional-academie-de-marrakech-safi-session-de-juin-2019/correction-examen-regional-academie-de-marrakech-safi-session-de-juin-2019/"
+  },
+  "2024N": {
+   "corrige": "https://levelspace.ma/cours/1bac/francais/examens/regional-2024-normale-sciences-eco-marrakech-safi/"
+  },
+  "2016N": {
+   "corrige": "https://profsamad.com/archive/examens-regionaux/examen-regional-academie-de-marrakech-safi-session-de-juin-2016/correction-examen-regional-academie-de-marrakech-safi-session-de-juin-2016/"
+  }
+ }
+}

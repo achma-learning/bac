@@ -2,10 +2,12 @@
 """Build the exam polys of one subject, and the card that poly.html shows for it.
 
 Usage: build.py maths-sm.json CACHE_DIR
-Needs pypdf, Pillow, qrcode, pdftoppm (Poppler), node with Playwright, and the Inter font.
+Needs pypdf, Pillow, qrcode, latex2mathml, pdftoppm (Poppler), node with Playwright, and the Inter font.
 Each subject makes two PDFs: "Sujets" and "Sujets + corrigés". Exam pages and the official
 "éléments de réponse" keep their original look; this script only adds the header, footer and
 links around them. Corrigés written by teachers are not copied: a sheet links to them.
+When there is no official key, a corrigé of our own is printed, marked as not official:
+corrections/<slug>/<session>.html, plain HTML with formulas in LaTeX between dollar signs.
 The pages it adds are in the language of the exam ("lang" in the data, words in texts.py).
 """
 import hashlib
@@ -13,6 +15,7 @@ import html
 import io
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -21,6 +24,7 @@ from pathlib import Path
 
 import qrcode
 import qrcode.image.svg
+from latex2mathml.converter import convert as mathml
 from PIL import Image, ImageOps
 from pypdf import PdfReader, PdfWriter, Transformation
 
@@ -32,7 +36,7 @@ MM = 72 / 25.4
 # Where an exam page goes: left, bottom, width, height in points.
 AREA = (9 * MM, 11 * MM, 192 * MM, 269 * MM)
 SITE = "https://achma-learning.github.io/bac/"
-SITES = {"monbac": "MonBac.ma (en partie payant)", "alloschool": "AlloSchool", "drive.google": "BacGuide"}
+SITES = {"monbac": "MonBac.ma (en partie payant)", "alloschool": "AlloSchool", "drive.google": "BacGuide", "levelspace": "Levelspace", "profsamad": "Prof Samad"}
 esc = html.escape
 
 
@@ -88,7 +92,7 @@ def scanned(path, number, dpi, side=None):
 
 
 def document(src, cache, plan=None, dpi=None, rewrite=False):
-    """The pages of one document: a PDF address, or a list of image addresses.
+    """The pages of one document: a PDF address, a PDF of this repository, or a list of image addresses.
 
     plan: the pages to take, as [number, half], where half is "L", "R" or null.
     dpi: turns heavy scans into grey images of that resolution.
@@ -99,7 +103,7 @@ def document(src, cache, plan=None, dpi=None, rewrite=False):
         for url in src:
             pages.append(image_page(Image.open(cached(url, cache, ".jpg")).convert("L"), 72))
         return pages
-    path = cached(src, cache, ".pdf")
+    path = cached(src, cache, ".pdf") if src.startswith("http") else ROOT / src
     if rewrite:
         fixed = path.with_suffix(".fixed.pdf")
         subprocess.run(["pdftocairo", "-pdf", path, fixed], check=True, stderr=subprocess.DEVNULL)
@@ -109,8 +113,28 @@ def document(src, cache, plan=None, dpi=None, rewrite=False):
     return [scanned(path, n, dpi, side) if dpi else half_page(reader.pages[n - 1], side) if side else reader.pages[n - 1] for n, side in plan]
 
 
+def own_corrections(data, work):
+    """Our own corrigés, cut into pages: {session: [html of each page]}."""
+    folder = HERE / "corrections" / data["slug"]
+    found = {}
+    for s in data["sessions"]:
+        path = folder / f'{s["id"]}.html'
+        if not path.exists():
+            continue
+        assert not s.get("key"), f'{s["id"]} has an official key: remove our corrigé'
+        text = re.sub(r"\$([^$]+)\$", lambda m: mathml(html.unescape(m[1])), path.read_text())
+        text = re.sub(r"<mn>(\d+)</mn><mrow><mo>(?:,|&#x0002C;)</mo></mrow><mn>(\d+)</mn>", r"<mn>\1,\2</mn>", text)  # 1{,}38 is one number
+        lang = data.get("lang", "fr")
+        flow = work / f'{data["slug"]}-{s["id"]}.html'
+        flow.write_text(f'<!DOCTYPE html><html lang="{lang}" dir="{TEXTS[lang]["dir"]}"><meta charset="utf-8"><style>{(HERE / "poly.css").read_text()}</style><body><section class="page"><div class="own">{text}</div></section></body></html>')
+        found[s["id"]] = json.loads(subprocess.run(["node", HERE / "paginate.js", flow], check=True, capture_output=True, text=True).stdout)
+    return found
+
+
 def place(page, scan, legend=""):
     scan.pop("/Annots", None)  # old links of the source file, some of them broken
+    if scan.rotation:
+        scan.transfer_rotation_to_content()
     box = scan.mediabox
     left, bottom, width, height = AREA
     if legend:  # keep room for the line under the page
@@ -123,10 +147,10 @@ def place(page, scan, legend=""):
 
 
 class Poly:
-    def __init__(self, data, scans, keys, with_answers):
-        self.d, self.scans, self.keys, self.answers = data, scans, keys, with_answers
+    def __init__(self, data, scans, keys, with_answers, own=None):
+        self.d, self.scans, self.keys, self.answers, self.own = data, scans, keys, with_answers, own or {}
         self.lang = data.get("lang", "fr")
-        self.t = TEXTS[self.lang]
+        self.t = {**TEXTS[self.lang], **data.get("texts", {})}  # "texts": words that differ in this book
         self.sessions = data["sessions"]
         self.solved = data.get("solutions", {}).get("sessions", {})
         self.pages, self.start, self.answer_page = [], {}, {}
@@ -136,7 +160,7 @@ class Poly:
             n += len(scans[s["id"]])
             if with_answers:
                 self.answer_page[s["id"]] = n
-                n += len(keys.get(s["id"], [])) + self.has_sheet(s["id"])
+                n += len(keys.get(s["id"], [])) + len(self.own.get(s["id"], [])) + 1  # and the self-evaluation sheet
         self.total = n - 1
 
     def label(self, sid):
@@ -149,9 +173,9 @@ class Poly:
         """What the paper calls this part: "Exercice 2", or its own name."""
         return x.get("name") or f'{self.t["exercise"]} {x["n"]}'
 
-    def has_sheet(self, sid):
-        """A sheet that links to a teacher's corrigé: when there is no official key, or a full solution exists."""
-        return sid not in self.keys or sid in self.solved
+    def link(self, sid):
+        """A corrigé on a website, if there is one."""
+        return self.solution(sid) or self.d["online"].get(sid, {}).get("corrige")
 
     def solution(self, sid):
         """A short address of ours, so printed QR codes survive if the file moves. See corrige.html."""
@@ -185,8 +209,9 @@ class Poly:
             f'<tr><td class="y">{y}</td>' + "".join(f'<td class="c">{self.button(f"{y}{k}", w)}</td>' for k in "NR" for w in ("sujet", "corrige")) + "</tr>"
             for y in range(new, old - 1, -1))
         count = len(self.keys)
+        ours = " " + t["inside_own"].format(n=len(self.own)) if self.own else ""
         solved = " " + esc(d["solutions"]["about"]) if self.solved else ""
-        inside = (t["inside_all" if count else "inside_all_no_key"].format(n=count) if self.answers else t["inside"]) + solved
+        inside = (t["inside_all" if count else "inside_all_no_key"].format(n=count) + ours if self.answers else t["inside"]) + solved
         self.add("sommaire", f'''
 <div class="head"><span>{t["level"]}<br><b>{esc(d["filiere"])}</b></span><span style="text-align:end">{t["exam"]}<br><b>{esc(d["option"])}</b></span></div>
 <p class="kicker">{t["kicker_all" if self.answers else "kicker"]}</p><h1>{esc(d.get("title", d["name"]))}</h1>
@@ -259,19 +284,28 @@ class Poly:
         sid, count = s["id"], len(self.keys[s["id"]])
         for i in range(count):
             n = len(self.pages) + 1
-            self.add(f"c{sid}" if i == 0 else f"x{n}", self.bar([(self.t["sommaire"], "#sommaire"), (self.t["sujet"], f"#s{sid}")] + ([(self.t["full"], f"#f{sid}")] if self.has_sheet(sid) else []), self.label(sid),
+            self.add(f"c{sid}" if i == 0 else f"x{n}", self.bar([(self.t["sommaire"], "#sommaire"), (self.t["sujet"], f"#s{sid}")] + [(self.t["self"], f"#f{sid}")], self.label(sid),
                      f'{self.t["official_pages"]} · {i + 1}/{count}'), legend=s["key"].get("legend", ""))
+
+    def own_key(self, s):
+        """Our own corrigé, marked as not official on every page."""
+        sid, t, pages = s["id"], self.t, self.own[s["id"]]
+        for i, body in enumerate(pages):
+            n = len(self.pages) + 1
+            self.add(f"c{sid}" if i == 0 else f"x{n}", self.bar([(t["sommaire"], "#sommaire"), (t["sujet"], f"#s{sid}"), (t["self"], f"#f{sid}")], self.label(sid),
+                     f'{t["own"]} · {i + 1}/{len(pages)}') + f'<div class="own">{body}</div><p class="own-note">{t["own_note"]}</p>')
 
     def answer(self, s):
         sid, t = s["id"], self.t
-        official = sid in self.keys
+        official = sid in self.keys or sid in self.own
         other = self.d["online"].get(sid, {}).get("corrige")
         url = self.solution(sid) or other
         if self.solution(sid):
             title, credit = t["full"], esc(self.solved[sid]["credit"]).replace("\n", "<br>")
         else:
             title, credit = t["online"], site_name(url or "")
-        code = f'''<a class="qr" href="{esc(url)}"><b>{title}</b>{qr(url)}{credit}<br>{t["scan"]}</a>''' if url else f'<div class="qr"><b>{t["no_answer"]}</b><br>{t["no_answer2"]}</div>'
+        heading = t["self"]
+        code = f'''<a class="qr" href="{esc(url)}"><b>{title}</b>{qr(url)}{credit}<br>{t["scan"]}</a>''' if url else "" if official else f'<div class="qr"><b>{t["no_answer"]}</b><br>{t["no_answer2"]}</div>'
         second = t["other"].format(link=f'<a href="{esc(other)}"><u>{site_name(other)} ↗</u></a>') if self.solution(sid) and other and not official else ""
         parts = lambda x: [p for p in s["exercises"] if p["n"] == x["n"] and p["points"] is None]
         rows = "".join(
@@ -280,13 +314,13 @@ class Poly:
         if self.d.get("marking"):  # one essay, marked by skill
             rows = "".join(f'<tr><td><b>{esc(name)}</b></td><td class="small">{esc(what)}</td><td class="num">…… / {self.points(n)}</td></tr>' for name, what, n in self.d["marking"])
         choice = esc(self.d.get("choice_note", "")) if s.get("choice") or self.d.get("choice_always") else ""
-        buttons = [(t["sommaire"], "#sommaire"), (t["sujet"], f"#s{sid}")] + ([(t["official"], f"#c{sid}")] if official else [])
-        self.add(f"f{sid}" if official else f"c{sid}", self.bar(buttons, self.label(sid), title) + f'''
-<h1 style="margin-top:6mm">{title}</h1><p class="sub">{esc(self.d.get("title", self.d["name"]))} · {self.label(sid)}</p>
+        buttons = [(t["sommaire"], "#sommaire"), (t["sujet"], f"#s{sid}")] + ([(t["official"] if sid in self.keys else t["corrige"], f"#c{sid}")] if official else [])
+        self.add(f"f{sid}" if official else f"c{sid}", self.bar(buttons, self.label(sid), heading) + f'''
+<h1 style="margin-top:6mm">{heading}</h1><p class="sub">{esc(self.d.get("title", self.d["name"]))} · {self.label(sid)}</p>
 <div class="cor"><div><table><tr><th></th><th>{"" if self.d.get("marking") else t["domain"]}</th><th class="num">{t["my_points"]}</th></tr>{rows}<tr><td colspan="2"><b>{t["total"]}</b> <span class="small">{choice}</span></td><td class="num"><b>…… / {self.d.get("out_of", 20)}</b></td></tr></table></div>
 {code}</div>
 <h2 style="margin-top:9mm">{t["mistakes"]}</h2>{'<div class="line"></div>' * 11}
-<p class="small" style="margin-top:5mm">{t["mistakes_note"]}{second}</p>''')
+<p class="small" style="margin-top:5mm">{t["mistakes_note"]}{" " + t["online_note"] if url else ""}{second}</p>''')
 
     def build(self, out, work):
         self.cover()
@@ -297,8 +331,9 @@ class Poly:
             if self.answers:
                 if s["id"] in self.keys:
                     self.key(s)
-                if self.has_sheet(s["id"]):
-                    self.answer(s)
+                elif s["id"] in self.own:
+                    self.own_key(s)
+                self.answer(s)
         assert len(self.pages) == self.total
         css = (HERE / "poly.css").read_text()
         page = work / f'{self.d["slug"]}.html'
@@ -318,7 +353,7 @@ class Poly:
         for s in self.sessions:
             item = w.add_outline_item(self.label(s["id"]), self.start[s["id"]] - 1)
             if self.answers:
-                w.add_outline_item(self.t["official"] if s["id"] in self.keys else self.t["online"], self.answer_page[s["id"]] - 1, parent=item)
+                w.add_outline_item(self.t["official"] if s["id"] in self.keys else self.t["own"] if s["id"] in self.own else self.t["self"], self.answer_page[s["id"]] - 1, parent=item)
         kind = self.t["pdf_all" if self.answers else "pdf"]
         w.add_metadata({"/Title": f'{self.d["name"]} {self.d["stream"]} – {kind}', "/Subject": self.t["subject"], "/Author": ""})
         w.compress_identical_objects(remove_unreferenced=True)
@@ -333,8 +368,9 @@ def main():
     versions = []
     scans = {s["id"]: document(s["src"], cache, s.get("pages"), s.get("dpi"), s.get("rewrite", False)) for s in data["sessions"]}
     keys = {s["id"]: document(s["key"]["src"], cache, s["key"].get("pages"), s["key"].get("dpi")) for s in data["sessions"] if s.get("key")}
+    own = own_corrections(data, cache)
     for name, suffix, with_answers in (("Sujets", "Sujets", False), ("Sujets + corrigés", "Sujets-Corriges", True)):
-        poly = Poly(data, scans, keys, with_answers)
+        poly = Poly(data, scans, keys, with_answers, own)
         rel = f'poly/{data["file"]}_{suffix}.pdf'
         poly.build(ROOT / rel, cache)
         versions.append({"name": name, "file": rel, "pages": poly.total, "size": os.path.getsize(ROOT / rel)})
@@ -344,6 +380,7 @@ def main():
     ids = [s["id"][:4] for s in data["sessions"]]
     card = {"slug": data["slug"], "section": data["section"], "module": data["module"], "label": data["label"], "name": data["name"], "option": data.get("card_option", data["option"]),
             "sessions": len(ids), "from": int(min(ids)), "to": int(max(ids)), "cadre": data["guide"]["cadre"]["url"].rsplit("/", 1)[-1], "versions": versions}
+    card["inside"] = len({**keys, **own})  # papers whose corrigé is in the PDF
     if data.get("sections"):  # one exam shared by several streams
         card["sections"] = data["sections"]
     done = data.get("solutions")

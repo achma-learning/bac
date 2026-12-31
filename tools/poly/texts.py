@@ -6,7 +6,7 @@ FR = dict(
     sujet="Sujet", corrige="Corrigé", official="Éléments de réponse", official_pages="Éléments de réponse officiels", full="Solution détaillée", online="Corrigé en ligne",
     level="2e année du baccalauréat", exam="Examen national unifié", kicker_all="SUJETS ET CORRIGÉS", kicker="RECUEIL DES SUJETS",
     count="{n} sujets officiels, de {a} à {b} · {p} pages", normale="Session normale", rattrapage="Session de rattrapage",
-    inside_all="Après chaque sujet : les éléments de réponse officiels ({n} sessions) et, si une solution de professeur existe en ligne, une fiche avec son lien et son QR code.",
+    inside_all="Après chaque sujet : les éléments de réponse officiels ({n} sessions) et une fiche d’auto-évaluation, avec le QR code d’une solution en ligne si elle existe.",
     inside_all_no_key="Après chaque sujet : une fiche avec le lien et le QR code d’un corrigé en ligne, s’il existe.",
     inside="Cette version contient les sujets seuls, pour travailler dans les conditions de l’examen. Les corrigés s’ouvrent en ligne.",
     legend="<b>Bouton plein :</b> ouvre une page de ce PDF, sans connexion ; le nombre est la page. <b>Bouton en pointillés ↗ :</b> ouvre un site externe (corrigés de professeurs). Chaque page a un bouton « Sommaire ». {inside}<br>Sujets et éléments de réponse : Centre national des examens, documents d’origine. Copies : {source}. Recueil d’étude gratuit, sans lien avec le ministère.",
@@ -16,7 +16,10 @@ FR = dict(
     domains_note="Case à cocher : exercice travaillé.{included} N : normale, R : rattrapage. Le nombre de chaque bouton est la page.", included_note=" « Inclus » : points comptés avec {x}.",
     domain="Domaine", my_points="Mes points", total="Total", no_answer="Pas de corrigé trouvé", no_answer2="pour cette session.", other=" Autre corrigé : {link}.", joined=" et ",
     mistakes="Mes erreurs à retravailler",
-    mistakes_note="Le corrigé est l’œuvre de ses auteurs et reste sur leur site : ce n’est pas un corrigé officiel du ministère. Notez d’abord vos points question par question, puis cherchez pourquoi chaque point manque : résultat oublié, calcul ou rédaction.",
+    mistakes_note="Notez d’abord vos points question par question, puis cherchez pourquoi chaque point manque : résultat oublié, calcul ou rédaction.",
+    online_note="Le corrigé du QR code est l’œuvre de ses auteurs et reste sur leur site : ce n’est pas un corrigé officiel du ministère.",
+    self="Auto-évaluation", own="Corrigé proposé, non officiel", own_note="Corrigé rédigé pour ce recueil, car aucun corrigé officiel n’a été trouvé. Il n’engage pas le ministère. Une erreur ? Signalez-la : github.com/achma-learning/bac/issues",
+    inside_own="Sans corrigé officiel : un corrigé proposé par ce site ({n} sessions).",
     pdf_all="Sujets et corrigés", pdf="Sujets", subject="Examens nationaux du baccalauréat marocain")
 
 EN = dict(
@@ -25,7 +28,7 @@ EN = dict(
     sujet="Paper", corrige="Answers", official="Answer key", official_pages="Official answer key", full="Full solution", online="Answers online",
     level="2nd year of the baccalaureate", exam="National exam", kicker_all="PAPERS AND ANSWERS", kicker="EXAM PAPERS",
     count="{n} official papers, {a} to {b} · {p} pages", normale="Session normale", rattrapage="Session de rattrapage",
-    inside_all="After each paper: the official answer key ({n} sessions), or a sheet with the link and QR code of answers found online.",
+    inside_all="After each paper: the official answer key ({n} sessions) and a self-evaluation sheet, with the QR code of answers found online if there are any.",
     inside_all_no_key="After each paper: a sheet with the link and QR code of answers found online, if there are any.",
     inside="This version has the papers only, to practise in exam conditions. The answers open online.",
     legend="<b>Solid button:</b> opens a page of this PDF, offline; the number is the page. <b>Dashed button ↗:</b> opens a website (teachers’ answers). Every page has a “Contents” button. {inside}<br>Papers and answer keys: Centre national des examens, original documents. Copies: {source}. Free study book, not linked to the ministry.",
@@ -35,7 +38,10 @@ EN = dict(
     domains_note="Tick a box when you have done it.{included} N: normale (June), R: rattrapage (July). The number on each button is the page.", included_note=" “Included”: points counted with {x}.",
     domain="Part", my_points="My points", total="Total", no_answer="No answers found", no_answer2="for this session.", other=" Other answers: {link}.", joined=" and ",
     mistakes="My mistakes to work on",
-    mistakes_note="These answers belong to their authors and stay on their website: they are not an official answer key. First mark your own paper question by question, then find out why each point is missing: vocabulary, grammar, or a question you misread.",
+    mistakes_note="First mark your own paper question by question, then find out why each point is missing: vocabulary, grammar, or a question you misread.",
+    online_note="The answers behind the QR code belong to their authors and stay on their website: they are not an official answer key.",
+    self="Self-evaluation", own="Suggested answers, not official", own_note="Written for this book because no official answer key was found. The ministry has not checked them. A mistake? Tell us: github.com/achma-learning/bac/issues",
+    inside_own="No official key: answers suggested by this site ({n} sessions).",
     pdf_all="Papers and answers", pdf="Papers", subject="Moroccan baccalaureate, national exams")
 
 AR = dict(
@@ -44,7 +50,7 @@ AR = dict(
     sujet="الموضوع", corrige="التصحيح", official="عناصر الإجابة", official_pages="عناصر الإجابة الرسمية", full="تصحيح مفصل", online="تصحيح على الأنترنت",
     level="السنة الثانية من سلك البكالوريا", exam="الامتحان الوطني الموحد", kicker_all="المواضيع مع التصحيح", kicker="مواضيع الامتحانات",
     count="{n} موضوعا رسميا، من {a} إلى {b} · {p} صفحة", normale="الدورة العادية", rattrapage="الدورة الاستدراكية",
-    inside_all="بعد كل موضوع: عناصر الإجابة الرسمية ({n} دورة)، أو ورقة فيها رابط ورمز QR لتصحيح على الأنترنت.",
+    inside_all="بعد كل موضوع: عناصر الإجابة الرسمية ({n} دورة) وورقة للتقييم الذاتي، فيها رمز QR لتصحيح على الأنترنت إن وجد.",
     inside_all_no_key="بعد كل موضوع: ورقة فيها رابط ورمز QR لتصحيح على الأنترنت، إن وجد.",
     inside="هذه النسخة تضم المواضيع فقط، للتدرب في ظروف الامتحان. التصحيح يفتح على الأنترنت.",
     legend="<b>زر بخط متصل:</b> يفتح صفحة من هذا الملف دون أنترنت، والعدد هو رقم الصفحة. <b>زر بخط متقطع ↗:</b> يفتح موقعا خارجيا (تصحيح أساتذة). في كل صفحة زر «الفهرس». {inside}<br>المواضيع وعناصر الإجابة: المركز الوطني للامتحانات، وثائق أصلية. مصدر النسخ: {source}. كتاب مجاني للمراجعة، لا علاقة له بالوزارة.",
@@ -54,7 +60,10 @@ AR = dict(
     domains_note="ضع علامة في الخانة بعد إنجاز الموضوع.{included} العدد في كل زر هو رقم الصفحة.", included_note="",
     domain="المفهوم", my_points="نقطتي", total="المجموع", no_answer="لم نجد تصحيحا", no_answer2="لهذه الدورة.", other=" تصحيح آخر: {link}.", joined=" و",
     mistakes="أخطائي التي سأعمل عليها",
-    mistakes_note="هذا التصحيح ملك لأصحابه ويبقى في موقعهم، وليس تصحيحا رسميا من الوزارة. قيّم موضوعك أولا جزءا بجزء، ثم ابحث عن سبب كل نقطة ضائعة: الفهم، أو التحليل، أو المناقشة، أو اللغة.",
+    mistakes_note="قيّم موضوعك أولا جزءا بجزء، ثم ابحث عن سبب كل نقطة ضائعة: الفهم، أو التحليل، أو المناقشة، أو اللغة.",
+    online_note="التصحيح الموجود في رمز QR ملك لأصحابه ويبقى في موقعهم، وليس تصحيحا رسميا من الوزارة.",
+    self="التقييم الذاتي", own="تصحيح مقترح، غير رسمي", own_note="كتب هذا التصحيح لهذا الكتاب لأننا لم نجد تصحيحا رسميا، ولم تراجعه الوزارة. وجدت خطأ؟ أخبرنا: github.com/achma-learning/bac/issues",
+    inside_own="دون تصحيح رسمي: تصحيح مقترح من هذا الموقع ({n} دورة).",
     pdf_all="المواضيع مع التصحيح", pdf="المواضيع", subject="الامتحانات الوطنية للبكالوريا المغربية")
 
 TEXTS = {"fr": FR, "en": EN, "ar": AR}
