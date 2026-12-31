@@ -76,7 +76,7 @@ _Last synced: 2026-12-31 @ ad010c3_
 
 ## 7. Current State
 - **Last shipped (PR #22, live):** Sciences de l'ingénieur (SM B), and the SVT stream. All 15 books have a corrigé for every paper.
-- **Stable version:** release `stable-2026-12-31`, with a zip of the whole site. `archive-release.yml` copies a release to the Internet Archive once the two IA secrets exist.
+- **Stable version:** the state of `main` on 2026-12-31. The owner publishes the release `stable-2026-12-31` by hand, because cloud sessions of Claude may not create releases; GitHub adds the zip of the site. `archive-release.yml` then copies it to the Internet Archive, once the two IA secrets exist.
 - **Order of work:** the owner finds the site mostly complete. Next ideas: a high-yield guide (Français 1bac first), a teacher's review of our corrigés, detailed Physique-Chimie corrigés.
 - **Still missing:** Marrakech-Safi 2023 and 2026 (all subjects) and 2019 (Français, Histoire-Géographie); national Philosophie 2026; several 2025 and 2026 rattrapages; official keys of Physique-Chimie SP 2008 to 2013.
 - **Next up:** see `TRAJECTORY.md`.

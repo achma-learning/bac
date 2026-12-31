@@ -16,8 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
 ### Added
-- First release, `stable-2026-12-31`: a zip of the whole site, to come back to after future changes. `(d23ebc1)`
-- `.github/workflows/archive-release.yml` copies the zip of a release to the Internet Archive. It needs the secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY`; without them it only says so. Not run yet with the keys. `(d23ebc1)`
+- `.github/workflows/archive-release.yml` copies the zip of a release to the Internet Archive. It needs the secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY`; without them it only says so. It takes the attached zip, else the zip that GitHub makes. Not run yet with the keys. `(d23ebc1)`
 
 ### Changed
 - `tools/poly/build.py` keeps the original file when the lighter one would lose a font, and never writes next to the files of this repository. `(af0a672)`
