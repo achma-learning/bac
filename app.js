@@ -1,9 +1,10 @@
 "use strict";
-// Pages, chosen by the address: # (home), #2bac-sm (subjects), #2bac-sm/maths (one subject), #examens.
+// Pages, chosen by the address: # (home), #2bac-sm (subjects), #2bac-sm/maths (one subject), #examens, #sources.
 const SECTIONS = {
   "2bac-sm": { short: "2bac SM", title: "2bac Sciences maths", icon: "📐", about: "Examens, cadres de référence et cours, filières A et B" },
   "2bac-sp": { short: "2bac SP", title: "2bac Sciences physiques", icon: "⚛️", about: "Examens et cadres de référence" },
   "1bac": { short: "1bac", title: "1re année du bac", icon: "📘", about: "Examens régionaux de Marrakech-Safi, cadres de référence et récitations" },
+  "cadres": { short: "Cadres", title: "Cadres de référence", icon: "📋", about: "Programmes officiels 2025 des examens, pour toutes les filières" },
   "concours": { short: "Concours", title: "Concours d'accès", icon: "🎓", about: "Anciens sujets et liens, par école" },
 };
 const ICONS = {
@@ -18,7 +19,7 @@ const SESSIONS = { N: "Normale", R: "Rattrapage" };
 const ADVICE = "Conseils et liens";
 const VERSIONS = {
   "Sujets": "Les sujets officiels seuls, pour s'entraîner comme à l'examen.",
-  "Sujets + corrigés": "Chaque sujet est suivi de ses éléments de réponse officiels ou du lien vers un corrigé.",
+  "Sujets + corrigés": "Chaque sujet est suivi de son corrigé et d'une fiche d'auto-évaluation. Pas besoin de téléphone.",
 };
 const SITE = "https://achma-learning.github.io/bac/"; // also in qr.svg
 const AUDIO = /\.(m4a|mp3|ogg|opus|wav|flac)$/i;
@@ -85,14 +86,16 @@ async function loadZip({ catalog, folder, skip = [] }) {
   });
 }
 
-// A file stored in this repository: files/<section>/<folder>/<name>
-function localFile({ path, size: bytes }) {
+// A file stored in this repository: files/<section>/<folder>/<name>. "group" and "title" are set by hand
+// in a section whose groups are not schools or subjects.
+function localFile({ path, size: bytes, group, title }) {
   const [name, parts] = split(path);
-  return { name, folder: parts.slice(2).join(" / "), size: size(bytes), url: path.split("/").map(encodeURIComponent).join("/") };
+  return { name, school: group, label: title, folder: parts.slice(2).join(" / "), size: size(bytes), url: path.split("/").map(encodeURIComponent).join("/") };
 }
 
 function describe(f, bySchool) {
   const place = BAC_ORGANIZE.organize(f);
+  if (f.label) Object.assign(place, { title: f.label, kind: "cadre", year: undefined, order: 0 });
   if (place.kind === "note" && place.module) place.kind = "cours";
   const school = f.school || BAC_ORGANIZE.school(f);
   const group = bySchool ? school : place.module || ADVICE;
@@ -140,6 +143,10 @@ function card({ href, icon, title, text, chips = [] }) {
       chips.length ? el("span", { className: "chips" }, ...chips.map((c) => el("span", { className: c.strong ? "chip strong" : "chip", textContent: c.label }))) : null));
 }
 
+// Says so when some papers only have a link to their corrigé.
+const answers = (p, v) => (/corrig/.test(v.name) && p.inside < p.sessions
+  ? `${p.inside} corrigés officiels dans le PDF. Pour les ${p.sessions - p.inside} autres sujets, un lien ou un QR code s'il en existe un.` : "");
+
 function polyCard(p) {
   return el("article", { className: "poly" },
     el("div", { className: "poly-head" }, el("span", { className: "icon", ariaHidden: "true", textContent: "🖨️" }),
@@ -147,7 +154,7 @@ function polyCard(p) {
         el("p", { className: "text", textContent: `${p.sessions} sujets, de ${p.from} à ${p.to}, ${p.option}. Un seul PDF à imprimer, utilisable sans connexion.` }))),
     el("div", { className: "grid two" }, ...p.versions.map((v) => el("div", { className: "version" },
       el("strong", { textContent: v.name }), el("span", { className: "text", textContent: `${v.pages} pages · ${size(v.size)}` }),
-      el("p", { className: "text", textContent: VERSIONS[v.name] || "" }),
+      el("p", { className: "text", textContent: answers(p, v) || VERSIONS[v.name] || "" }),
       el("div", { className: "actions" },
         el("a", { className: "button main", href: `lire.html?${v.file}`, ...outside, textContent: "Ouvrir", ariaLabel: `Ouvrir le poly ${p.name}, ${v.name}` }),
         el("a", { className: "button", href: v.file, download: "", textContent: "Télécharger", ariaLabel: `Télécharger le poly ${p.name}, ${v.name}` }))))),
@@ -198,30 +205,32 @@ function kindSection([kind, heading], list) {
 
 // ---------- Pages ----------
 
-const groupOrder = (bySchool) => (bySchool ? BAC_ORGANIZE.SCHOOLS : [...BAC_ORGANIZE.MODULES, ADVICE]);
+// Schools or subjects have a fixed order; other groups keep the order of config.js.
+const groupOrder = (section) => (section.groups ? [...new Set(section.files.map((f) => f.group))]
+  : section.bySchool ? BAC_ORGANIZE.SCHOOLS : [...BAC_ORGANIZE.MODULES, ADVICE]);
 
 function groupCards(section, list, polys) {
-  const bySchool = Boolean(window.BAC_SECTIONS[section].bySchool);
-  const order = groupOrder(bySchool);
+  const { bySchool, groups: other } = window.BAC_SECTIONS[section];
+  const order = groupOrder(window.BAC_SECTIONS[section]);
   const groups = [...new Set(list.map((f) => f.group))].sort((a, b) => order.indexOf(a) - order.indexOf(b));
   return grid(groups.map((g) => {
     const files = list.filter((f) => f.group === g);
     const count = (k) => files.filter((f) => f.kind === k).length;
     const chips = [
       polys.some((p) => p.module === g) && { label: "Examens PDF", strong: true },
-      count("cadre") && { label: "Cadre" },
+      count("cadre") && { label: other ? say(count("cadre"), "document") : "Cadre" },
       count("examen") && { label: say(count("examen"), "examen") },
       count("cours") && { label: `${count("cours")} cours` },
       count("note") && g !== ADVICE && { label: say(count("note"), "lien") },
     ].filter(Boolean);
-    return card({ href: `#${section}/${slug(g)}`, icon: ICONS[g] || (bySchool ? "🏫" : "📁"), title: g, chips });
+    return card({ href: `#${section}/${slug(g)}`, icon: ICONS[g] || (bySchool && !other ? "🏫" : "📁"), title: g, chips });
   }));
 }
 
 function searchResults(list, query) {
   const found = list.filter(matcher(query));
-  $("status").textContent = found.length ? say(found.length, "résultat") : "Aucun fichier ne correspond.";
-  const order = groupOrder(Boolean(window.BAC_SECTIONS[route.section].bySchool));
+  $("status").textContent = found.length ? say(found.length, "résultat") : "Aucun fichier ne correspond. Les examens récents sont dans « Nationaux / Régionaux ».";
+  const order = groupOrder(window.BAC_SECTIONS[route.section]);
   const groups = [...new Set(found.map((f) => f.group))].sort((a, b) => order.indexOf(a) - order.indexOf(b));
   return groups.map((g) => {
     const files = found.filter((f) => f.group === g);
@@ -250,7 +259,8 @@ async function home() {
       grid(Object.entries(SECTIONS).map(([id, s]) => card({ href: `#${id}`, icon: s.icon, title: s.title, text: s.about })), "two"),
       el("h2", { textContent: "À imprimer ou à garder hors connexion" }),
       grid([card({ href: "#examens", icon: "🖨️", title: EXAMS,
-        text: "Tous les examens d'une matière dans un seul PDF, avec sommaire cliquable et guide de l'épreuve.", chips: polys.map((p) => ({ label: `${p.module} ${p.label}`.trim(), strong: true })) })], "one")),
+        text: "Tous les examens d'une matière dans un seul PDF, avec sommaire cliquable et guide de l'épreuve.", chips: polys.map((p) => ({ label: `${p.module} ${p.label}`.trim(), strong: true })) }),
+      card({ href: "#sources", icon: "🔎", title: "Sources", text: "Les sites où chercher un examen, un corrigé, un cadre ou un concours." })], "one")),
     sharePanel()));
 }
 
@@ -286,11 +296,23 @@ async function examsPage() {
   }), shared.length ? el("section", {}, el("h2", { textContent: "2bac, toutes les filières scientifiques : examen national" }), ...shared.map(polyCard)) : "");
 }
 
+// Where the files come from, and where to search. data/sources.json also has notes for the people and AI agents who maintain the site.
+async function sourcesPage() {
+  head({ title: "Sources", lead: "D'où viennent les fichiers, et où chercher par vous-même.", crumbs: [["Accueil", "#"]] });
+  const groups = await loadJson("data/sources.json").catch(() => []);
+  if (route.section !== "sources") return;
+  if (!groups.length) $("status").textContent = "Impossible de charger la liste. Réessayez plus tard.";
+  $("view").replaceChildren(...groups.map((g) => el("section", {}, el("h2", {}, g.title, el("span", { className: "count", textContent: g.items.length })),
+    el("p", { className: "text", textContent: g.about }),
+    grid(g.items.map((s) => el("a", { className: "file", href: s.url, ...outside }, el("span", { className: "name", textContent: `${s.name} ↗` }),
+      el("span", { className: "text", textContent: s.text }), el("span", { className: "chips" }, el("span", { className: "chip", textContent: s.type })))), "files"))));
+}
+
 async function sectionPage(mine) {
   const { section, group } = mine;
   const s = SECTIONS[section];
   const crumbs = [["Accueil", "#"], ...(group ? [[s.title, `#${section}`]] : [])];
-  head({ title: s.title, lead: group ? "" : window.BAC_SECTIONS[section].bySchool ? "Choisissez une école." : "Choisissez une matière.", crumbs });
+  head({ title: s.title, lead: group ? "" : window.BAC_SECTIONS[section].groups || (window.BAC_SECTIONS[section].bySchool ? "Choisissez une école." : "Choisissez une matière."), crumbs });
   $("status").textContent = "Chargement…";
   const [{ list, failed }, allPolys] = await Promise.all([loadSection(section), loadPolys()]);
   if (route !== mine) return; // the visitor moved on meanwhile
@@ -319,11 +341,13 @@ async function sectionPage(mine) {
   $("view").replaceChildren(...jumps, ...parts);
 }
 
+const PAGES = ["examens", "sources"]; // pages that are not sections
+
 function show() {
   const first = !route;
   const [asked = "", group = ""] = decodeURIComponent(location.hash.slice(1)).split("/");
   const section = asked === "polys" ? "examens" : asked; // the page's first address
-  route = { section: Object.hasOwn(SECTIONS, section) || section === "examens" ? section : "", group };
+  route = { section: Object.hasOwn(SECTIONS, section) || PAGES.includes(section) ? section : "", group };
   for (const a of $("nav").children) {
     if (a.hash === `#${route.section}`) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
@@ -331,14 +355,15 @@ function show() {
   if (!first) { scrollTo(0, 0); $("title").focus({ preventScroll: true }); }
   if (!route.section) home();
   else if (route.section === "examens") examsPage();
+  else if (route.section === "sources") sourcesPage();
   else sectionPage(route);
 }
 
-$("nav").append(...Object.entries(SECTIONS).map(([id, s]) => el("a", { href: `#${id}`, textContent: s.short })), el("a", { href: "#examens", textContent: "Nationaux / Régionaux" }));
+$("nav").append(...Object.entries(SECTIONS).map(([id, s]) => el("a", { href: `#${id}`, textContent: s.short })), el("a", { href: "#examens", textContent: "Nationaux / Régionaux" }), el("a", { href: "#sources", textContent: "Sources" }));
 $("search").addEventListener("input", async () => {
   const q = $("search").value.trim();
   const mine = route;
-  const polys = (await loadPolys()).filter((p) => p.section === mine.section);
+  const polys = (await loadPolys()).filter((p) => (p.sections || [p.section]).includes(mine.section));
   if (route !== mine || q !== $("search").value.trim()) return;
   if (q) $("view").replaceChildren(...searchResults(shown, q));
   else { $("status").textContent = ""; $("view").replaceChildren(groupCards(mine.section, shown, polys)); }
