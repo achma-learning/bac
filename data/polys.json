@@ -396,5 +396,32 @@
    }
   ],
   "inside": 22
+ },
+ {
+  "slug": "si-smb",
+  "section": "2bac-sm",
+  "module": "Sciences de l'ingénieur",
+  "label": "SM B",
+  "name": "Sciences de l’ingénieur",
+  "option": "",
+  "sessions": 32,
+  "from": 2010,
+  "to": 2025,
+  "cadre": "cadre.html?si-sm",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac-sm/Sciences-ingenieur-SM-B_Sujets.pdf",
+    "pages": 579,
+    "size": 34515009
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac-sm/Sciences-ingenieur-SM-B_Sujets-Corriges.pdf",
+    "pages": 854,
+    "size": 47982214
+   }
+  ],
+  "inside": 32
  }
 ]
