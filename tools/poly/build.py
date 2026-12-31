@@ -2,7 +2,8 @@
 """Build the exam polys of one subject, and the card that poly.html shows for it.
 
 Usage: build.py maths-sm.json CACHE_DIR
-Needs pypdf, Pillow, qrcode, latex2mathml, pdftoppm (Poppler), node with Playwright, and the Inter font.
+Needs pypdf, Pillow, qrcode, latex2mathml, pdftoppm (Poppler), node with Playwright, and the fonts
+Inter and TeX Gyre Termes Math (fonts-texgyre-math).
 Each subject makes two PDFs: "Sujets" and "Sujets + corrigés". Exam pages and the official
 "éléments de réponse" keep their original look; this script only adds the header, footer and
 links around them. Corrigés written by teachers are not copied: a sheet links to them.
@@ -124,6 +125,7 @@ def own_corrections(data, work):
         assert not s.get("key"), f'{s["id"]} has an official key: remove our corrigé'
         text = re.sub(r"\$([^$]+)\$", lambda m: mathml(html.unescape(m[1])), path.read_text())
         text = re.sub(r"<mn>(\d+)</mn><mrow><mo>(?:,|&#x0002C;)</mo></mrow><mn>(\d+)</mn>", r"<mn>\1,\2</mn>", text)  # 1{,}38 is one number
+        text = re.sub(r"<mo([^>]*)>(\[|\]|\||&#x0005[BD];|&#x0007C;)</mo>", r'<mo\1 lspace="0" rspace="0">\2</mo>', text)
         lang = data.get("lang", "fr")
         flow = work / f'{data["slug"]}-{s["id"]}.html'
         flow.write_text(f'<!DOCTYPE html><html lang="{lang}" dir="{TEXTS[lang]["dir"]}"><meta charset="utf-8"><style>{(HERE / "poly.css").read_text()}</style><body><section class="page"><div class="own">{text}</div></section></body></html>')
