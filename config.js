@@ -145,6 +145,20 @@ window.BAC_SECTIONS = {
     ],
     notes: [MATH_PHYS],
   },
+  "2bac-svt": {
+    items: [],
+    files: [
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Maths - Sciences expérimentales - BIOF.pdf", size: 574001 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Maths - Sciences expérimentales - arabe.pdf", size: 492752 },
+      { path: "files/cadres/2e année, sciences expérimentales/Cadre 2025 - Physique-Chimie - SVT et sciences agronomiques - en français.pdf", size: 1441864 },
+      { path: "files/cadres/2e année, sciences expérimentales/Cadre 2025 - SVT - SVT - en français.pdf", size: 1923335 },
+      { path: "files/cadres/2e année, sciences expérimentales/Cadre 2025 - SVT - SVT - en arabe.pdf", size: 1316836 },
+      { path: "files/cadres/2e année, sciences expérimentales/Cadre 2025 - SVT - SVT - en anglais.pdf", size: 1721358 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Philosophie - toutes filières.pdf", size: 745045 },
+      { path: "files/2bac/Cadres de référence 2025/Cadre 2025 - Anglais - toutes filières.pdf", size: 1213975 },
+    ],
+    notes: [MATH_PHYS],
+  },
   "cadres": {
     bySchool: true,
     groups: "Choisissez une filière.",

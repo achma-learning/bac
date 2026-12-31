@@ -1,0 +1,1445 @@
+{
+ "slug": "svt-svt",
+ "name": "Sciences de la vie et de la Terre",
+ "short": "SVT",
+ "module": "SVT",
+ "label": "SVT",
+ "stream": "2BAC SVT",
+ "section": "2bac-svt",
+ "filiere": "Filière SVT",
+ "option": "option française (BIOF)",
+ "file": "2bac-svt/SVT-SVT-BIOF",
+ "source": "Kresco, tawjih.pro et AlloSchool",
+ "years": [
+  2026,
+  2016
+ ],
+ "guide": {
+  "facts": [
+   [
+    "Durée",
+    "3 h"
+   ],
+   [
+    "Coefficient",
+    "7"
+   ],
+   [
+    "Note",
+    "sur 20"
+   ],
+   [
+    "Structure",
+    "partie I (5 pts) + 3 ou 4 exercices (15 pts)"
+   ]
+  ],
+  "goal": "le but n’est pas de tout finir",
+  "rule": "<b>1 point = 9 min en moyenne.</b> Une question à 0,5 point mérite donc 4 min 30, à 1 point 9 min, à 1,5 point 13 min. Au-delà, passez à la suivante : vos minutes rapportent plus ailleurs.",
+  "passes": [
+   [
+    "1. Récolter",
+    "10 min de lecture + 1 h",
+    "La partie I d’abord, en 25 min : 5 points sans long document. Puis, dans chaque exercice, les questions « décrivez » et « comparez »."
+   ],
+   [
+    "2. Construire",
+    "1 h 20",
+    "La génétique : ARNm et acides aminés, arbre généalogique, échiquier de croisement, fréquences. C’est toujours la même méthode."
+   ],
+   [
+    "3. Grappiller",
+    "20 min + 10 min de relecture",
+    "Les questions « expliquez » d’énergie, d’immunologie et de géologie : reliez les documents avec « donc »."
+   ]
+  ],
+  "weights": [
+   {
+    "domain": "Partie I : restitution",
+    "weight": "",
+    "points": "5",
+    "chapters": "Définir, citer, QCM, vrai ou faux, schéma",
+    "why": "Du cours pur : les points les plus rapides."
+   },
+   {
+    "domain": "Génétique",
+    "weight": 47,
+    "points": "8 à 9",
+    "chapters": "Gène et protéine, croisements, arbres, populations",
+    "why": "Presque la moitié de la note, toujours les mêmes questions."
+   },
+   {
+    "domain": "Matière organique et énergie",
+    "weight": 17,
+    "points": "3",
+    "chapters": "Respiration, fermentation, muscle, ATP",
+    "why": "Exercice court : comparer, puis relier à l’ATP."
+   },
+   {
+    "domain": "Immunologie",
+    "weight": 18,
+    "points": "3 à 4",
+    "chapters": "Réponse humorale ou cellulaire, VIH, vaccin",
+    "why": "Décrire, nommer la réponse, justifier."
+   },
+   {
+    "domain": "Chaînes de montagnes",
+    "weight": 18,
+    "points": "3",
+    "chapters": "Subduction, obduction, collision, métamorphisme",
+    "why": "Souvent un diagramme pression-température à lire."
+   }
+  ],
+  "skills": [
+   [
+    "5 pts",
+    "Restitution",
+    "dans la partie I"
+   ],
+   [
+    "15 pts",
+    "Raisonnement",
+    "avec les documents, dans la partie II"
+   ],
+   [
+    "À apporter",
+    "Matériel",
+    "calculatrice non programmable, règle, papier millimétré"
+   ]
+  ],
+  "target": "La partie I vaut 25 % de la note. Quand elle porte sur l’énergie, l’immunologie ou la géologie seule, ce domaine n’a pas d’exercice ensuite. Points par domaine : sujets de 2022 à 2026. Les rangs et les durées sont des repères : adaptez-les en vous chronométrant.",
+  "findings": [
+   [
+    "La génétique, toujours",
+    "Dans la partie II des 22 sujets, pour 8 à 10 points : une maladie et sa protéine, puis un croisement."
+   ],
+   [
+    "ARNm et acides aminés",
+    "Les séquences d’acides aminés sont à écrire dans 21 sujets sur 22, le plus souvent pour 1,5 point."
+   ],
+   [
+    "Un arbre généalogique",
+    "Dans 20 sujets sur 22, avec la probabilité d’avoir un enfant sain ou malade."
+   ],
+   [
+    "Hardy-Weinberg ou sélection",
+    "Le calcul des fréquences dans 14 sujets, la sélection naturelle dans 6. Rien en 2024."
+   ],
+   [
+    "Gènes liés ou indépendants",
+    "Des gènes liés dans 13 sujets sur 22 : pourcentage de recombinés, distance, carte factorielle."
+   ],
+   [
+    "La partie I change de domaine",
+    "Géologie 7 fois, énergie 5, immunologie 4, génétique 4, mélange 2 (en 2024). Toujours 4 QCM à 0,5 point."
+   ]
+  ],
+  "tips": [
+   "Écrivez chaque étape : les clés officielles donnent 0,25 point à l’ARNm, à la chaîne d’acides aminés, puis à la conclusion.",
+   "Croisement : dominance, gènes liés ou non, génotypes, gamètes avec leurs pourcentages, échiquier, puis conclusion.",
+   "Pas d’explication ? Décrivez le document : hausse, baisse, valeurs avec leurs unités. C’est noté à part.",
+   "Une définition approchée compte : les clés disent « accepter toute définition correcte »."
+  ],
+  "cadre": {
+   "title": "Cadre de référence 2025",
+   "text": "Le programme officiel de cette épreuve, objectif par objectif.",
+   "url": "https://achma-learning.github.io/bac/cadre.html?svt-svt"
+  }
+ },
+ "domain_pages": [
+  [
+   "Restitution des connaissances",
+   "Matière organique et énergie"
+  ],
+  [
+   "Du gène à la protéine, génétique humaine",
+   "Croisements et lois de Mendel"
+  ],
+  [
+   "Génétique des populations",
+   "Immunologie",
+   "Chaînes de montagnes et géologie"
+  ]
+ ],
+ "sessions": [
+  {
+   "id": "2026N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2026-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Immunologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 3,
+     "topic": "Fatigue d’un athlète : fibres musculaires et AICAR",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 6,
+     "page": 6,
+     "topic": "Épidermolyse bulleuse et gentamicine",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 9,
+     "topic": "Hardy-Weinberg : épidermolyse bulleuse",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3,
+     "page": 10,
+     "topic": "Pelage du hamster : gène lié au sexe",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 3,
+     "page": 11,
+     "topic": "Petit Caucase : ophiolites et métamorphisme",
+     "name": "Exercice 4"
+    }
+   ],
+   "dpi": 130,
+   "note": "page de garde absente"
+  },
+  {
+   "id": "2026R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2026-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 2,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 4,
+     "topic": "EPO, dioxygène et contraction musculaire",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 6,
+     "page": 6,
+     "topic": "Réplication, mitose et syndrome de Noonan",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 10,
+     "topic": "Hardy-Weinberg : syndrome de Noonan",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3,
+     "page": 11,
+     "topic": "Rosier : couleur des fleurs et épines",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Immunologie",
+     "points": 3,
+     "page": 11,
+     "topic": "SARS-CoV-2 : anticorps et vaccin",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2025N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2025-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2025-svt-option-francais-svt-normale-corrige-tawjih-pro.pdf",
+    "pages": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 2,
+     "topic": "Sarcopénie : effet de l’apéline sur le muscle",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 6,
+     "page": 3,
+     "topic": "Syndrome de Walker-Warburg",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 4,
+     "topic": "Hardy-Weinberg : Walker-Warburg",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3,
+     "page": 5,
+     "topic": "Crête des poulets : un gène létal",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Immunologie",
+     "points": 3,
+     "page": 5,
+     "topic": "Listeria : macrophages et lymphocytes T",
+     "name": "Exercice 4"
+    }
+   ],
+   "dpi": 130
+  },
+  {
+   "id": "2025R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2025-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2025-svt-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf",
+    "pages": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Immunologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 2,
+     "topic": "Contraction musculaire : hypothèse de Huxley",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 6,
+     "page": 3,
+     "topic": "Maladie de Pompe",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 4,
+     "topic": "Hardy-Weinberg : maladie de Pompe",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3,
+     "page": 4,
+     "topic": "Tomate : feuilles et peau du fruit, gènes liés",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 3,
+     "page": 5,
+     "topic": "Chaînes Indo-Myanmar : subduction et collision",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2024N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2024-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2024-svt-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Énergie, génétique et immunologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 2,
+     "topic": "2-DG, respiration et traitement du cancer",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 5,
+     "page": 3,
+     "topic": "Maladie de Charcot (SLA)",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3,
+     "page": 5,
+     "topic": "Bovins : longueur des pattes et cornes",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Immunologie",
+     "points": 4,
+     "page": 5,
+     "topic": "Streptocoques : dosage des anticorps ASLO",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2024R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2024-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2024-svt-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Énergie, génétique et immunologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 2,
+     "topic": "Myopathie RyR1 : ions calcium et contraction",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 5,
+     "page": 3,
+     "topic": "Myopathie de Miyoshi",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3,
+     "page": 5,
+     "topic": "Pelage des souris : gènes liés",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Immunologie",
+     "points": 4,
+     "page": 5,
+     "topic": "Cannabis (THC) et réponse antitumorale",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2023N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2023-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2023-svt-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Immunologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 2,
+     "topic": "Syndrome de NARP : chaîne respiratoire",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 5,
+     "page": 3,
+     "topic": "Maladie de Fabry, liée au chromosome X",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 4,
+     "topic": "Hardy-Weinberg : gène lié à X (Fabry)",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 4,
+     "page": 4,
+     "topic": "Graines de maïs : gènes liés, carte factorielle",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 3,
+     "page": 5,
+     "topic": "Zagros : ophiolites et métamorphisme",
+     "name": "Exercice 4"
+    }
+   ],
+   "dpi": 130
+  },
+  {
+   "id": "2023R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2023-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2023-svt-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 2,
+     "topic": "Sprint : voies de régénération de l’ATP",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 5.75,
+     "page": 3,
+     "topic": "Maladie de Bruton, liée au chromosome X",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 4,
+     "topic": "Hardy-Weinberg : gène lié à X (Bruton)",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3.25,
+     "page": 5,
+     "topic": "Lapins : couleur et longueur des poils",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Immunologie",
+     "points": 3,
+     "page": 5,
+     "topic": "Expériences de Nossal, de Morgan et Ruscetti",
+     "name": "Exercice 4"
+    }
+   ],
+   "dpi": 130
+  },
+  {
+   "id": "2022N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2022-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2022-svt-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 4.5,
+     "page": 2,
+     "topic": "Anémie de Blackfan-Diamond",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Croisements et lois de Mendel",
+     "points": 4.5,
+     "page": 3,
+     "topic": "Drosophile : trois lignées, gènes liés",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 4,
+     "topic": "Sélection : drosophiles aux ailes vestigiales",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Immunologie",
+     "points": 3,
+     "page": 4,
+     "topic": "Grippe : anticorps et lymphocytes T cytotoxiques",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 3,
+     "page": 6,
+     "topic": "Subduction : fusion partielle de la péridotite",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2022R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2022-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2022-svt-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 2,
+     "topic": "Myopathie : déficit en myophosphorylase",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 4.5,
+     "page": 3,
+     "topic": "Cheveux roux (gène MC1R) et albinisme",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 4.5,
+     "page": 4,
+     "topic": "Pelage des souris : gènes indépendants",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 5,
+     "topic": "Sélection : évolution de deux phénotypes",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Immunologie",
+     "points": 3,
+     "page": 5,
+     "topic": "Syndrome de Di George : coopération cellulaire",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2021N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2021-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2021-svt-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Génétique",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5.5,
+     "page": 2,
+     "topic": "Acide cyanhydrique et respiration mitochondriale",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 6.5,
+     "page": 4,
+     "topic": "Maladie de Tay-Sachs",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 6,
+     "topic": "Hardy-Weinberg : maladie de Tay-Sachs",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3,
+     "page": 6,
+     "topic": "Chien Cocker : couleur et aspect du pelage",
+     "name": "Exercice 3"
+    }
+   ]
+  },
+  {
+   "id": "2021R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2021-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2021-svt-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Génétique",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5,
+     "page": 2,
+     "topic": "Maladie de McArdle : lactate et ATP",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 6.5,
+     "page": 3,
+     "topic": "Glycogénose de type V",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 5,
+     "topic": "Hardy-Weinberg : glycogénose de type V",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Graines de maïs : gènes liés",
+     "name": "Exercice 3"
+    }
+   ]
+  },
+  {
+   "id": "2020N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2020-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2020-svt-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Génétique",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5,
+     "page": 2,
+     "topic": "Contraction musculaire et rigidité cadavérique",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 6.5,
+     "page": 3,
+     "topic": "Maladie de Rendu-Osler-Weber",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 5,
+     "topic": "Hardy-Weinberg : Rendu-Osler-Weber",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Ovins : oreilles et museau, gènes liés",
+     "name": "Exercice 3"
+    }
+   ]
+  },
+  {
+   "id": "2020R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2020-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2020-svt-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Génétique",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 5,
+     "page": 2,
+     "topic": "Glycogénose de type 0 : glycogène et effort",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 6.5,
+     "page": 3,
+     "topic": "Maladie de Kennedy, liée au chromosome X",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 5,
+     "topic": "Hardy-Weinberg : gène lié à X (Kennedy)",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Tomate : carte factorielle de trois gènes",
+     "name": "Exercice 3"
+    }
+   ]
+  },
+  {
+   "id": "2019N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2019-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-svt-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3.25,
+     "page": 2,
+     "topic": "Sprint : phosphocréatine et ATP",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 4.75,
+     "page": 3,
+     "topic": "Neurofibromatose de type 1",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 4,
+     "topic": "Hardy-Weinberg : neurofibromatose",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3.25,
+     "page": 4,
+     "topic": "Fleurs de phlox : dominance intermédiaire",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Immunologie",
+     "points": 3.75,
+     "page": 5,
+     "topic": "VIH : essai d’un vaccin chez le macaque",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2019R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2019-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-svt-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 4.5,
+     "page": 2,
+     "topic": "BPCO et protéine AAT : allèles codominants",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Croisements et lois de Mendel",
+     "points": 4,
+     "page": 3,
+     "topic": "Poissons guppies : yeux et nageoire",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 3,
+     "topic": "Sélection : guppies et prédateurs",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Immunologie",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Grippe : rôle des anticorps",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 3,
+     "page": 5,
+     "topic": "Massif armoricain : métamorphisme et anatexie",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2018N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2018-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2018-svt-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 6,
+     "page": 2,
+     "topic": "Polykystose rénale",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 1,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 3,
+     "topic": "Hardy-Weinberg : polykystose rénale",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3,
+     "page": 3,
+     "topic": "Drosophile : cartes factorielles de trois gènes",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Immunologie",
+     "points": 3,
+     "page": 4,
+     "topic": "Vaccination et mémoire immunitaire",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 3,
+     "page": 5,
+     "topic": "Massif d’Agly : type de métamorphisme",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2018R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2018-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2018-svt-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 2,
+     "topic": "Antimycine A et chaîne respiratoire",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 5,
+     "page": 3,
+     "topic": "Mitose, progéria et ARN antisens",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 4,
+     "page": 4,
+     "topic": "Escargots Cepaea : couleur et bandes, gènes liés",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 5,
+     "topic": "Sélection : escargots en forêt et en prairie",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Immunologie",
+     "points": 3,
+     "page": 5,
+     "topic": "VIH : rôle des lymphocytes T4",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2017N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2017-normale.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Immunologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 2,
+     "topic": "INTI et syndrome de MELAS : mitochondrie",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 6,
+     "page": 3,
+     "topic": "Mucoviscidose",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 4,
+     "topic": "Hardy-Weinberg : mucoviscidose",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 3,
+     "page": 4,
+     "topic": "Moustiques : corps et yeux, gènes liés",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 3,
+     "page": 5,
+     "topic": "Origine du magma des zones de subduction",
+     "name": "Exercice 4"
+    }
+   ],
+   "note": "l’en-tête d’origine porte 2016",
+   "key": {
+    "src": "https://www.alloschool.com/assets/documents/course-398/examen-national-svt-2eme-bac-svt-2017-normale-corrige.pdf"
+   }
+  },
+  {
+   "id": "2017R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2017-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 4,
+     "page": 2,
+     "topic": "Gène p53 et cancer",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Croisements et lois de Mendel",
+     "points": 5,
+     "page": 3,
+     "topic": "Petit pois : Mendel, puis gènes liés",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 4,
+     "topic": "Hardy-Weinberg : longueur de la tige",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Immunologie",
+     "points": 3,
+     "page": 4,
+     "topic": "Mémoire et spécificité immunitaires",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 3,
+     "page": 6,
+     "topic": "Nouvelle-Calédonie : obduction",
+     "name": "Exercice 4"
+    }
+   ],
+   "key": {
+    "src": "https://www.alloschool.com/assets/documents/course-398/examen-national-svt-2eme-bac-svt-2017-rattrapage-corrige.pdf"
+   },
+   "note": "l’en-tête d’origine porte 2016"
+  },
+  {
+   "id": "2016N",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2016-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2016-svt-option-francais-svt-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Géologie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Matière organique et énergie",
+     "points": 3,
+     "page": 2,
+     "topic": "Ions calcium et contraction musculaire",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 4,
+     "page": 3,
+     "topic": "Rétinite pigmentaire",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Croisements et lois de Mendel",
+     "points": 5,
+     "page": 4,
+     "topic": "Drosophile : bande du thorax et yeux, gènes liés",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 3,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 5,
+     "topic": "Sélection : drosophiles selon l’altitude",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Immunologie",
+     "points": 3,
+     "page": 5,
+     "topic": "Grippe : réponses humorale et cellulaire",
+     "name": "Exercice 4"
+    }
+   ]
+  },
+  {
+   "id": "2016R",
+   "src": "https://kresco.ma/annales-bac/files/svt-2bac-svt-2016-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2016-svt-option-francais-svt-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 0,
+     "domain": "Restitution des connaissances",
+     "points": 5,
+     "page": 1,
+     "topic": "Énergie",
+     "name": "Partie I"
+    },
+    {
+     "n": 1,
+     "domain": "Du gène à la protéine, génétique humaine",
+     "points": 5,
+     "page": 2,
+     "topic": "Hémochromatose héréditaire",
+     "name": "Exercice 1"
+    },
+    {
+     "n": 2,
+     "domain": "Croisements et lois de Mendel",
+     "points": 4,
+     "page": 3,
+     "topic": "Moustiques : corps et yeux, gènes liés",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 2,
+     "domain": "Génétique des populations",
+     "points": null,
+     "page": 4,
+     "topic": "Sélection : moustiques et insecticides",
+     "name": "Exercice 2"
+    },
+    {
+     "n": 3,
+     "domain": "Immunologie",
+     "points": 3,
+     "page": 4,
+     "topic": "Toxine bactérienne : réponse humorale",
+     "name": "Exercice 3"
+    },
+    {
+     "n": 4,
+     "domain": "Chaînes de montagnes et géologie",
+     "points": 3,
+     "page": 5,
+     "topic": "Chaîne alpine : étapes de la collision",
+     "name": "Exercice 4"
+    }
+   ]
+  }
+ ],
+ "light": true,
+ "included_in": "l’exercice de génétique du même sujet",
+ "online": {
+  "2026N": {},
+  "2026R": {},
+  "2025N": {},
+  "2025R": {},
+  "2024N": {},
+  "2024R": {},
+  "2023N": {},
+  "2023R": {},
+  "2022N": {},
+  "2022R": {},
+  "2021N": {},
+  "2021R": {},
+  "2020N": {},
+  "2020R": {},
+  "2019N": {},
+  "2019R": {},
+  "2018N": {},
+  "2018R": {},
+  "2017N": {},
+  "2017R": {},
+  "2016N": {},
+  "2016R": {}
+ },
+ "texts": {
+  "legend": "<b>Bouton plein :</b> ouvre une page de ce PDF, sans connexion ; le nombre est la page. <b>Bouton en pointillés ↗ :</b> ouvre un site externe (corrigés de professeurs). Chaque page a un bouton « Sommaire ». {inside}<br>Sujets et éléments de réponse : Centre national des examens, documents d’origine. Copies : {source}. Recueil d’étude gratuit, sans lien avec le ministère.<br>Les deux sujets de 2017 portent « 2016 » dans leur en-tête : c’est une erreur du document d’origine, ils sont bien de 2017."
+ }
+}

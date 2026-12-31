@@ -17,6 +17,7 @@
 // version, cadre.html?maths-sm-ar the Arabic one. For a new edition, change only the paths here.
 const DIR = "files/2bac/Cadres de référence 2025/Cadre 2025 - ";
 const DIR1 = "files/1bac/Cadres de référence 2025/Cadre 2025 - ";
+const DIR2 = "files/cadres/2e année, sciences expérimentales/Cadre 2025 - "; // the SVT stream
 const CADRES = {
   "maths-sm": "Maths - SM - BIOF", "maths-sm-ar": "Maths - SM - arabe",
   "pc-sm": "Physique-Chimie - SM - BIOF", "pc-sm-ar": "Physique-Chimie - SM - arabe",
@@ -25,11 +26,13 @@ const CADRES = {
   "maths-sx": "Maths - Sciences expérimentales - BIOF", "maths-sx-ar": "Maths - Sciences expérimentales - arabe",
   "pc-sp": "Physique-Chimie - SP - BIOF", "pc-sp-ar": "Physique-Chimie - SP - arabe",
   "svt-sp": "SVT - SP - BIOF", "svt-sp-ar": "SVT - SP - arabe",
+  "pc-svt": "Physique-Chimie - SVT et sciences agronomiques - en français",
+  "svt-svt": "SVT - SVT - en français", "svt-svt-ar": "SVT - SVT - en arabe",
   "anglais": "Anglais - toutes filières", "philo": "Philosophie - toutes filières",
   "1bac-francais": "Français - toutes filières", "1bac-arabe": "Arabe - filières scientifiques et techniques",
   "1bac-hg": "Histoire-Géographie - filières scientifiques et économie", "1bac-ei": "Éducation islamique - toutes filières",
 };
-const address = (key) => `${key.startsWith("1bac-") ? DIR1 : DIR}${CADRES[key]}.pdf`.split("/").map(encodeURIComponent).join("/");
+const address = (key) => `${key.startsWith("1bac-") ? DIR1 : /^\w+-svt/.test(key) ? DIR2 : DIR}${CADRES[key]}.pdf`.split("/").map(encodeURIComponent).join("/");
 const wanted = location.search.slice(1).split("&")[0];
 if (Object.hasOwn(CADRES, wanted)) location.replace(address(wanted));
 for (const key of Object.keys(CADRES)) {

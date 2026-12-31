@@ -17,7 +17,7 @@ What makes it different is the **exam book**: every national exam of a subject i
 - the exercises sorted by chapter, with their page numbers
 - two versions: papers only, to train like on exam day, or papers with the official answers
 
-There are twelve books so far: Maths, Physique-Chimie and SVT for sciences maths; Maths, Physique-Chimie and SVT for sciences physiques (all BIOF); and Anglais and Philosophie, shared by all science streams. For the 1re année, there are four, with the regional exams of Marrakech-Safi: Français, Arabe, Histoire-Géographie and Éducation islamique. Each guide is in the language of its exam.
+There are fifteen books so far: Maths, Physique-Chimie, SVT and Sciences de l'ingénieur for sciences maths; Maths, Physique-Chimie and SVT for sciences physiques, and also for the SVT stream (all BIOF); and Anglais and Philosophie, shared by all science streams. For the 1re année, there are four, with the regional exams of Marrakech-Safi: Français, Arabe, Histoire-Géographie and Éducation islamique. Each guide is in the language of its exam.
 
 The site itself is in French, with some files in Arabic and English.
 
@@ -63,7 +63,7 @@ python3 tools/build_catalog.py my-item my-file.zip > data/my-item.json
 
 ## Build an exam book
 
-The text and sources of a subject are in `tools/poly/<subject>.json`. You need Python 3 with `pypdf`, `Pillow`, `qrcode` and `latex2mathml`, Poppler, `jbig2dec`, Node with Playwright, and the fonts Inter, Noto Sans Arabic and TeX Gyre Termes Math.
+The text and sources of a subject are in `tools/poly/<subject>.json`. You need Python 3 with `pypdf`, `Pillow`, `qrcode` and `latex2mathml`, Poppler, Ghostscript, `jbig2dec`, Node with Playwright, and the fonts Inter, Noto Sans Arabic and TeX Gyre Termes Math.
 
 ```bash
 python3 tools/poly/build.py maths-sm.json /tmp/poly-cache

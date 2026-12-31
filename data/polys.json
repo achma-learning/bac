@@ -135,7 +135,8 @@
   "inside": 36,
   "sections": [
    "2bac-sm",
-   "2bac-sp"
+   "2bac-sp",
+   "2bac-svt"
   ]
  },
  {
@@ -166,7 +167,8 @@
   "inside": 32,
   "sections": [
    "2bac-sm",
-   "2bac-sp"
+   "2bac-sp",
+   "2bac-svt"
   ]
  },
  {
@@ -254,7 +256,11 @@
     "size": 19120131
    }
   ],
-  "inside": 20
+  "inside": 20,
+  "sections": [
+   "2bac-sp",
+   "2bac-svt"
+  ]
  },
  {
   "slug": "arabe-1bac",
@@ -336,5 +342,86 @@
    }
   ],
   "inside": 10
+ },
+ {
+  "slug": "pc-svt",
+  "section": "2bac-svt",
+  "module": "Physique-Chimie",
+  "label": "SVT",
+  "name": "Physique-Chimie",
+  "option": "option française (BIOF)",
+  "sessions": 22,
+  "from": 2016,
+  "to": 2026,
+  "cadre": "cadre.html?pc-svt",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac-svt/Physique-Chimie-SVT-BIOF_Sujets.pdf",
+    "pages": 150,
+    "size": 12485759
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac-svt/Physique-Chimie-SVT-BIOF_Sujets-Corriges.pdf",
+    "pages": 256,
+    "size": 17173521
+   }
+  ],
+  "inside": 22
+ },
+ {
+  "slug": "svt-svt",
+  "section": "2bac-svt",
+  "module": "SVT",
+  "label": "SVT",
+  "name": "Sciences de la vie et de la Terre",
+  "option": "option française (BIOF)",
+  "sessions": 22,
+  "from": 2016,
+  "to": 2026,
+  "cadre": "cadre.html?svt-svt",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac-svt/SVT-SVT-BIOF_Sujets.pdf",
+    "pages": 155,
+    "size": 15541723
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac-svt/SVT-SVT-BIOF_Sujets-Corriges.pdf",
+    "pages": 272,
+    "size": 20775019
+   }
+  ],
+  "inside": 22
+ },
+ {
+  "slug": "si-smb",
+  "section": "2bac-sm",
+  "module": "Sciences de l'ingénieur",
+  "label": "SM B",
+  "name": "Sciences de l’ingénieur",
+  "option": "filière SM B",
+  "sessions": 32,
+  "from": 2010,
+  "to": 2025,
+  "cadre": "cadre.html?si-sm",
+  "versions": [
+   {
+    "name": "Sujets",
+    "file": "poly/2bac-sm/Sciences-ingenieur-SM-B_Sujets.pdf",
+    "pages": 579,
+    "size": 34515009
+   },
+   {
+    "name": "Sujets + corrigés",
+    "file": "poly/2bac-sm/Sciences-ingenieur-SM-B_Sujets-Corriges.pdf",
+    "pages": 854,
+    "size": 47982214
+   }
+  ],
+  "inside": 32
  }
 ]

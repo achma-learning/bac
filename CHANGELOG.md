@@ -16,6 +16,25 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
 ### Added
+- Sciences de l'ingénieur exam book (SM B), two versions: 32 papers from 2010 to 2025. 29 official keys, and corrigés written for this site for 2017 R, 2018 N and 2022 R, with the diagrams to complete. The 2013 N key leaves four questions blank: they are answered on an extra page. ✅ verified (b928f36): 0 broken links, every page rendered without error. `(bc03217, b928f36)`
+- 2bac SVT: a page for the stream, and two exam books of 22 papers each, from 2016 to 2026. Physique-Chimie has 18 official keys and 4 corrigés written for this site; SVT has 20 and 2. Maths, Anglais and Philosophie are the same exams as for the other streams. ✅ verified (ef01553): 0 broken links, QR codes decoded, each new corrigé compared with its paper. `(e307bb0, 38272be, ef01553)`
+
+### Changed
+- `tools/poly/build.py`: `"light": true` reduces the images of a book to print resolution, which made files two to four times smaller with no visible change; `"turn": 90` on a `key` puts sideways pages upright. Needs Ghostscript. `(e307bb0, 38272be)`
+
+### Fixed
+- Pictures with a transparent part could be drawn wrong in lighter files — Ghostscript shrinks the picture but not its mask. The builder now resizes the mask too. `(38272be)`
+
+### Known issues
+- SVT, SVT stream: both 2017 papers print "2016" in their header. The file of tawjih.pro named 2017 normale is the key of the 2017 rattrapage; the right one comes from AlloSchool. `(38272be)`
+- Sciences de l'ingénieur 2017 R: the printed points add up to 30, not 20. The book says so. `(bc03217)`
+
+---
+
+## 2026-12-31 — three 1bac books, and Physique-Chimie SM complete
+_Merged in PR #21 (`9476f0f`). Entries moved here from `[Unreleased]`._
+
+### Added
 - Three 1bac exam books (Marrakech-Safi), two versions each, with an Arabic guide: Arabe (13 papers), Histoire-Géographie (11), Éducation islamique (10). Every paper has its corrigé inside: 28 official keys, and 6 written for this site (Arabe 2016, 2019, 2024 and 2025; Histoire-Géographie and Éducation islamique 2024). The official key of Histoire-Géographie 2025 lacks its last page, so the missing essay was written too. ✅ verified (839e7fb): 0 broken links, guide QR codes decoded, new corrigés read. `(b9352d8, 839e7fb)`
 - Physique-Chimie SM: detailed corrigés written for this site for the last 8 papers without an official key: 2008 N and R, 2009 N, 2015 R, 2025 N and R, 2026 N and R. All 38 papers now have their corrigé in the PDF. ✅ verified (2bfa591): 161 results recomputed by script, 0 broken links, 39 QR codes decoded. `(1248d17, 2bfa591)`
 

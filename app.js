@@ -3,6 +3,7 @@
 const SECTIONS = {
   "2bac-sm": { short: "2bac SM", title: "2bac Sciences maths", icon: "📐", about: "Examens, cadres de référence et cours, filières A et B" },
   "2bac-sp": { short: "2bac SP", title: "2bac Sciences physiques", icon: "⚛️", about: "Examens et cadres de référence" },
+  "2bac-svt": { short: "2bac SVT", title: "2bac Sciences de la vie et de la Terre", icon: "🧬", about: "Examens et cadres de référence" },
   "1bac": { short: "1bac", title: "1re année du bac", icon: "📘", about: "Examens régionaux de Marrakech-Safi, cadres de référence et récitations" },
   "cadres": { short: "Cadres", title: "Cadres de référence", icon: "📋", about: "Programmes officiels 2025 des examens, pour toutes les filières" },
   "concours": { short: "Concours", title: "Concours d'accès", icon: "🎓", about: "Anciens sujets et liens, par école" },
@@ -13,7 +14,7 @@ const ICONS = {
 };
 const EXAMS = "Examens nationaux / régionaux";
 // Sections of the exams page, with the exam that ends each year.
-const EXAM_YEARS = [["2bac-sm", "examen national"], ["2bac-sp", "examen national"], ["1bac", "examen régional"]];
+const EXAM_YEARS = [["2bac-sm", "examen national"], ["2bac-sp", "examen national"], ["2bac-svt", "examen national"], ["1bac", "examen régional"]];
 const KINDS = [["cadre", "Cadre de référence"], ["examen", "Examens"], ["cours", "Cours et résumés"], ["note", "Conseils et liens"]];
 const SESSIONS = { N: "Normale", R: "Rattrapage" };
 const ADVICE = "Conseils et liens";
@@ -288,9 +289,10 @@ async function examsPage() {
   head({ title: EXAMS, lead: "Un PDF par matière, à imprimer ou à garder sur son téléphone.", crumbs: [["Accueil", "#"]] });
   const polys = await loadPolys();
   if (route.section !== "examens") return;
-  const shared = polys.filter((p) => p.sections);
+  const everywhere = (p) => p.sections?.length > 2; // one exam for all the science streams
+  const shared = polys.filter(everywhere);
   $("view").replaceChildren(...EXAM_YEARS.map(([id, exam]) => {
-    const mine = polys.filter((p) => !p.sections && p.section === id);
+    const mine = polys.filter((p) => !everywhere(p) && (p.sections || [p.section]).includes(id));
     return el("section", {}, el("h2", { textContent: `${SECTIONS[id].title} : ${exam}` }),
       ...(mine.length ? mine.map(polyCard) : [el("p", { className: "text" }, "Le PDF par matière est en préparation. Les examens sont déjà sur la page ", el("a", { href: `#${id}`, textContent: SECTIONS[id].title }), ".")]));
   }), shared.length ? el("section", {}, el("h2", { textContent: "2bac, toutes les filières scientifiques : examen national" }), ...shared.map(polyCard)) : "");

@@ -28,6 +28,7 @@ import qrcode.image.svg
 from latex2mathml.converter import convert as mathml
 from PIL import Image, ImageOps
 from pypdf import PdfReader, PdfWriter, Transformation
+from pypdf.generic import NameObject, NumberObject, StreamObject
 
 from texts import TEXTS
 
@@ -92,12 +93,49 @@ def scanned(path, number, dpi, side=None):
     return image_page(image, 58)
 
 
-def document(src, cache, plan=None, dpi=None, rewrite=False):
+def lighter(path):
+    """The same PDF with images at print resolution (Ghostscript), or the original if that is not smaller."""
+    light = path.with_suffix(".light.pdf")
+    if not light.exists():
+        part = path.with_suffix(".part.pdf")
+        subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-sDEVICE=pdfwrite", "-dCompatibilityLevel=1.6", "-dAutoRotatePages=/None", "-dColorConversionStrategy=/LeaveColorUnchanged",
+                        "-dColorImageResolution=130", "-dColorImageDownsampleThreshold=1.2", "-dGrayImageResolution=150", "-dGrayImageDownsampleThreshold=1.2",
+                        "-dDownsampleColorImages=true", "-dDownsampleGrayImages=true", "-dDownsampleMonoImages=false", f"-sOutputFile={part}", path], check=True, stderr=subprocess.DEVNULL)
+        part.rename(light)
+    same = len(PdfReader(light).pages) == len(PdfReader(path).pages)
+    return light if same and light.stat().st_size < path.stat().st_size * .9 else path
+
+
+def match_masks(reader):
+    """Ghostscript shrinks an image but not its transparency mask. When the mask has a /Matte colour, both must have the same size, or the picture is drawn wrong."""
+    for page in reader.pages:
+        for image in ((page.get("/Resources") or {}).get("/XObject") or {}).values():
+            image = image.get_object()
+            mask = image.get("/SMask")
+            mask = mask.get_object() if mask is not None else None
+            if mask is None or "/Matte" not in mask or (mask["/Width"], mask["/Height"]) == (image["/Width"], image["/Height"]):
+                continue
+            size = (int(image["/Width"]), int(image["/Height"]))
+            grey = mask.decode_as_image().convert("L").resize(size, Image.LANCZOS)
+            raw = StreamObject()
+            raw.set_data(grey.tobytes())
+            small = raw.flate_encode(9)
+            for k, v in mask.items():
+                if k not in ("/Length", "/Filter", "/DecodeParms", "/Width", "/Height", "/BitsPerComponent"):
+                    small[NameObject(k)] = v
+            for k, v in (("/Width", size[0]), ("/Height", size[1]), ("/BitsPerComponent", 8)):
+                small[NameObject(k)] = NumberObject(v)
+            image[NameObject("/SMask")] = small
+
+
+def document(src, cache, plan=None, dpi=None, rewrite=False, light=False, turn=0):
     """The pages of one document: a PDF address, a PDF of this repository, or a list of image addresses.
 
     plan: the pages to take, as [number, half], where half is "L", "R" or null.
     dpi: turns heavy scans into grey images of that resolution.
     rewrite: repairs a PDF that pypdf cannot read, with the same look.
+    light: makes the images of the file lighter, with no visible change.
+    turn: for pages printed sideways, the angle that puts them upright (90 = clockwise).
     """
     if isinstance(src, list):
         pages = []
@@ -109,9 +147,14 @@ def document(src, cache, plan=None, dpi=None, rewrite=False):
         fixed = path.with_suffix(".fixed.pdf")
         subprocess.run(["pdftocairo", "-pdf", path, fixed], check=True, stderr=subprocess.DEVNULL)
         path = fixed
+    if light and not dpi:
+        path = lighter(path)
     reader = PdfReader(path)
+    if light:
+        match_masks(reader)
     plan = plan or [[i + 1, None] for i in range(len(reader.pages))]
-    return [scanned(path, n, dpi, side) if dpi else half_page(reader.pages[n - 1], side) if side else reader.pages[n - 1] for n, side in plan]
+    pages = [scanned(path, n, dpi, side) if dpi else half_page(reader.pages[n - 1], side) if side else reader.pages[n - 1] for n, side in plan]
+    return [p.rotate(turn) for p in pages] if turn else pages
 
 
 def own_corrections(data, work):
@@ -368,8 +411,8 @@ def main():
     cache = Path(sys.argv[2]).resolve()
     cache.mkdir(parents=True, exist_ok=True)
     versions = []
-    scans = {s["id"]: document(s["src"], cache, s.get("pages"), s.get("dpi"), s.get("rewrite", False)) for s in data["sessions"]}
-    keys = {s["id"]: document(s["key"]["src"], cache, s["key"].get("pages"), s["key"].get("dpi")) for s in data["sessions"] if s.get("key")}
+    scans = {s["id"]: document(s["src"], cache, s.get("pages"), s.get("dpi"), s.get("rewrite", False), data.get("light", False)) for s in data["sessions"]}
+    keys = {s["id"]: document(s["key"]["src"], cache, s["key"].get("pages"), s["key"].get("dpi"), False, data.get("light", False), s["key"].get("turn", 0)) for s in data["sessions"] if s.get("key")}
     own = own_corrections(data, cache)
     for name, suffix, with_answers in (("Sujets", "Sujets", False), ("Sujets + corrigés", "Sujets-Corriges", True)):
         poly = Poly(data, scans, keys, with_answers, own)
