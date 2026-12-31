@@ -41,7 +41,7 @@ _Last synced: 2026-12-31 @ ad010c3_
 - `files/1bac/Examens régionaux Marrakech-Safi/` — regional exams of the first year, 2014 to 2025.
 - `tools/poly/texts.py` — the words the builder prints, in French, English and Arabic (right to left).
 - `tools/poly/corrections/<slug>/<session>.html` — our own corrigés, for papers without an official key. Simple HTML, formulas in LaTeX between `$`. `paginate.js` cuts them into pages.
-- `tools/poly/<slug>.json` (`maths-sm`, `pc-sm`, `svt-sm`, `maths-sx`, `pc-sp`, `svt-sp`, `anglais`, `philo`, `francais-1bac`) — everything specific to one subject: guide text, sessions, sources, page of each exercise, page of each solution.
+- `tools/poly/<slug>.json` (`maths-sm`, `pc-sm`, `svt-sm`, `maths-sx`, `pc-sp`, `svt-sp`, `anglais`, `philo`, `francais-1bac`, `arabe-1bac`, `hg-1bac`, `islam-1bac`) — everything specific to one subject: guide text, sessions, sources, page of each exercise, page of each solution.
 - `tools/poly/build.py`, `poly.css`, `render.js` — turn that JSON into two PDFs.
 
 ## 5. Rules For Editing This Code
@@ -70,14 +70,14 @@ _Last synced: 2026-12-31 @ ad010c3_
 - **Look closely at printed formulas:** check brackets, matrices and primes on the page itself. `latex2mathml` leaves unknown commands as text (`\arg`), and `* { padding: 0 }` in `poly.css` also hits matrices.
 - **Scans can be rotated by a mark in the file:** the builder handles it. Pages can also be out of order (Français 2020: 1, 2, 3, 6, 4, 5, 7).
 - **`pypdf` cannot read every PDF:** `rewrite` on a session repairs the file first (2012 normale of Physique-Chimie). `dpi` turns heavy scans into light grey images.
-- **GitHub refuses files over 100 MB**, and a Pages site should stay under 1 GB. The site is around 660 MB: check the size before adding more books. Each rebuild also adds the whole PDF to the git history, so finish all the corrigés of a book before rebuilding it, and keep the old "Sujets" file when its content did not change.
+- **GitHub refuses files over 100 MB**, and a Pages site should stay under 1 GB. The site is around 730 MB: check the size before adding more books. Each rebuild also adds the whole PDF to the git history, so finish all the corrigés of a book before rebuilding it, and keep the old "Sujets" file when its content did not change.
 - **`.nojekyll`** is empty on purpose; keep it.
 - **`skip` in `config.js`** hides zip files that are already stored in the repo.
 
 ## 7. Current State
-- **Last shipped (PR #19, live):** SVT SM and SVT SP with a corrigé inside for every paper.
-- **Built, waiting for the merge:** Physique-Chimie SP with a corrigé inside for all 38 papers.
-- **Order of work:** corrigés inside the PDF for the last book (Physique-Chimie SM), the other 1bac books, Sciences de l'ingénieur for SM B, then the SVT stream. OCR and high-yield guides come after.
+- **Last shipped (PR #20, live):** Physique-Chimie SP with a corrigé inside for all 38 papers.
+- **Built, waiting for the merge:** Physique-Chimie SM with a corrigé for all 38 papers, and the 1bac books Arabe, Histoire-Géographie and Éducation islamique. All 12 books now have a corrigé for every paper.
+- **Order of work:** Sciences de l'ingénieur for SM B, then the SVT stream. OCR and high-yield guides come after.
 - **Still missing:** Marrakech-Safi 2023 and 2026 (all subjects) and 2019 (Français, Histoire-Géographie); national Philosophie 2026; several 2025 and 2026 rattrapages; official keys of Physique-Chimie SP 2008 to 2013.
 - **Next up:** see `TRAJECTORY.md`.
 - **Other open work:** PR #8 (calculator link) edits `config.js` too and overlaps with a note already on `main`.

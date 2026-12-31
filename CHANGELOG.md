@@ -16,6 +16,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
 ### Added
+- Three 1bac exam books (Marrakech-Safi), two versions each, with an Arabic guide: Arabe (13 papers), Histoire-Géographie (11), Éducation islamique (10). Every paper has its corrigé inside: 28 official keys, and 6 written for this site (Arabe 2016, 2019, 2024 and 2025; Histoire-Géographie and Éducation islamique 2024). The official key of Histoire-Géographie 2025 lacks its last page, so the missing essay was written too. ✅ verified (839e7fb): 0 broken links, guide QR codes decoded, new corrigés read. `(b9352d8, 839e7fb)`
+- Physique-Chimie SM: detailed corrigés written for this site for the last 8 papers without an official key: 2008 N and R, 2009 N, 2015 R, 2025 N and R, 2026 N and R. All 38 papers now have their corrigé in the PDF. ✅ verified (2bfa591): 161 results recomputed by script, 0 broken links, 39 QR codes decoded. `(1248d17, 2bfa591)`
+
+### Changed
+- `tools/poly/build.py`: `"complement": true` in a `key` lets our own pages follow an official key that lacks pages; `mistake_lines` sets the number of lines on the self-evaluation page. `(b9352d8)`
+
+### Known issues
+- Errors in official documents are left as they are, with a short note under the page: dates in five Histoire-Géographie keys, two misprinted verses in the Éducation islamique key of 2018 R. `(b9352d8)`
+- Physique-Chimie SM: contradictions in the papers of 2008 N, 2008 R and 2026 N are pointed out in the corrigés. `(1248d17)`
+
+---
+
+## 2026-12-31 — a corrigé for every Physique-Chimie SP paper
+_Merged in PR #20 (`f7c7652`). Entries moved here from `[Unreleased]`._
+
+### Added
 - Physique-Chimie SP: detailed corrigés written for this site for the 15 papers without an official key: 2008 N and R, 2009 N, 2010 to 2013 N and R, 2025 N and R, 2026 N and R, with the circuits and diagrams the questions ask for. All 38 papers now have their corrigé in the PDF. ✅ verified (8599690): 180 results recomputed by script, 0 broken links, 39 QR codes decoded. `(40e7308, 8599690)`
 
 ### Fixed
