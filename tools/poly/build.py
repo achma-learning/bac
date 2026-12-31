@@ -122,7 +122,7 @@ def own_corrections(data, work):
         path = folder / f'{s["id"]}.html'
         if not path.exists():
             continue
-        assert not s.get("key"), f'{s["id"]} has an official key: remove our corrigé'
+        assert not s.get("key") or s["key"].get("complement"), f'{s["id"]} has an official key: remove our corrigé'
         text = re.sub(r"\$([^$]+)\$", lambda m: mathml(html.unescape(m[1])), path.read_text())
         text = re.sub(r"<mn>(\d+)</mn><mrow><mo>(?:,|&#x0002C;)</mo></mrow><mn>(\d+)</mn>", r"<mn>\1,\2</mn>", text)  # 1{,}38 is one number
         text = re.sub(r"<mo([^>]*)>(\[|\]|\||&#x0005[BD];|&#x0007C;)</mo>", r'<mo\1 lspace="0" rspace="0">\2</mo>', text)
@@ -290,11 +290,11 @@ class Poly:
                      f'{self.t["official_pages"]} · {i + 1}/{count}'), legend=s["key"].get("legend", ""))
 
     def own_key(self, s):
-        """Our own corrigé, marked as not official on every page."""
+        """Our own corrigé, marked as not official on every page. After an official key that lacks pages ("complement"), it adds what is missing."""
         sid, t, pages = s["id"], self.t, self.own[s["id"]]
         for i, body in enumerate(pages):
             n = len(self.pages) + 1
-            self.add(f"c{sid}" if i == 0 else f"x{n}", self.bar([(t["sommaire"], "#sommaire"), (t["sujet"], f"#s{sid}"), (t["self"], f"#f{sid}")], self.label(sid),
+            self.add(f"c{sid}" if i == 0 and sid not in self.keys else f"x{n}", self.bar([(t["sommaire"], "#sommaire"), (t["sujet"], f"#s{sid}"), (t["self"], f"#f{sid}")], self.label(sid),
                      f'{t["own"]} · {i + 1}/{len(pages)}') + f'<div class="own">{body}</div><p class="own-note">{t["own_note"]}</p>')
 
     def answer(self, s):
@@ -321,7 +321,7 @@ class Poly:
 <h1 style="margin-top:6mm">{heading}</h1><p class="sub">{esc(self.d.get("title", self.d["name"]))} · {self.label(sid)}</p>
 <div class="cor"><div><table><tr><th></th><th>{"" if self.d.get("marking") else t["domain"]}</th><th class="num">{t["my_points"]}</th></tr>{rows}<tr><td colspan="2"><b>{t["total"]}</b> <span class="small">{choice}</span></td><td class="num"><b>…… / {self.d.get("out_of", 20)}</b></td></tr></table></div>
 {code}</div>
-<h2 style="margin-top:9mm">{t["mistakes"]}</h2>{'<div class="line"></div>' * 11}
+<h2 style="margin-top:9mm">{t["mistakes"]}</h2>{'<div class="line"></div>' * self.d.get("mistake_lines", 11)}
 <p class="small" style="margin-top:5mm">{t["mistakes_note"]}{" " + t["online_note"] if url else ""}{second}</p>''')
 
     def build(self, out, work):
@@ -333,7 +333,7 @@ class Poly:
             if self.answers:
                 if s["id"] in self.keys:
                     self.key(s)
-                elif s["id"] in self.own:
+                if s["id"] in self.own:
                     self.own_key(s)
                 self.answer(s)
         assert len(self.pages) == self.total
