@@ -34,7 +34,8 @@ jobs:
         if: steps.keys.outputs.ok == '1'
         run: |
           [ -n "$TAG" ] || TAG=$(gh release view --json tagName --jq .tagName)
-          gh release download "$TAG" --pattern 'bac-maroc-*.zip'
+          # an attached zip if there is one, else the zip of the site that GitHub makes for every release
+          gh release download "$TAG" --pattern 'bac-maroc-*.zip' || gh release download "$TAG" --archive=zip --output "bac-maroc-${TAG#stable-}.zip"
           ls -l bac-maroc-*.zip
       - name: Send it to archive.org
         if: steps.keys.outputs.ok == '1'
