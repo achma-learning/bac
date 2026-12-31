@@ -15,11 +15,12 @@ A site where every 2bac student finds the national exams of their stream in one 
 _One task after the other, in this order._
 
 ### Now
-- [ ] **T027** — Corrigé inside the PDF for every paper. Order: official key, else our own, marked "non officiel". Keep the self-evaluation page with the QR code. Philosophie: official keys only. Complete: Français 1bac, Anglais, Philosophie, Maths SM, Maths sciences expérimentales. Left: SVT SM and SVT SP (2026 N/R), Physique-Chimie SM (8 papers), Physique-Chimie SP (15 papers) — "all subject have correction in their pdf" · `(56f8e26, #10, chat)`
+- [ ] **T027** — Corrigé inside the PDF for every paper. Order: official key, else our own, marked "non officiel". Keep the self-evaluation page with the QR code. Philosophie: official keys only. Complete: Français 1bac, Anglais, Philosophie, Maths SM, SVT SM, SVT SP, Maths sciences expérimentales. Left: Physique-Chimie SM (8 papers), Physique-Chimie SP (15 papers) — "all subject have correction in their pdf" · `(ecff400, #10, chat)`
 - [ ] **T024** — 1bac Marrakech-Safi, one book per subject, guide in its language: Français is built; then Arabe, Histoire-Géographie, Éducation islamique · `(56f8e26, #10, chat)`
 - [ ] **T002** — Last 2bac SM book: Sciences de l'ingénieur (SM B) · `(#10, #3, chat)`
 
 ### Next
+- [ ] **T031** — Physique-Chimie: detailed step-by-step corrigés inside the PDF, also for papers that have an official key (it gives only short answers). Write our own; the BacGuide ones belong to Pr Youssef Ettaaj, so copying them needs their permission. Until then they stay linked — "include the correction detailer into file" · `(#10, chat)`
 - [ ] **T003** — Sciences expérimentales BIOF, SVT stream: Physique-Chimie and SVT books, and a page for the stream. Papers and programmes are ready · `(#10, chat)`
 - [ ] **T004** — OCR the exams in French, Arabic and English — base for the study guides · `(#11, chat)`
 - [ ] **T028** — OCR the cadres de référence of 2bac SM, 2bac SP and 1bac sciences: a text version with the weight of each chapter — needed to link questions to chapters · `(#11, chat)`

@@ -75,9 +75,9 @@ _Last synced: 2026-12-31 @ ad010c3_
 - **`skip` in `config.js`** hides zip files that are already stored in the repo.
 
 ## 7. Current State
-- **Last shipped (PR #17, live):** the Français 1bac book, corrigés inside the PDF for four books, the pages Cadres and Sources.
-- **Built, waiting for the merge:** Maths SM with a corrigé inside for all 34 papers.
-- **Order of work:** corrigés inside the PDF for the other books (SVT, then Physique-Chimie), the other 1bac books, Sciences de l'ingénieur for SM B, then the SVT stream. OCR and high-yield guides come after.
+- **Last shipped (PR #18, live):** Maths SM with a corrigé inside for all 34 papers.
+- **Built, waiting for the merge:** SVT SM and SVT SP with a corrigé inside for every paper.
+- **Order of work:** corrigés inside the PDF for the last two books (Physique-Chimie SP, then SM), the other 1bac books, Sciences de l'ingénieur for SM B, then the SVT stream. OCR and high-yield guides come after.
 - **Still missing:** Marrakech-Safi 2023 and 2026 (all subjects) and 2019 (Français, Histoire-Géographie); national Philosophie 2026; several 2025 and 2026 rattrapages; official keys of Physique-Chimie SP 2008 to 2013.
 - **Next up:** see `TRAJECTORY.md`.
 - **Other open work:** PR #8 (calculator link) edits `config.js` too and overlaps with a note already on `main`.
