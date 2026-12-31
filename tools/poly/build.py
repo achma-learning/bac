@@ -17,6 +17,7 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -93,14 +94,21 @@ def scanned(path, number, dpi, side=None):
     return image_page(image, 58)
 
 
-def lighter(path):
-    """The same PDF with images at print resolution (Ghostscript), or the original if that is not smaller."""
-    light = path.with_suffix(".light.pdf")
+def font_errors(path):
+    """How many font problems show up when the file is drawn."""
+    return subprocess.run(["pdftoppm", "-r", "10", "-gray", path], stdout=subprocess.DEVNULL, stderr=subprocess.PIPE).stderr.count(b"font")
+
+
+def lighter(path, cache):
+    """The same PDF with images at print resolution (Ghostscript), or the original if that is not smaller or loses a font."""
+    light = cache / f"{path.stem if path.parent == cache else hashlib.sha1(str(path.relative_to(ROOT)).encode()).hexdigest()[:16]}.light.pdf"
     if not light.exists():
-        part = path.with_suffix(".part.pdf")
+        part = light.with_suffix(".part")
         subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-sDEVICE=pdfwrite", "-dCompatibilityLevel=1.6", "-dAutoRotatePages=/None", "-dColorConversionStrategy=/LeaveColorUnchanged",
                         "-dColorImageResolution=130", "-dColorImageDownsampleThreshold=1.2", "-dGrayImageResolution=150", "-dGrayImageDownsampleThreshold=1.2",
                         "-dDownsampleColorImages=true", "-dDownsampleGrayImages=true", "-dDownsampleMonoImages=false", f"-sOutputFile={part}", path], check=True, stderr=subprocess.DEVNULL)
+        if font_errors(part) > font_errors(path):
+            shutil.copyfile(path, part)  # not smaller, so the original is used
         part.rename(light)
     same = len(PdfReader(light).pages) == len(PdfReader(path).pages)
     return light if same and light.stat().st_size < path.stat().st_size * .9 else path
@@ -148,7 +156,7 @@ def document(src, cache, plan=None, dpi=None, rewrite=False, light=False, turn=0
         subprocess.run(["pdftocairo", "-pdf", path, fixed], check=True, stderr=subprocess.DEVNULL)
         path = fixed
     if light and not dpi:
-        path = lighter(path)
+        path = lighter(path, cache)
     reader = PdfReader(path)
     if light:
         match_masks(reader)

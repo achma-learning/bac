@@ -10,6 +10,7 @@
  "option": "option française (BIOF)",
  "file": "2bac-sm/Physique-Chimie-SM-BIOF",
  "source": "archive.org (supports-lycee-maroc-2023), Kresco, AlloSchool, BacGuide et akiracours.com",
+ "light": true,
  "years": [
   2026,
   2008

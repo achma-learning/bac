@@ -15,7 +15,6 @@ A site where every 2bac student finds the national exams of their stream in one 
 _One task after the other, in this order._
 
 ### Now
-- [ ] **T032** — Make the older books lighter with `"light": true`, before adding new ones: the site is near the 1 GB limit of GitHub Pages. Compare each file with the original pages first · `(e307bb0, chat)`
 - [ ] **T031** — Physique-Chimie: detailed step-by-step corrigés inside the PDF, also for papers that have an official key (it gives only short answers). Write our own; the BacGuide ones belong to Pr Youssef Ettaaj, so copying them needs their permission. Until then they stay linked — "include the correction detailer into file" · `(#10, chat)`
 - [ ] **T005** — High-yield guide per subject, like https://achma-learning.github.io/qe/high-yield.html: rank, merged questions with model answers, traps, quiz. Method in #12. First: Français 1bac · `(#12, chat)`
 
@@ -28,6 +27,7 @@ _One task after the other, in this order._
 - [ ] **T008** — Replace `(Pc) 2015 N c (bad quality).pdf` with a clean copy — hard to read · `(#3)`
 
 ### Later
+- [ ] **T032** — Older books made lighter: built and compared page by page, on the working branch, not published. Saves about 240 MB. If space is needed, I also want the cadres of streams we don't cover removed (61 MB at most), keeping the ones for 1bac, SM, SP and SVT and the Google Drive link — "no need to optimise the size" · start when: I say so, or space runs out · `(e307bb0, chat)`
 - [ ] **T009** — Decide whether to keep the 2021 cadres of other 1bac streams, now that the 2025 ones are on the site · start when: I say so · `(#4)`
 
 ## ✔️ Done (latest 10)
