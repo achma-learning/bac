@@ -1225,7 +1225,10 @@
      "page": 6,
      "topic": ""
     }
-   ]
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2015-sciences-physiques-physique-chimie-normale-corrige-tawjih-pro.pdf"
+   }
   },
   {
    "id": "2015R",
@@ -1266,7 +1269,10 @@
      "page": 5,
      "topic": ""
     }
-   ]
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2015-sciences-physiques-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
   },
   {
    "id": "2014N",
@@ -1300,7 +1306,10 @@
      "page": 6,
      "topic": ""
     }
-   ]
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2014-sciences-physiques-physique-chimie-normale-corrige-tawjih-pro.pdf"
+   }
   },
   {
    "id": "2014R",
@@ -1334,7 +1343,10 @@
      "page": 6,
      "topic": ""
     }
-   ]
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2014-sciences-physiques-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
   },
   {
    "id": "2013N",
@@ -1674,7 +1686,10 @@
      "page": 6,
      "topic": ""
     }
-   ]
+   ],
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2009-sciences-physiques-physique-chimie-rattrapage-corrige-tawjih-pro.pdf"
+   }
   },
   {
    "id": "2008N",

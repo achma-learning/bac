@@ -35,3 +35,7 @@ ul { padding-inline-start: 4mm; } li { font-size: 8.5pt; line-height: 1.4; margi
 .target { margin-top: 1.4mm; } #guide h1 { font-size: 18pt; } #guide h2 { margin: 2.6mm 0 1.4mm; padding: .8mm 2.5mm; font-size: 10pt; } #guide .find { gap: 1.6mm 5mm; } #guide .find p { font-size: 8pt; } #guide li { font-size: 8.2pt; margin-bottom: .6mm; } #guide .qr { margin-top: 3mm; }
 /* Arabic: a font made for it, a little larger, and no letter spacing, which would break the joined letters. */
 [dir=rtl] body { font-family: "Noto Sans Arabic", "DejaVu Sans", sans-serif; line-height: 1.6; } [dir=rtl] .kicker { letter-spacing: 0; font-size: 9pt; } [dir=rtl] h1 { line-height: 1.45; }
+.own { font-size: 9.6pt; line-height: 1.45; } .own h3 { font-size: 10.5pt; margin: 2.6mm 0 1mm; border-bottom: .25mm solid #999; } .own p, .own ul, .own ol, .own table { margin-bottom: 1.5mm; } .own li { font-size: inherit; margin-bottom: .5mm; } .own td, .own th { padding: .8mm 1.5mm; border: .2mm solid #999; } .own .pt { float: inline-end; font-size: 8pt; font-weight: 600; margin-inline-start: 3mm; } .own math { font-size: 1.06em; }
+.own-note { position: absolute; bottom: 9.5mm; left: 13mm; right: 13mm; font-size: 6.8pt; line-height: 1.25; }
+.own .model { border-inline-start: .8mm solid #999; padding-inline-start: 3mm; } .own .n { font-size: 8pt; }
+.own figure { text-align: center; margin: 1mm 0 2mm; } .own table { width: auto; } .own math { font-family: "Noto Sans Math", math; math-style: normal; } .own h4 { font-size: 9.6pt; margin: 2mm 0 1mm; }
