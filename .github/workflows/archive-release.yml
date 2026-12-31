@@ -1,0 +1,59 @@
+# Copies the zip of a release to the Internet Archive, as one item: bac-maroc-<date of the release>.
+# Runs when a release is published, or by hand: Actions → "Internet Archive: copy a release" → Run workflow.
+# Needs two repository secrets, IA_ACCESS_KEY and IA_SECRET_KEY (https://archive.org/account/s3.php).
+# archive.org shows the email of the account that owns these keys on the page of the item.
+name: "Internet Archive: copy a release"
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag of the release. Empty: the latest one."
+        default: ""
+permissions:
+  contents: read
+concurrency: { group: archive-release, cancel-in-progress: false }
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: "${{ github.token }}"
+      GH_REPO: "${{ github.repository }}"
+      TAG: "${{ github.event.release.tag_name || inputs.tag }}"
+      IA_ACCESS_KEY: "${{ secrets.IA_ACCESS_KEY }}"
+      IA_SECRET_KEY: "${{ secrets.IA_SECRET_KEY }}"
+    steps:
+      - name: Are the two keys there?
+        id: keys
+        run: |
+          if [ -n "$IA_ACCESS_KEY" ] && [ -n "$IA_SECRET_KEY" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"
+          else echo "::warning::Add the secrets IA_ACCESS_KEY and IA_SECRET_KEY in Settings, Secrets and variables, Actions. Then run this workflow again."; fi
+      - name: Get the zip of the release
+        if: steps.keys.outputs.ok == '1'
+        run: |
+          [ -n "$TAG" ] || TAG=$(gh release view --json tagName --jq .tagName)
+          gh release download "$TAG" --pattern 'bac-maroc-*.zip'
+          ls -l bac-maroc-*.zip
+      - name: Send it to archive.org
+        if: steps.keys.outputs.ok == '1'
+        run: |
+          pip install --quiet internetarchive
+          python3 - <<'PY'
+          import glob, os
+          from internetarchive import get_session
+          path = glob.glob("bac-maroc-*.zip")[0]
+          name = path[:-4]
+          session = get_session(config={"s3": {"access": os.environ["IA_ACCESS_KEY"], "secret": os.environ["IA_SECRET_KEY"]}})
+          metadata = {
+              "title": f"Bac Maroc, version du {name[-10:]}",
+              "description": "Copie complète du site Bac Maroc (https://achma-learning.github.io/bac/) : examens nationaux et régionaux en PDF, avec corrigés, et cadres de référence 2025. Ouvrir index.html avec un petit serveur web, ou lire les PDF du dossier poly.",
+              "mediatype": "data", "collection": "opensource_media", "language": ["fre", "ara", "eng"],
+              "subject": ["Maroc", "baccalauréat", "examen national", "examen régional", "corrigés"],
+              "originalurl": "https://github.com/achma-learning/bac",
+          }
+          for r in session.get_item(name).upload({path: path}, metadata=metadata, retries=5, retries_sleep=60, checksum=True, verify=True):
+              r.raise_for_status() if r.status_code else None  # an empty answer means the file is already there
+          print(f"https://archive.org/details/{name}")
+          PY

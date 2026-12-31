@@ -5,7 +5,7 @@ const SECTIONS = {
   "2bac-sp": { short: "2bac SP", title: "2bac Sciences physiques", icon: "⚛️", about: "Examens et cadres de référence" },
   "2bac-svt": { short: "2bac SVT", title: "2bac Sciences de la vie et de la Terre", icon: "🧬", about: "Examens et cadres de référence" },
   "1bac": { short: "1bac", title: "1re année du bac", icon: "📘", about: "Examens régionaux de Marrakech-Safi, cadres de référence et récitations" },
-  "cadres": { short: "Cadres", title: "Cadres de référence", icon: "📋", about: "Programmes officiels 2025 des examens : 1bac, SM, SP et SVT" },
+  "cadres": { short: "Cadres", title: "Cadres de référence", icon: "📋", about: "Programmes officiels 2025 des examens, pour toutes les filières" },
   "concours": { short: "Concours", title: "Concours d'accès", icon: "🎓", about: "Anciens sujets et liens, par école" },
 };
 const ICONS = {
@@ -207,7 +207,7 @@ function kindSection([kind, heading], list) {
 // ---------- Pages ----------
 
 // Schools or subjects have a fixed order; other groups keep the order of config.js.
-const groupOrder = (section) => (section.groups ? [...new Set([...section.files.map((f) => f.group), ...section.notes.map((n) => n.school)])]
+const groupOrder = (section) => (section.groups ? [...new Set(section.files.map((f) => f.group))]
   : section.bySchool ? BAC_ORGANIZE.SCHOOLS : [...BAC_ORGANIZE.MODULES, ADVICE]);
 
 function groupCards(section, list, polys) {
