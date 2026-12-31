@@ -16,6 +16,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
 ### Added
+- Français 1bac exam book (Marrakech-Safi), two versions: 9 papers from 2016 to 2025, all with their corrigé inside. Papers of 2019 and 2026 exist online only as retyped copies, so they are linked. ✅ verified (56f8e26): 0 broken links, QR codes decoded, every page looked at. `(56f8e26)`
+- Corrigés written for this site when no official key was found, marked "non officiel" on every page: Français 2016 and 2024, Anglais 2008 N and R, 2016 N and R, 2025 N, 2026 N, Maths sciences expérimentales 2025 N and 2026 N. Maths results were checked by computer. `(1056cd1, 56f8e26)`
+- A self-evaluation page after every paper in the "Sujets + corrigés" version, with the QR code of an online solution if there is one. In the books rebuilt so far: Français, Anglais, Philosophie, Maths sciences expérimentales, Physique-Chimie SP. `(1056cd1, 56f8e26)`
+- Official keys found: Philosophie 2009 N, Physique-Chimie SP 2009 R, 2014 N, 2014 R, 2015 N and 2015 R, SVT SP 2020 N (goes into its book at the next build). `(56f8e26)`
+- Page "Cadres": all the 2025 programmes of the lycée, 80 documents by stream, plus the two official notes and a link to the original Google Drive folder. ✅ verified (73655dc): the title printed in each new file was read. `(73655dc)`
+- Page "Sources": where the files come from and where to search. Its data file has notes for AI agents: which site allows robots, file addresses, known mistakes. `(73655dc)`
+
+### Changed
+- 1bac programmes: 2025 edition instead of 2021 for Français, Arabe, Histoire-Géographie and Éducation islamique. `(73655dc)`
+- Search says where recent exams are when it finds nothing. `(73655dc)`
+
+### Fixed
+- Scans with a rotation mark were printed sideways — the builder ignored it. No published book had the problem. `(1056cd1)`
+- A stream that shares a book (Anglais, Philosophie) lost its "Examens PDF" chip after a search — the search looked at one stream only. `(73655dc)`
+
+---
+
+## 2026-12-31 — six more books and the 1bac exams
+_Merged in PR #16 (`b4aaab2`). Entries moved here from `[Unreleased]`._
+
+### Added
 - Six exam books, two versions each: SVT SM A (21 papers), Anglais (36), Philosophie (32), Maths for sciences expérimentales (20), Physique-Chimie SP (38), SVT SP (22). Guides are in the language of the exam. ✅ verified (4e03daf): 0 broken links, QR codes decoded, no blank page. `(9f1a144, 3d59d99, 4e03daf)`
 - 1bac: 43 regional exams of Marrakech-Safi, 2014 to 2025, in Français, Arabe, Histoire-Géographie and Éducation islamique, with 35 official keys. ✅ verified (a2beb56): region, year and session read on each paper. `(a2beb56)`
 - Maths SM: the 2014 rattrapage, so all 34 sessions since 2010 are there, and official keys for 2014 R, 2018 N, 2019 R and 2024 N. `(3d59d99)`
