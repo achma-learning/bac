@@ -5,6 +5,10 @@
  "module": "Maths",
  "label": "SP et SVT",
  "stream": "2BAC PC et SVT",
+ "sections": [
+  "2bac-sp",
+  "2bac-svt"
+ ],
  "section": "2bac-sp",
  "filiere": "Sciences expérimentales : SP et SVT",
  "option": "option française (BIOF)",
