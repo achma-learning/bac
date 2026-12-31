@@ -1,0 +1,2127 @@
+{
+ "slug": "si-smb",
+ "name": "Sciences de l’ingénieur",
+ "short": "SI",
+ "module": "Sciences de l'ingénieur",
+ "label": "SM B",
+ "stream": "2BAC SM B",
+ "section": "2bac-sm",
+ "filiere": "Sciences mathématiques B",
+ "option": "épreuve en français",
+ "file": "2bac-sm/Sciences-ingenieur-SM-B",
+ "source": "Kresco et tawjih.pro",
+ "years": [
+  2025,
+  2008
+ ],
+ "guide": {
+  "facts": [
+   [
+    "Durée",
+    "3 h"
+   ],
+   [
+    "Coefficient",
+    "3"
+   ],
+   [
+    "Note",
+    "sur 20"
+   ],
+   [
+    "Structure",
+    "un système, 3 situations d’évaluation"
+   ]
+  ],
+  "goal": "le but n’est pas de tout finir",
+  "rule": "<b>1 point = 9 min en moyenne.</b> Une question à 0,25 point mérite donc environ 2 min, à 0,5 point 4 min 30, à 1 point 9 min. Au-delà, passez à la suivante : vos minutes rapportent plus ailleurs.",
+  "passes": [
+   [
+    "1. Récolter",
+    "10 min de lecture + 60 min",
+    "La situation 1 d’abord, en 35 min. Puis partout les tableaux « nom et fonction » et les liaisons."
+   ],
+   [
+    "2. Construire",
+    "75 min",
+    "Les calculs en chaîne : vitesse, rapport, puissance, choix du moteur. Puis le dessin, 20 min au plus."
+   ],
+   [
+    "3. Grappiller",
+    "25 min + 10 min de relecture",
+    "Sur ce qui reste : écrivez la formule, complétez une case, concluez. Puis vérifiez les unités et tous les D.Rep."
+   ]
+  ],
+  "weights": [
+   {
+    "domain": "Analyse fonctionnelle",
+    "weight": 29,
+    "points": "5,8",
+    "chapters": "Bête à cornes, pieuvre, FAST, SADT, chaîne fonctionnelle",
+    "why": "Presque sans calcul : les réponses sont dans la présentation et les D.Res."
+   },
+   {
+    "domain": "Liaisons et schéma cinématique",
+    "weight": 16,
+    "points": "3,2",
+    "chapters": "Classes d’équivalence, MIP et MAP, guidages, schéma",
+    "why": "Peu d’outils à connaître : les noms et symboles des liaisons."
+   },
+   {
+    "domain": "Transmission et calculs de puissance",
+    "weight": 17,
+    "points": "3,3",
+    "chapters": "Vitesse, rapport, couple, puissance, rendement",
+    "why": "Toujours les mêmes formules, dans le même ordre."
+   },
+   {
+    "domain": "Dessin technique",
+    "weight": 11,
+    "points": "2,2",
+    "chapters": "Vues, coupe A-A, hachures, axes",
+    "why": "Une seule question, mais chaque forme tracée rapporte."
+   },
+   {
+    "domain": "Pneumatique et hydraulique",
+    "weight": 11,
+    "points": "2,2",
+    "chapters": "Distributeur, vérin, pression, effort",
+    "why": "Symboles à reconnaître, puis F = p × S."
+   },
+   {
+    "domain": "Énergie électrique ; capteurs et logique",
+    "weight": 16,
+    "points": "3,3",
+    "chapters": "Moteurs, variateur, hacheur ; codeur, table de vérité, logigramme",
+    "why": "Deux thèmes de questions courtes, plus variées."
+   }
+  ],
+  "skills": [
+   [
+    "Compétence 1",
+    "Analyser",
+    "utiliser les outils de l’analyse fonctionnelle"
+   ],
+   [
+    "Compétence 2",
+    "Trouver une solution",
+    "alimenter, distribuer, convertir, transmettre, acquérir, traiter, communiquer"
+   ],
+   [
+    "À apporter",
+    "Matériel",
+    "calculatrice non programmable, équerres, règle, compas, rapporteur, crayons, gomme"
+   ]
+  ],
+  "target": "Le cadre 2025 fixe les compétences, sans répartir les points : la part et les points sont nos moyennes sur les 20 sujets de 2016 à 2025. Les rangs et les durées sont des repères : adaptez-les en vous chronométrant.",
+  "findings": [
+   [
+    "L’analyse fonctionnelle ouvre l’épreuve",
+    "Dans les 32 sujets. De 2021 à 2025 : 3,5 à 7,25 points."
+   ],
+   [
+    "La pieuvre",
+    "28 sujets sur 32, et à chaque session depuis 2021."
+   ],
+   [
+    "Le FAST",
+    "À compléter dans 24 sujets sur 32, souvent à partir des D.Res."
+   ],
+   [
+    "Un dessin à compléter",
+    "À chaque session depuis 2014, souvent 2 à 2,5 points."
+   ],
+   [
+    "Le moteur convient-il ?",
+    "Question posée dans 12 des 24 sujets depuis 2014."
+   ],
+   [
+    "Nom et fonction des composants",
+    "Un tableau à remplir dans 9 des 10 sujets de 2021 à 2025."
+   ]
+  ],
+  "tips": [
+   "Écrivez la formule avant les nombres : des clés officielles donnent 0,25 point pour la formule et 0,25 pour le calcul (2016 N, 2019 R).",
+   "Ne laissez aucune case vide : dans un FAST ou une pieuvre, chaque case juste compte, souvent 0,25 point.",
+   "Dessin inachevé ? Rendez-le : les clés notent chaque forme à part.",
+   "Calcul bloqué ? Cherchez « on prendra… » : l’énoncé redonne parfois la valeur."
+  ],
+  "cadre": {
+   "title": "Cadre de référence 2025",
+   "text": "Le programme officiel de cette épreuve.",
+   "url": "https://achma-learning.github.io/bac/cadre.html?si-sm"
+  }
+ },
+ "domain_pages": [
+  [
+   "Analyse fonctionnelle"
+  ],
+  [
+   "Liaisons et schéma cinématique"
+  ],
+  [
+   "Dessin technique"
+  ],
+  [
+   "Transmission et calculs de puissance"
+  ],
+  [
+   "Énergie électrique et moteurs"
+  ],
+  [
+   "Pneumatique et hydraulique",
+   "Capteurs, logique et commande"
+  ]
+ ],
+ "sessions": [
+  {
+   "id": "2025N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2025-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2025-sciences-mathematiques-b-option-francais-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–4",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.5,
+     "page": 4,
+     "topic": "Poinçonneuse : pieuvre, FAST FT1, SADT A22"
+    },
+    {
+     "n": 2,
+     "name": "Q5–12, 16–18",
+     "domain": "Transmission et calculs de puissance",
+     "points": 3.75,
+     "page": 4,
+     "topic": "Système de frappe, 800 coups/min ; tourelle"
+    },
+    {
+     "n": 3,
+     "name": "Q13–15, 31–34",
+     "domain": "Capteurs, logique et commande",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Impulsions, capteurs du vérin, voyants, logigramme"
+    },
+    {
+     "n": 4,
+     "name": "Q19–22",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Pince de maintien : classes d’équivalence, liaisons"
+    },
+    {
+     "n": 5,
+     "name": "Q23, 25–30",
+     "domain": "Pneumatique et hydraulique",
+     "points": 3.75,
+     "page": 5,
+     "topic": "Vérin de la pince : schéma, forces, pression"
+    },
+    {
+     "n": 6,
+     "name": "Q24",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 5,
+     "topic": "Nez de vérin, demi-coupe A-A"
+    }
+   ],
+   "note": "Poinçonneuse automatique"
+  },
+  {
+   "id": "2025R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2025-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2025-sciences-mathematiques-b-option-francais-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–4",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.5,
+     "page": 4,
+     "topic": "Berceau : bête à cornes, pieuvre, FAST"
+    },
+    {
+     "n": 2,
+     "name": "Q5–10, 20–22",
+     "domain": "Transmission et calculs de puissance",
+     "points": 4.25,
+     "page": 4,
+     "topic": "Déroulement du rouleau ; vitesse du chariot latéral"
+    },
+    {
+     "n": 3,
+     "name": "Q11–13",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 1.75,
+     "page": 4,
+     "topic": "Pignon 11 : liaison, MIP et MAP, matériau"
+    },
+    {
+     "n": 4,
+     "name": "Q14",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Pignon 11 à compléter"
+    },
+    {
+     "n": 5,
+     "name": "Q15–18",
+     "domain": "Capteurs, logique et commande",
+     "points": 2.0,
+     "page": 5,
+     "topic": "Capteur photoélectrique, table de vérité, portes NOR"
+    },
+    {
+     "n": 6,
+     "name": "Q19, 23–25",
+     "domain": "Énergie électrique et moteurs",
+     "points": 1.5,
+     "page": 5,
+     "topic": "Pont à transistors, tension moyenne, rapport cyclique"
+    },
+    {
+     "n": 7,
+     "name": "Q26–30",
+     "domain": "Pneumatique et hydraulique",
+     "points": 3.0,
+     "page": 5,
+     "topic": "Vérins de basculement : effort, taux de charge"
+    }
+   ],
+   "note": "Berceau d’alimentation en tissu"
+  },
+  {
+   "id": "2024N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2024-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2024-sciences-mathematiques-b-option-anglais-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–4",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.75,
+     "page": 4,
+     "topic": "Chariot matelasseur : A-0, pieuvre, FAST"
+    },
+    {
+     "n": 2,
+     "name": "Q5–11, 17, 23–28",
+     "domain": "Transmission et calculs de puissance",
+     "points": 4.75,
+     "page": 4,
+     "topic": "Choix du moteur du chariot ; vitesse réelle"
+    },
+    {
+     "n": 3,
+     "name": "Q12–15, 29–32",
+     "domain": "Énergie électrique et moteurs",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Réseau triphasé, variateur, fréquence du moteur"
+    },
+    {
+     "n": 4,
+     "name": "Q16",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 1.0,
+     "page": 5,
+     "topic": "Schéma cinématique du tendeur de courroie"
+    },
+    {
+     "n": 5,
+     "name": "Q18",
+     "domain": "Dessin technique",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Écrou 2 du tendeur"
+    },
+    {
+     "n": 6,
+     "name": "Q19–22",
+     "domain": "Capteurs, logique et commande",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Codeur incrémental : période, résolution, sens"
+    }
+   ],
+   "note": "Chariot matelasseur"
+  },
+  {
+   "id": "2024R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2024-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2024-sciences-mathematiques-b-option-anglais-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–4",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.0,
+     "page": 4,
+     "topic": "Dépileur : A-0, pieuvre, chaîne fonctionnelle, FAST"
+    },
+    {
+     "n": 2,
+     "name": "Q5, 24–27",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 2.25,
+     "page": 4,
+     "topic": "Guidage du module ; liaison vérin et chape"
+    },
+    {
+     "n": 3,
+     "name": "Q6–13",
+     "domain": "Transmission et calculs de puissance",
+     "points": 2.25,
+     "page": 4,
+     "topic": "Pignon-crémaillère, réducteur, choix du moteur"
+    },
+    {
+     "n": 4,
+     "name": "Q14–17",
+     "domain": "Énergie électrique et moteurs",
+     "points": 2.75,
+     "page": 5,
+     "topic": "Circuits de puissance et de commande, transformateur"
+    },
+    {
+     "n": 5,
+     "name": "Q18–23",
+     "domain": "Pneumatique et hydraulique",
+     "points": 3.25,
+     "page": 5,
+     "topic": "Circuit hydraulique ; choix du vérin"
+    },
+    {
+     "n": 6,
+     "name": "Q28",
+     "domain": "Dessin technique",
+     "points": 1.75,
+     "page": 5,
+     "topic": "Chape de fixation 2"
+    },
+    {
+     "n": 7,
+     "name": "Q29–33",
+     "domain": "Capteurs, logique et commande",
+     "points": 1.75,
+     "page": 5,
+     "topic": "Capteur de déplacement linéaire, sortie en mA"
+    }
+   ],
+   "note": "Dépileur de palettes"
+  },
+  {
+   "id": "2023N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2023-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2023-sciences-mathematiques-b-option-francais-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–4",
+     "domain": "Analyse fonctionnelle",
+     "points": 7.0,
+     "page": 3,
+     "topic": "Téléphérique : besoin, pieuvre, FAST, chaîne fonctionnelle"
+    },
+    {
+     "n": 2,
+     "name": "Q5–16",
+     "domain": "Transmission et calculs de puissance",
+     "points": 4.5,
+     "page": 3,
+     "topic": "Entraînement du câble ; choix du réducteur et du moteur"
+    },
+    {
+     "n": 3,
+     "name": "Q17–18",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Liaisons du dispositif de tension du câble"
+    },
+    {
+     "n": 4,
+     "name": "Q19",
+     "domain": "Dessin technique",
+     "points": 1.5,
+     "page": 4,
+     "topic": "Chape de pied, coupe A-A"
+    },
+    {
+     "n": 5,
+     "name": "Q20–25",
+     "domain": "Pneumatique et hydraulique",
+     "points": 3.25,
+     "page": 5,
+     "topic": "Circuit hydraulique ; pressions minimale et maximale"
+    },
+    {
+     "n": 6,
+     "name": "Q26–29",
+     "domain": "Capteurs, logique et commande",
+     "points": 1.75,
+     "page": 5,
+     "topic": "Capteur de pression, modules A et D, commande"
+    }
+   ],
+   "note": "Téléphérique"
+  },
+  {
+   "id": "2023R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2023-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2023-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf",
+    "pages": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      6,
+      null
+     ],
+     [
+      8,
+      null
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–3",
+     "domain": "Analyse fonctionnelle",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Cabines en gare : A-0, pieuvre, FAST FT2"
+    },
+    {
+     "n": 2,
+     "name": "Q4–6, 8–10, 25, 27–29",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 7.75,
+     "page": 4,
+     "topic": "Pince d’attache et débrayage ; guidage de l’arbre 33"
+    },
+    {
+     "n": 3,
+     "name": "Q7",
+     "domain": "Dessin technique",
+     "points": 2.75,
+     "page": 4,
+     "topic": "Chape 10, coupe A-A"
+    },
+    {
+     "n": 4,
+     "name": "Q11–15",
+     "domain": "Capteurs, logique et commande",
+     "points": 2.25,
+     "page": 4,
+     "topic": "Capteur inductif, capteur de force"
+    },
+    {
+     "n": 5,
+     "name": "Q16–20, 26",
+     "domain": "Transmission et calculs de puissance",
+     "points": 2.25,
+     "page": 5,
+     "topic": "Vitesse de la cabine à l’entrée et à la sortie"
+    },
+    {
+     "n": 6,
+     "name": "Q21–24",
+     "domain": "Énergie électrique et moteurs",
+     "points": 1.5,
+     "page": 5,
+     "topic": "Redresseur, hacheur, diode, rapport cyclique"
+    }
+   ],
+   "note": "Entraînement des cabines en gare"
+  },
+  {
+   "id": "2022N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2022-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2022-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–4",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.0,
+     "page": 4,
+     "topic": "Presse à injecter : MOE et MOS, pieuvre, FAST"
+    },
+    {
+     "n": 2,
+     "name": "Q5–12",
+     "domain": "Pneumatique et hydraulique",
+     "points": 3.25,
+     "page": 4,
+     "topic": "Circuit d’injection ; choix des vérins V1 et V2"
+    },
+    {
+     "n": 3,
+     "name": "Q13–17",
+     "domain": "Capteurs, logique et commande",
+     "points": 1.75,
+     "page": 4,
+     "topic": "Chronogramme du cycle, cadence de production"
+    },
+    {
+     "n": 4,
+     "name": "Q18–22",
+     "domain": "Énergie électrique et moteurs",
+     "points": 3.25,
+     "page": 5,
+     "topic": "Circuit de l’unité de fermeture, variateur U/f"
+    },
+    {
+     "n": 5,
+     "name": "Q23–25",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 1.75,
+     "page": 5,
+     "topic": "Plateau mobile : liaisons, schéma cinématique"
+    },
+    {
+     "n": 6,
+     "name": "Q26–31",
+     "domain": "Transmission et calculs de puissance",
+     "points": 1.5,
+     "page": 5,
+     "topic": "Courroie, vis à billes, vitesse du moteur M1"
+    },
+    {
+     "n": 7,
+     "name": "Q32",
+     "domain": "Dessin technique",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Buse d’injection"
+    }
+   ],
+   "note": "Presse à injecter hybride"
+  },
+  {
+   "id": "2022R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2022-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–3",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.0,
+     "page": 3,
+     "topic": "Robot lanceur : A-0, pieuvre, chaîne fonctionnelle"
+    },
+    {
+     "n": 2,
+     "name": "Q4–7, 9–10, 25–30",
+     "domain": "Transmission et calculs de puissance",
+     "points": 4.25,
+     "page": 3,
+     "topic": "Ascension et lancement des balles ; balayage"
+    },
+    {
+     "n": 3,
+     "name": "Q8, 18–20",
+     "domain": "Capteurs, logique et commande",
+     "points": 1.5,
+     "page": 3,
+     "topic": "Capteurs, compteur et afficheur sept segments"
+    },
+    {
+     "n": 4,
+     "name": "Q11–17",
+     "domain": "Énergie électrique et moteurs",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Alimentation et hacheur du moteur M2"
+    },
+    {
+     "n": 5,
+     "name": "Q21–23, 31–32",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 3.75,
+     "page": 4,
+     "topic": "Balayage : formes, pignon 4, liaisons du vérin"
+    },
+    {
+     "n": 6,
+     "name": "Q24",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Pièce 3 du système de balayage"
+    }
+   ],
+   "note": "Robot lanceur de balles"
+  },
+  {
+   "id": "2021N",
+   "src": "https://tawjih.pro/api/documents/file/bac-2021-sciences-mathematiques-b-sciences-ingenieur-normale-sujet-tawjih-pro.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2021-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–5",
+     "domain": "Analyse fonctionnelle",
+     "points": 7.25,
+     "page": 4,
+     "topic": "Robot AMR : besoin, pieuvre, trois FAST"
+    },
+    {
+     "n": 2,
+     "name": "Q6–9, 11–13",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 4.75,
+     "page": 4,
+     "topic": "Roue ; bras rétractables : liaisons et solutions"
+    },
+    {
+     "n": 3,
+     "name": "Q10",
+     "domain": "Dessin technique",
+     "points": 2.25,
+     "page": 4,
+     "topic": "Chape, coupes A-A et B-B"
+    },
+    {
+     "n": 4,
+     "name": "Q14–16, 18–24",
+     "domain": "Transmission et calculs de puissance",
+     "points": 3.25,
+     "page": 5,
+     "topic": "Vitesses des roues ; choix du moteur d’escalade"
+    },
+    {
+     "n": 5,
+     "name": "Q17, 25–32",
+     "domain": "Énergie électrique et moteurs",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Rapport cyclique, pont, choix de la batterie"
+    }
+   ],
+   "note": "Robot mobile autonome (AMR)"
+  },
+  {
+   "id": "2021R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2021-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2021-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–3",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.0,
+     "page": 3,
+     "topic": "Ponceuse : pieuvre et CdCF, SADT A0 et A2"
+    },
+    {
+     "n": 2,
+     "name": "Q4–11, 25–28",
+     "domain": "Transmission et calculs de puissance",
+     "points": 4.25,
+     "page": 3,
+     "topic": "Vitesse et choix du moteur Mt2 ; montée de la table"
+    },
+    {
+     "n": 3,
+     "name": "Q12–15",
+     "domain": "Énergie électrique et moteurs",
+     "points": 2.25,
+     "page": 3,
+     "topic": "Variateur du moteur Mt2, transformateur"
+    },
+    {
+     "n": 4,
+     "name": "Q16–19",
+     "domain": "Pneumatique et hydraulique",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Vérin de tension de la bande"
+    },
+    {
+     "n": 5,
+     "name": "Q20–23",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Déplacement vertical de la table : schéma cinématique"
+    },
+    {
+     "n": 6,
+     "name": "Q24",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Pièce 11, coupe A-A"
+    }
+   ],
+   "note": "Ponceuse calibreuse large bande"
+  },
+  {
+   "id": "2020N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2020-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2020-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–5",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.75,
+     "page": 4,
+     "topic": "Ligne de production : A-0, pieuvre, SADT A45 et A453"
+    },
+    {
+     "n": 2,
+     "name": "Q6, 16–20",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 4.5,
+     "page": 4,
+     "topic": "Réglage de la hauteur ; vérin 1A2"
+    },
+    {
+     "n": 3,
+     "name": "Q7–14",
+     "domain": "Pneumatique et hydraulique",
+     "points": 3.0,
+     "page": 4,
+     "topic": "Circuit pneumatique ; taux de charge du vérin"
+    },
+    {
+     "n": 4,
+     "name": "Q15",
+     "domain": "Dessin technique",
+     "points": 2.25,
+     "page": 4,
+     "topic": "Chape du vérin 1A2"
+    },
+    {
+     "n": 5,
+     "name": "Q21–28",
+     "domain": "Transmission et calculs de puissance",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Vitesse de ligne, profils de vitesse d’avance"
+    }
+   ],
+   "note": "Ligne de plaques creuses en plastique"
+  },
+  {
+   "id": "2020R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2020-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2020-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–4",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.0,
+     "page": 3,
+     "topic": "Encaisseuse : besoin, FAST, SADT A0 et A3"
+    },
+    {
+     "n": 2,
+     "name": "Q5–12",
+     "domain": "Pneumatique et hydraulique",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Venturi et ventouses ; vérin sans tige, vérin rotatif"
+    },
+    {
+     "n": 3,
+     "name": "Q13–17, 19–20",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 5.25,
+     "page": 3,
+     "topic": "Vérin rotatif, roulements ; schéma cinématique"
+    },
+    {
+     "n": 4,
+     "name": "Q18",
+     "domain": "Dessin technique",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Bride du vérin rotatif, coupe A-A"
+    },
+    {
+     "n": 5,
+     "name": "Q21–24",
+     "domain": "Énergie électrique et moteurs",
+     "points": 1.25,
+     "page": 4,
+     "topic": "Moteur asynchrone : vitesse, pôles, pertes"
+    }
+   ],
+   "note": "Encaisseuse de boîtes"
+  },
+  {
+   "id": "2019N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2019-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–5",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.75,
+     "page": 4,
+     "topic": "Fardeleuse : pieuvre, FAST, chaîne fonctionnelle"
+    },
+    {
+     "n": 2,
+     "name": "Q6–7",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 1.5,
+     "page": 4,
+     "topic": "Schéma cinématique du pousseur"
+    },
+    {
+     "n": 3,
+     "name": "Q8",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Support de rail, coupe A-A"
+    },
+    {
+     "n": 4,
+     "name": "Q9–10, 14–19",
+     "domain": "Transmission et calculs de puissance",
+     "points": 4.0,
+     "page": 4,
+     "topic": "Vitesse du pousseur, puissance, choix du moteur M2"
+    },
+    {
+     "n": 5,
+     "name": "Q11–13",
+     "domain": "Énergie électrique et moteurs",
+     "points": 1.0,
+     "page": 4,
+     "topic": "Synchronisme et fréquence du variateur"
+    },
+    {
+     "n": 6,
+     "name": "Q20–23",
+     "domain": "Pneumatique et hydraulique",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Distributeurs D1 et D2, parcours de l’air"
+    },
+    {
+     "n": 7,
+     "name": "Q24–25",
+     "domain": "Capteurs, logique et commande",
+     "points": 1.25,
+     "page": 5,
+     "topic": "Bloc logique de sécurité, chronogramme"
+    }
+   ],
+   "note": "Fardeleuse"
+  },
+  {
+   "id": "2019R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2019-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2019-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–3",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.25,
+     "page": 3,
+     "topic": "Transstockeur : A-0, pieuvre, chaînes fonctionnelles"
+    },
+    {
+     "n": 2,
+     "name": "Q4–5, 27",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 2.5,
+     "page": 3,
+     "topic": "Chariot X : graphe des liaisons ; accouplement"
+    },
+    {
+     "n": 3,
+     "name": "Q6–7, 10–13, 16–18, 26",
+     "domain": "Transmission et calculs de puissance",
+     "points": 4.75,
+     "page": 3,
+     "topic": "Pignon-crémaillère, réducteur, vis à billes"
+    },
+    {
+     "n": 4,
+     "name": "Q8–9, 15",
+     "domain": "Capteurs, logique et commande",
+     "points": 1.25,
+     "page": 3,
+     "topic": "Résolution du codeur ; dynamo tachymétrique"
+    },
+    {
+     "n": 5,
+     "name": "Q14, 19–22",
+     "domain": "Énergie électrique et moteurs",
+     "points": 1.75,
+     "page": 4,
+     "topic": "Couplage, pont redresseur, transformateur"
+    },
+    {
+     "n": 6,
+     "name": "Q23–25",
+     "domain": "Pneumatique et hydraulique",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Vérin de la fourche, effort sur abaque"
+    },
+    {
+     "n": 7,
+     "name": "Q28",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Accouplement rigide, coupe A-A"
+    }
+   ],
+   "note": "Transstockeur"
+  },
+  {
+   "id": "2018N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2018-normale.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–4",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.25,
+     "page": 4,
+     "topic": "Découpe à jet d’eau : besoin, pieuvre, FAST"
+    },
+    {
+     "n": 2,
+     "name": "Q5–12",
+     "domain": "Pneumatique et hydraulique",
+     "points": 4.5,
+     "page": 4,
+     "topic": "Unité hydraulique, intensifieur, pression de l’eau"
+    },
+    {
+     "n": 3,
+     "name": "Q13–17",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 3.75,
+     "page": 5,
+     "topic": "Unité à 3 axes : classes, liaisons, schéma"
+    },
+    {
+     "n": 4,
+     "name": "Q18",
+     "domain": "Dessin technique",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Arbre 73"
+    },
+    {
+     "n": 5,
+     "name": "Q19–23",
+     "domain": "Capteurs, logique et commande",
+     "points": 1.5,
+     "page": 5,
+     "topic": "Codeurs et précision de positionnement"
+    },
+    {
+     "n": 6,
+     "name": "Q24, 27–30",
+     "domain": "Transmission et calculs de puissance",
+     "points": 1.75,
+     "page": 5,
+     "topic": "Couple, puissance, force de poussée du moteur MY"
+    },
+    {
+     "n": 7,
+     "name": "Q25–26",
+     "domain": "Énergie électrique et moteurs",
+     "points": 0.75,
+     "page": 5,
+     "topic": "Force électromotrice, puissance du moteur MY"
+    }
+   ],
+   "note": "Machine de découpe à jet d’eau"
+  },
+  {
+   "id": "2018R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2018-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2018-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–4",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.25,
+     "page": 3,
+     "topic": "Fraiseuse : besoin, pieuvre, A-0, FAST"
+    },
+    {
+     "n": 2,
+     "name": "Q5–7",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 3.75,
+     "page": 3,
+     "topic": "Graphe des liaisons, degrés de liberté"
+    },
+    {
+     "n": 3,
+     "name": "Q8–9, 20–23",
+     "domain": "Capteurs, logique et commande",
+     "points": 4.25,
+     "page": 3,
+     "topic": "Table de vérité, Karnaugh ; codeur incrémental"
+    },
+    {
+     "n": 4,
+     "name": "Q10",
+     "domain": "Dessin technique",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Coulisseau 13 en trois vues"
+    },
+    {
+     "n": 5,
+     "name": "Q11, 13, 18–19",
+     "domain": "Énergie électrique et moteurs",
+     "points": 1.75,
+     "page": 4,
+     "topic": "Variateur, glissement, fréquence, f.é.m."
+    },
+    {
+     "n": 6,
+     "name": "Q12, 14–17",
+     "domain": "Transmission et calculs de puissance",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Broche ; puissance et vitesse du moteur M1"
+    }
+   ],
+   "note": "Fraiseuse à commande numérique"
+  },
+  {
+   "id": "2017N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2017-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2017-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–4",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.75,
+     "page": 4,
+     "topic": "Robot sous-marin : besoin, pieuvre, chaîne d’énergie, FAST"
+    },
+    {
+     "n": 2,
+     "name": "Q5–8",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 2.75,
+     "page": 5,
+     "topic": "Masse mobile : classes d’équivalence, liaisons"
+    },
+    {
+     "n": 3,
+     "name": "Q9",
+     "domain": "Dessin technique",
+     "points": 1.75,
+     "page": 5,
+     "topic": "Pignon 4"
+    },
+    {
+     "n": 4,
+     "name": "Q10–14, 23–24, 28–32",
+     "domain": "Énergie électrique et moteurs",
+     "points": 5.25,
+     "page": 5,
+     "topic": "Pont en H, tension moyenne ; autonomie en énergie"
+    },
+    {
+     "n": 5,
+     "name": "Q15–22",
+     "domain": "Transmission et calculs de puissance",
+     "points": 2.75,
+     "page": 5,
+     "topic": "Rapport global, couple, validation du moteur"
+    },
+    {
+     "n": 6,
+     "name": "Q25–27",
+     "domain": "Pneumatique et hydraulique",
+     "points": 1.75,
+     "page": 6,
+     "topic": "Électrovannes, distributeur, durée de transfert"
+    }
+   ],
+   "note": "Robot sous-marin autonome"
+  },
+  {
+   "id": "2017R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2017-rattrapage.pdf",
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–5",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.25,
+     "page": 3,
+     "topic": "Encartonneuse : besoin, pieuvre, FAST, A0, chaîne"
+    },
+    {
+     "n": 2,
+     "name": "Q6–9",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 4.25,
+     "page": 4,
+     "topic": "Réducteur : classes, schéma, roulements, MIP et MAP"
+    },
+    {
+     "n": 3,
+     "name": "Q10",
+     "domain": "Dessin technique",
+     "points": 0.75,
+     "page": 4,
+     "topic": "Arbre 11 : sections A-A et B-B"
+    },
+    {
+     "n": 4,
+     "name": "Q11–15",
+     "domain": "Transmission et calculs de puissance",
+     "points": 3.0,
+     "page": 4,
+     "topic": "Convoyeur : couple, puissance, pignons et chaîne"
+    },
+    {
+     "n": 5,
+     "name": "Q16–21",
+     "domain": "Énergie électrique et moteurs",
+     "points": 2.25,
+     "page": 5,
+     "topic": "Couplage, glissement, commande de KM"
+    },
+    {
+     "n": 6,
+     "name": "Q22–26",
+     "domain": "Pneumatique et hydraulique",
+     "points": 2.25,
+     "page": 5,
+     "topic": "Vérin A : diamètre, effort, schéma de puissance"
+    },
+    {
+     "n": 7,
+     "name": "Q27–29",
+     "domain": "Capteurs, logique et commande",
+     "points": 1.25,
+     "page": 5,
+     "topic": "Capteur reflex, équation logique, portes NOR"
+    }
+   ],
+   "note": "Encartonneuse · points du sujet sur 30, ramenés ici sur 20"
+  },
+  {
+   "id": "2016N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2016-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2016-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–5",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.5,
+     "page": 4,
+     "topic": "Manipulateur : besoin, pieuvre, chaîne, FAST"
+    },
+    {
+     "n": 2,
+     "name": "Q6–13",
+     "domain": "Transmission et calculs de puissance",
+     "points": 3.0,
+     "page": 4,
+     "topic": "Chariot longitudinal : puissance, choix du moteur M1"
+    },
+    {
+     "n": 3,
+     "name": "Q14–15",
+     "domain": "Énergie électrique et moteurs",
+     "points": 1.25,
+     "page": 5,
+     "topic": "Circuit de puissance, choix du variateur"
+    },
+    {
+     "n": 4,
+     "name": "Q16–19",
+     "domain": "Capteurs, logique et commande",
+     "points": 1.75,
+     "page": 5,
+     "topic": "Dynamo tachymétrique, Karnaugh, afficheur"
+    },
+    {
+     "n": 5,
+     "name": "Q20–26",
+     "domain": "Pneumatique et hydraulique",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Vérins de pivotement : effort, course, schéma"
+    },
+    {
+     "n": 6,
+     "name": "Q27–29",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 2.0,
+     "page": 5,
+     "topic": "Plateau moteur : classes, liaisons encastrement"
+    },
+    {
+     "n": 7,
+     "name": "Q30",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 5,
+     "topic": "Arbre d’entraînement 71"
+    }
+   ],
+   "note": "Manipulateur de tubes en béton"
+  },
+  {
+   "id": "2016R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2016-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2016-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q1–10",
+     "domain": "Analyse fonctionnelle",
+     "points": 4.5,
+     "page": 2,
+     "topic": "Aide au pédalage : besoin, fonctions, chaîne"
+    },
+    {
+     "n": 2,
+     "name": "Q11–14, 16",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 2.25,
+     "page": 3,
+     "topic": "Dessin d’ensemble : liaisons ; formes de l’axe 12"
+    },
+    {
+     "n": 3,
+     "name": "Q15, 17",
+     "domain": "Dessin technique",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Couvercle 21 en coupe ; vues de la butée"
+    },
+    {
+     "n": 4,
+     "name": "Q18–24",
+     "domain": "Transmission et calculs de puissance",
+     "points": 6.75,
+     "page": 3,
+     "topic": "Trains d’engrenages, chaîne cinématique, courbe N12"
+    },
+    {
+     "n": 5,
+     "name": "Q25–28",
+     "domain": "Énergie électrique et moteurs",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Commande du moteur : rapport cyclique, vitesse"
+    }
+   ],
+   "note": "Système d’aide au pédalage"
+  },
+  {
+   "id": "2015N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2015-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2015-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "1.1–1.3, 3.1.1",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Machine d’essais : pieuvre, SADT A0, FAST"
+    },
+    {
+     "n": 2,
+     "name": "2.1.1.1–2.1.2.3",
+     "domain": "Transmission et calculs de puissance",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Validation du moteur, vis à billes, réducteur"
+    },
+    {
+     "n": 3,
+     "name": "2.1.2.4–2.1.2.5",
+     "domain": "Énergie électrique et moteurs",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Courant du moteur, hacheur, rapport cyclique"
+    },
+    {
+     "n": 4,
+     "name": "2.2",
+     "domain": "Capteurs, logique et commande",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Codeur : signaux, résolution, déplacement"
+    },
+    {
+     "n": 5,
+     "name": "3.1.2–3.1.3, 3.3.1–3.3.3",
+     "domain": "Pneumatique et hydraulique",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Composants pneumatiques, force du vérin"
+    },
+    {
+     "n": 6,
+     "name": "3.2",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 2.0,
+     "page": 5,
+     "topic": "Mâchoire : classes, schéma cinématique"
+    },
+    {
+     "n": 7,
+     "name": "3.3.4",
+     "domain": "Dessin technique",
+     "points": 3.0,
+     "page": 5,
+     "topic": "Piston conique du vérin"
+    }
+   ],
+   "note": "Machine d’essais mécaniques"
+  },
+  {
+   "id": "2015R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2015-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2015-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "1.1–1.3",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Ascenseur : pieuvre, A-0, A0, FAST"
+    },
+    {
+     "n": 2,
+     "name": "2.1",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 3.5,
+     "page": 3,
+     "topic": "Réducteur : roulements, classes, schéma cinématique"
+    },
+    {
+     "n": 3,
+     "name": "2.2",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 3,
+     "topic": "Vue de face et vue de droite"
+    },
+    {
+     "n": 4,
+     "name": "2.3",
+     "domain": "Transmission et calculs de puissance",
+     "points": 3.75,
+     "page": 3,
+     "topic": "Rendement, puissances, énergie avec contrepoids"
+    },
+    {
+     "n": 5,
+     "name": "3.1",
+     "domain": "Énergie électrique et moteurs",
+     "points": 0.5,
+     "page": 4,
+     "topic": "Couplage des enroulements du moteur"
+    },
+    {
+     "n": 6,
+     "name": "3.2",
+     "domain": "Capteurs, logique et commande",
+     "points": 5.25,
+     "page": 4,
+     "topic": "Afficheur : table de vérité, Karnaugh, logigrammes"
+    }
+   ],
+   "note": "Ascenseur"
+  },
+  {
+   "id": "2014N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2014-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2014-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf",
+    "pages": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      4,
+      null
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      6,
+      null
+     ],
+     [
+      7,
+      null
+     ],
+     [
+      8,
+      null
+     ],
+     [
+      9,
+      null
+     ],
+     [
+      10,
+      null
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "1.1–1.3",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Tête de coupe : A-0, FAST, chaînes fonctionnelles"
+    },
+    {
+     "n": 2,
+     "name": "2.1.1, 2.3.3–2.3.4",
+     "domain": "Transmission et calculs de puissance",
+     "points": 1.5,
+     "page": 3,
+     "topic": "Bielle-manivelle ; engrenage d’orientation"
+    },
+    {
+     "n": 3,
+     "name": "2.1.2, 2.2",
+     "domain": "Énergie électrique et moteurs",
+     "points": 5.0,
+     "page": 3,
+     "topic": "Moteur d’affûtage : pont, f.é.m., pertes, rendement"
+    },
+    {
+     "n": 4,
+     "name": "2.3.1–2.3.2, 3.2.1",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 3.0,
+     "page": 4,
+     "topic": "Schéma cinématique ; MIP et MAP"
+    },
+    {
+     "n": 5,
+     "name": "3.1",
+     "domain": "Pneumatique et hydraulique",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Lecture de l’installation pneumatique"
+    },
+    {
+     "n": 6,
+     "name": "3.2.2",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 4,
+     "topic": "Axe support 7"
+    }
+   ],
+   "note": "Tête de coupe"
+  },
+  {
+   "id": "2014R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2014-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2014-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "Q111–121, 221",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.75,
+     "page": 3,
+     "topic": "Machine à laver : besoin, pieuvre, fonctions"
+    },
+    {
+     "n": 2,
+     "name": "Q131–212, 311–312",
+     "domain": "Énergie électrique et moteurs",
+     "points": 4.0,
+     "page": 3,
+     "topic": "Coût d’utilisation, réseau, convertisseurs, couplage"
+    },
+    {
+     "n": 3,
+     "name": "Q231–235",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 6.75,
+     "page": 4,
+     "topic": "Arbre et poulie : liaisons, MIP, classes"
+    },
+    {
+     "n": 4,
+     "name": "Q236",
+     "domain": "Dessin technique",
+     "points": 1.0,
+     "page": 4,
+     "topic": "Coupe B-B"
+    },
+    {
+     "n": 5,
+     "name": "Q313",
+     "domain": "Transmission et calculs de puissance",
+     "points": 1.25,
+     "page": 5,
+     "topic": "Vérification de la vitesse du tambour"
+    },
+    {
+     "n": 6,
+     "name": "Q321–322",
+     "domain": "Capteurs, logique et commande",
+     "points": 1.25,
+     "page": 5,
+     "topic": "Signalisation : transistor et fonction logique"
+    }
+   ],
+   "note": "Machine à laver le linge"
+  },
+  {
+   "id": "2013N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2013-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2013-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf",
+    "pages": [
+     [
+      1,
+      null
+     ],
+     [
+      2,
+      null
+     ],
+     [
+      3,
+      null
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      6,
+      null
+     ]
+    ],
+    "complement": true
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "1.1–1.2",
+     "domain": "Analyse fonctionnelle",
+     "points": 5.5,
+     "page": 3,
+     "topic": "Transpalette : pieuvre, chaînes fonctionnelles"
+    },
+    {
+     "n": 2,
+     "name": "2.1",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 1.0,
+     "page": 3,
+     "topic": "Schéma cinématique, position basse"
+    },
+    {
+     "n": 3,
+     "name": "2.2.1, 2.2.3–2.2.5",
+     "domain": "Capteurs, logique et commande",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Table de vérité, équations des électrovannes"
+    },
+    {
+     "n": 4,
+     "name": "2.2.2, 2.3",
+     "domain": "Pneumatique et hydraulique",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Réducteur de débit ; diamètre du vérin"
+    },
+    {
+     "n": 5,
+     "name": "3.1",
+     "domain": "Transmission et calculs de puissance",
+     "points": 3.5,
+     "page": 4,
+     "topic": "Effort tangentiel, couple, réducteur, puissance"
+    },
+    {
+     "n": 6,
+     "name": "3.2",
+     "domain": "Énergie électrique et moteurs",
+     "points": 4.0,
+     "page": 5,
+     "topic": "Autonomie : énergie et capacité de la batterie"
+    }
+   ],
+   "note": "Transpalette électrique"
+  },
+  {
+   "id": "2013R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2013-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2013-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "1.1–2.2, 4.1",
+     "domain": "Analyse fonctionnelle",
+     "points": 7.0,
+     "page": 4,
+     "topic": "Poste de perçage : A-0, A0, FAST, chaîne"
+    },
+    {
+     "n": 2,
+     "name": "3.1–3.3, 5.1",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 4.75,
+     "page": 4,
+     "topic": "Déplacement vertical : liaisons, classes, schéma"
+    },
+    {
+     "n": 3,
+     "name": "4.2–4.4",
+     "domain": "Transmission et calculs de puissance",
+     "points": 1.75,
+     "page": 5,
+     "topic": "Puissance, vitesse et couple de la vis au moteur"
+    },
+    {
+     "n": 4,
+     "name": "4.5",
+     "domain": "Énergie électrique et moteurs",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Commande du moteur, redressement et filtrage"
+    },
+    {
+     "n": 5,
+     "name": "5.2",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 6,
+     "topic": "Moyeu en deux vues"
+    },
+    {
+     "n": 6,
+     "name": "5.3",
+     "domain": "Pneumatique et hydraulique",
+     "points": 1.0,
+     "page": 6,
+     "topic": "Composants du vérin rotatif"
+    }
+   ],
+   "note": "Poste de perçage automatique"
+  },
+  {
+   "id": "2012N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2012-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2012-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "1.1–1.4, 2.21",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.5,
+     "page": 3,
+     "topic": "Grue : besoin, A-0, pieuvre, chaîne, FAST"
+    },
+    {
+     "n": 2,
+     "name": "2.11–2.12, 2.274, 3.1–3.4",
+     "domain": "Capteurs, logique et commande",
+     "points": 5.5,
+     "page": 4,
+     "topic": "Capteurs ; table de vérité, logigramme, chronogramme"
+    },
+    {
+     "n": 3,
+     "name": "2.13, 2.22, 2.24",
+     "domain": "Transmission et calculs de puissance",
+     "points": 3.0,
+     "page": 4,
+     "topic": "Courbe de charge, engrènement, vitesse du chariot"
+    },
+    {
+     "n": 4,
+     "name": "2.23, 2.26",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 2.5,
+     "page": 4,
+     "topic": "Chaîne cinématique ; moteur : classes, roulements"
+    },
+    {
+     "n": 5,
+     "name": "2.25, 2.271–2.273",
+     "domain": "Énergie électrique et moteurs",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Moteur asynchrone, contacteurs KAV et KAR"
+    }
+   ],
+   "note": "Grue à tour"
+  },
+  {
+   "id": "2012R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2012-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2012-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "1.1.1, 2.1.1–2.1.2, 3.1",
+     "domain": "Analyse fonctionnelle",
+     "points": 4.0,
+     "page": 3,
+     "topic": "Conditionneuse : SADT A1 et A2, chaîne, FAST"
+    },
+    {
+     "n": 2,
+     "name": "1.1.2, 2.3",
+     "domain": "Énergie électrique et moteurs",
+     "points": 2.0,
+     "page": 3,
+     "topic": "Circuit du moteur du convoyeur ; variateur"
+    },
+    {
+     "n": 3,
+     "name": "1.2, 1.4",
+     "domain": "Transmission et calculs de puissance",
+     "points": 4.0,
+     "page": 3,
+     "topic": "Convoyeur : vitesses, couples, force de poussée"
+    },
+    {
+     "n": 4,
+     "name": "1.3.1–1.3.2",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 1.0,
+     "page": 3,
+     "topic": "Limiteur de couple : éléments, fonctionnement"
+    },
+    {
+     "n": 5,
+     "name": "1.3.3",
+     "domain": "Dessin technique",
+     "points": 2.0,
+     "page": 3,
+     "topic": "Manchon 13 à main levée"
+    },
+    {
+     "n": 6,
+     "name": "2.1.3",
+     "domain": "Capteurs, logique et commande",
+     "points": 0.5,
+     "page": 4,
+     "topic": "Types de capteurs"
+    },
+    {
+     "n": 7,
+     "name": "2.2, 3.2",
+     "domain": "Pneumatique et hydraulique",
+     "points": 6.5,
+     "page": 4,
+     "topic": "Installation pneumatique ; vérin simple effet"
+    }
+   ],
+   "note": "Conditionneuse de comprimés"
+  },
+  {
+   "id": "2011N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2011-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2011-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "1.1–1.3",
+     "domain": "Analyse fonctionnelle",
+     "points": 7.0,
+     "page": 4,
+     "topic": "Traceur : pieuvre, A-0, A0, chaîne fonctionnelle"
+    },
+    {
+     "n": 2,
+     "name": "2.1, 2.2.2–2.4",
+     "domain": "Transmission et calculs de puissance",
+     "points": 7.5,
+     "page": 4,
+     "topic": "Rouleaux, réducteur, courroie, limiteur de couple"
+    },
+    {
+     "n": 3,
+     "name": "2.2.1",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 1.0,
+     "page": 4,
+     "topic": "Schéma cinématique du réducteur"
+    },
+    {
+     "n": 4,
+     "name": "3.1–3.2",
+     "domain": "Énergie électrique et moteurs",
+     "points": 2.5,
+     "page": 5,
+     "topic": "Hacheur, diode, inversion du sens par relais"
+    },
+    {
+     "n": 5,
+     "name": "3.3",
+     "domain": "Capteurs, logique et commande",
+     "points": 2.0,
+     "page": 5,
+     "topic": "Dynamo tachymétrique, codeur incrémental"
+    }
+   ],
+   "note": "Traceur"
+  },
+  {
+   "id": "2011R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2011-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2011-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "1.1–1.4",
+     "domain": "Analyse fonctionnelle",
+     "points": 6.0,
+     "page": 3,
+     "topic": "Levage à colonnes : A-0, pieuvre, FAST, chaîne"
+    },
+    {
+     "n": 2,
+     "name": "2.1",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 1.5,
+     "page": 3,
+     "topic": "Schéma cinématique d’une colonne"
+    },
+    {
+     "n": 3,
+     "name": "2.2–2.3",
+     "domain": "Transmission et calculs de puissance",
+     "points": 6.5,
+     "page": 3,
+     "topic": "Vis-écrou, réducteur, puissance du moteur"
+    },
+    {
+     "n": 4,
+     "name": "3.1–3.4",
+     "domain": "Énergie électrique et moteurs",
+     "points": 6.0,
+     "page": 4,
+     "topic": "Frein, inversion du sens, alimentation stabilisée"
+    }
+   ],
+   "note": "Système de levage à colonnes"
+  },
+  {
+   "id": "2010N",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2010-normale.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2010-sciences-mathematiques-b-sciences-ingenieur-normale-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "111–123",
+     "domain": "Analyse fonctionnelle",
+     "points": 7.5,
+     "page": 3,
+     "topic": "Cisaille : besoin, pieuvre, FAST, A-0, A0"
+    },
+    {
+     "n": 2,
+     "name": "131–132, 223",
+     "domain": "Liaisons et schéma cinématique",
+     "points": 3.0,
+     "page": 3,
+     "topic": "Réducteur : éléments, MIP et MAP, schéma"
+    },
+    {
+     "n": 3,
+     "name": "133",
+     "domain": "Dessin technique",
+     "points": 1.0,
+     "page": 3,
+     "topic": "Pignon arbré, section A-A"
+    },
+    {
+     "n": 4,
+     "name": "21–222, 224",
+     "domain": "Transmission et calculs de puissance",
+     "points": 1.5,
+     "page": 3,
+     "topic": "Cycle de cisaillage, tapis roulant, moteur"
+    },
+    {
+     "n": 5,
+     "name": "225",
+     "domain": "Énergie électrique et moteurs",
+     "points": 1.0,
+     "page": 4,
+     "topic": "Commande du moteur asynchrone"
+    },
+    {
+     "n": 6,
+     "name": "31–322",
+     "domain": "Pneumatique et hydraulique",
+     "points": 6.0,
+     "page": 4,
+     "topic": "Schéma hydraulique, mouvements de la lame"
+    }
+   ],
+   "note": "Cisaille guillotine hydraulique"
+  },
+  {
+   "id": "2010R",
+   "src": "https://kresco.ma/annales-bac/files/sciences-ingenieur-2bac-smb-2010-rattrapage.pdf",
+   "key": {
+    "src": "https://tawjih.pro/api/documents/file/bac-2010-sciences-mathematiques-b-sciences-ingenieur-rattrapage-corrige-tawjih-pro.pdf"
+   },
+   "exercises": [
+    {
+     "n": 1,
+     "name": "SEV 1 : I et II",
+     "domain": "Analyse fonctionnelle",
+     "points": 8.75,
+     "page": 4,
+     "topic": "Porte automatique : besoin, pieuvre, A-0, SADT"
+    },
+    {
+     "n": 2,
+     "name": "SEV 1 : III",
+     "domain": "Transmission et calculs de puissance",
+     "points": 7.75,
+     "page": 4,
+     "topic": "Poulie-courroie, réducteurs, embrayage"
+    },
+    {
+     "n": 3,
+     "name": "SEV 2",
+     "domain": "Énergie électrique et moteurs",
+     "points": 3.5,
+     "page": 5,
+     "topic": "Commande du moteur : convertisseur, sens de rotation"
+    }
+   ],
+   "note": "Porte automatique"
+  }
+ ],
+ "light": true,
+ "card_option": "",
+ "one_exercise_per_domain": true,
+ "domains_title": "Questions par thème",
+ "texts": {
+  "by_domain": "Par thème",
+  "th_weight": "Part",
+  "th_points": "Points",
+  "th_domain": "Thème et outils",
+  "domain": "Thème",
+  "domains_note": "Case à cocher : questions travaillées.{included} N : normale, R : rattrapage. Q5–12 : questions 5 à 12 du sujet. Le nombre de chaque bouton est la page de l’énoncé ; les documents réponses et ressources suivent.",
+  "mistakes_note": "Notez d’abord vos points question par question, puis cherchez pourquoi chaque point manque : document mal lu, outil oublié, formule, unité ou tracé."
+ },
+ "online": {
+  "2008N": {
+   "sujet": "https://tawjih.pro/api/documents/file/bac-2008-sciences-mathematiques-b-sciences-ingenieur-normale-sujet-tawjih-pro.pdf"
+  }
+ },
+ "mistake_lines": 7
+}
