@@ -16,6 +16,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _On branch `claude/fervent-bohr-qghxrp`, not on `main` yet._
 
 ### Added
+- Physique-Chimie SP: detailed corrigés written for this site for the 15 papers without an official key: 2008 N and R, 2009 N, 2010 to 2013 N and R, 2025 N and R, 2026 N and R, with the circuits and diagrams the questions ask for. All 38 papers now have their corrigé in the PDF. ✅ verified (8599690): 180 results recomputed by script, 0 broken links, 39 QR codes decoded. `(40e7308, 8599690)`
+
+### Fixed
+- In our corrigés, two fractions side by side looked like one, because their bars touched — the page style gave fractions no margin. `(40e7308)`
+
+### Known issues
+- Physique-Chimie SP 2008 R: the French paper forgets the concentration C_B, and its figure 3 shows 4 A where the data give 2 A. The corrigé says so and gives the method. `(40e7308)`
+
+---
+
+## 2026-12-31 — a corrigé for every SVT paper
+_Merged in PR #19 (`dfa2499`). Entries moved here from `[Unreleased]`._
+
+### Added
 - SVT SM and SVT SP: corrigés written for this site for the four papers without an official key, 2026 N and R of each stream, with the diagrams and the tables of crosses. SVT SP also gets the official key of 2020 N. All 21 and 22 papers now have their corrigé in the PDF, and a self-evaluation page. ✅ verified (ecff400): statistics computed by script, 0 broken links, 11 QR codes decoded. `(84b9368, ecff400)`
 
 ### Fixed
