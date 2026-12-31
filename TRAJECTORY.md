@@ -15,7 +15,7 @@ A site where every 2bac student finds the national exams of their stream in one 
 _One task after the other, in this order._
 
 ### Now
-- [ ] **T027** — Corrigé inside the PDF for every paper. Order: official key, else our own, marked "non officiel". Keep the self-evaluation page with the QR code. Philosophie: official keys only. Complete: Français 1bac, Anglais, Philosophie, Maths SM, SVT SM, SVT SP, Maths sciences expérimentales. Left: Physique-Chimie SM (8 papers), Physique-Chimie SP (15 papers) — "all subject have correction in their pdf" · `(ecff400, #10, chat)`
+- [ ] **T027** — Corrigé inside the PDF for every paper. Order: official key, else our own, marked "non officiel". Keep the self-evaluation page with the QR code. Philosophie: official keys only. Complete: Français 1bac, Anglais, Philosophie, Maths SM, SVT SM, SVT SP, Maths sciences expérimentales, Physique-Chimie SP. Left: Physique-Chimie SM (8 papers) — "all subject have correction in their pdf" · `(8599690, #10, chat)`
 - [ ] **T024** — 1bac Marrakech-Safi, one book per subject, guide in its language: Français is built; then Arabe, Histoire-Géographie, Éducation islamique · `(56f8e26, #10, chat)`
 - [ ] **T002** — Last 2bac SM book: Sciences de l'ingénieur (SM B) · `(#10, #3, chat)`
 
