@@ -403,7 +403,7 @@
   "module": "Sciences de l'ingénieur",
   "label": "SM B",
   "name": "Sciences de l’ingénieur",
-  "option": "",
+  "option": "filière SM B",
   "sessions": 32,
   "from": 2010,
   "to": 2025,
